@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>IT&#x27;S SAFE TO BE SEEN · DIVA: Affirmations &amp; Self Love</title>
+<meta name="description" content="My presence is a gift. Listen on DIVA: Affirmations &amp; Self Love.">
+<meta property="og:type" content="music.album">
+<meta property="og:site_name" content="DIVA">
+<meta property="og:title" content="IT&#x27;S SAFE TO BE SEEN · DIVA">
+<meta property="og:description" content="My presence is a gift. Listen on DIVA: Affirmations &amp; Self Love.">
+<meta property="og:image" content="https://guledaaydemir.github.io/DIVA/cd/its_safe_to_be_seen/cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="1200">
+<meta property="og:url" content="https://guledaaydemir.github.io/DIVA/cd/its_safe_to_be_seen/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6834858888, app-argument=diva-affirmations://cd/its_safe_to_be_seen">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://guledaaydemir.github.io/DIVA/">
+<link rel="icon" href="/DIVA/assets/favicon-32.png">
+<style>
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; font: 17px/1.5 -apple-system, system-ui, sans-serif;
+  color: #FFE8F3; background: radial-gradient(120% 80% at 50% 0%, #6b0f45 0%, #281529 45%, #0b050b 100%); }
+main { width: min(420px, 100% - 40px); text-align: center; padding: 40px 0 56px; }
+.logo { font: 700 44px/1 Didot, "Bodoni 72", serif; letter-spacing: .02em; color: #FF5CB0; text-shadow: 0 0 18px rgba(255,20,147,.6); }
+.pill { display: inline-block; margin: 14px 0 26px; padding: 6px 14px; border: 1px solid rgba(255,255,255,.5); border-radius: 99px;
+  font: 800 11px/1 -apple-system, sans-serif; letter-spacing: .18em; text-transform: uppercase; }
+.cover { width: 100%; aspect-ratio: 1; border-radius: 22px; object-fit: cover; box-shadow: 0 0 0 2px rgba(255,255,255,.7), 0 26px 60px -14px rgba(255,20,147,.75); }
+h1 { margin: 26px 0 4px; font: 400 40px/1.1 "Snell Roundhand", cursive; font-weight: 900; }
+p { margin: 0 0 26px; color: #FFC7E5; }
+.btn { display: block; padding: 16px 22px; border-radius: 18px; text-decoration: none; font-weight: 700; color: #fff;
+  background: linear-gradient(180deg, #FF4FA8, #E0117F); box-shadow: inset 0 1px 0 rgba(255,255,255,.5), 0 16px 34px -12px rgba(255,20,147,1); }
+.btn.ghost { margin-top: 12px; background: rgba(255,232,243,.07); box-shadow: inset 0 0 0 1px rgba(255,232,243,.25); color: #FFE8F3; }
+small { display: block; margin-top: 22px; color: rgba(255,232,243,.6); font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="logo">DIVA</div>
+  <div class="pill" data-t="listening">Listening on DIVA</div>
+  <img class="cover" src="cover.jpg" alt="IT&#x27;S SAFE TO BE SEEN" width="1200" height="1200">
+  <h1>It&#x27;S Safe To Be Seen</h1>
+  <p>My presence is a gift.</p>
+  <a class="btn" id="store" href="https://apps.apple.com/app/apple-store/id6834858888?pt=128720446&amp;ct=share_page&amp;mt=8" data-t="get">Listen free on the App Store</a>
+  <a class="btn ghost" href="diva-affirmations://cd/its_safe_to_be_seen" data-t="open">I have DIVA: open this CD</a>
+  <small data-t="note">DIVA: Affirmations &amp; Self Love · spoken affirmation CDs for confidence, self-love and sleep.</small>
+</main>
+<script>
+// The App Store link remembers which app the CD was shared from (utm_source).
+(function () {
+  var q = new URLSearchParams(location.search), src = (q.get("utm_source") || "page").replace(/[^a-z0-9_]/gi, "").slice(0, 30);
+  var store = "https://apps.apple.com/app/apple-store/id6834858888?pt=128720446&ct=share_" + src + "&mt=8";
+  document.getElementById("store").href = store;
+  var t = {
+    tr: { listening: "DIVA'da dinleniyor", get: "App Store'da ücretsiz dinle", open: "DIVA bende var: bu CD'yi aç", note: "DIVA: Olumlamalar ve Öz Sevgi · özgüven, öz sevgi ve uyku için sesli olumlama CD'leri." },
+    es: { listening: "Sonando en DIVA", get: "Escúchalo gratis en la App Store", open: "Tengo DIVA: abrir este CD", note: "DIVA: afirmaciones y amor propio · CD de afirmaciones habladas para la confianza, el amor propio y el sueño." }
+  }[(navigator.language || "en").slice(0, 2)];
+  if (t) document.querySelectorAll("[data-t]").forEach(function (el) { if (t[el.dataset.t]) el.textContent = t[el.dataset.t]; });
+})();
+</script>
+</body>
+</html>

@@ -3,13 +3,39 @@
     "apps": [],
     "details": [
       {
-        "appIDs": ["JCJKGT3W6Q.com.guleda.SoloShoots"],
+        "appIDs": [
+          "JCJKGT3W6Q.com.guleda.SoloShoots"
+        ],
         "appID": "JCJKGT3W6Q.com.guleda.SoloShoots",
         "components": [
-          { "/": "/SHOOTS/remote", "comment": "Opens SHOOTS as a remote for another device" },
-          { "/": "/SHOOTS/remote/*", "comment": "Opens SHOOTS as a remote for another device" }
+          {
+            "/": "/SHOOTS/remote",
+            "comment": "Opens SHOOTS as a remote for another device"
+          },
+          {
+            "/": "/SHOOTS/remote/*",
+            "comment": "Opens SHOOTS as a remote for another device"
+          }
         ],
-        "paths": ["/SHOOTS/remote", "/SHOOTS/remote/*"]
+        "paths": [
+          "/SHOOTS/remote",
+          "/SHOOTS/remote/*"
+        ]
+      },
+      {
+        "appIDs": [
+          "JCJKGT3W6Q.com.guleda.DIVA"
+        ],
+        "appID": "JCJKGT3W6Q.com.guleda.DIVA",
+        "components": [
+          {
+            "/": "/DIVA/cd/*",
+            "comment": "A shared DIVA CD opens in the app"
+          }
+        ],
+        "paths": [
+          "/DIVA/cd/*"
+        ]
       }
     ]
   }
