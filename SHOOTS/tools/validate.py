@@ -18,7 +18,7 @@ BASE = "/SHOOTS/"
 # Phrases that must never appear in page text: outdated product claims and site rules.
 BANNED = [
     (r"\$\s?\d", "a price"), (r"\bfree trial\b", "a free trial"), (r"(billed|costs?|subscription|price)[^.]{0,40}\bper (month|year)\b", "a plan price"), (r"\d[.,]\d\d ?(/|per )(month|year)\b", "a plan price"),
-    (r"\b(monthly|annual|yearly) (plan|subscription)\b", "a plan length"), (r"\bcoming soon\b", "an unreleased feature"),
+    (r"\b(monthly|annual|yearly) (plan|subscription)\b", "a plan length"), (r"\b(monthly|annual|yearly) or (monthly|annual|yearly)\b", "a plan length"), (r"\bcoming soon\b", "an unreleased feature"),
     (r"\bin App Review\b", "outdated release status"), (r"\bnot (yet )?(available )?on the App Store\b", "outdated release status"),
     (r"SHOOTS[^.]{0,80}\bno filters\b|\bno filters, no (retouching|editing)\b", "outdated claim: SHOOTS has photo Styles"), (r"\bAndroid version\b", "a platform SHOOTS doesn't have"),
     (r"SHOOTS[^.]{0,60}\b\d\.\d stars?\b", "a rating for SHOOTS"), (r"\b\d[\d,.]*\+? (downloads|users)\b", "a download/user count"),
@@ -226,7 +226,7 @@ def run(root, pages, drafts=()):
                 E(where, f"anchor #{u.fragment} not on {tpath}")
         # Claims
         text = " ".join(doc.text)
-        if not p["path"].startswith(BANNED_EXEMPT) and p["path"] != "facts/":
+        if not p["path"].startswith(BANNED_EXEMPT):
             for rx, why in BANNED:
                 m = re.search(rx, text, re.I)
                 if m:

@@ -647,7 +647,7 @@ def head(page, pages, by_path):
         art = {"@type": "BlogPosting" if page.get("section") == "journal" else "Article", "@id": canon + "#article",
                "headline": strip_tags(page["h1"]), "description": page["description"], "image": og, "inLanguage": lang,
                "datePublished": page["date"], "dateModified": page["updated"], "mainEntityOfPage": {"@id": canon + "#webpage"},
-               "author": {"@id": SITE + "/#person"}, "publisher": {"@id": SITE + "/#person"},
+               **({} if page.get("author") == "desk" else {"author": {"@id": SITE + "/#person"}}), "publisher": {"@id": SITE + "/#person"},
                "about": {"@id": SITE + BASE + "#app"}, "wordCount": page.get("words", 0)}
         cl = cluster_of(page)
         if cl:
@@ -681,7 +681,7 @@ def head(page, pages, by_path):
     art_meta = ""
     if page["type"] == "article":
         art_meta = (f'<meta property="article:published_time" content="{page["date"]}"><meta property="article:modified_time" content="{page["updated"]}">'
-                    f'<meta property="article:author" content="Gül Eda Aydemir">')
+                    + ("" if page.get("author") == "desk" else '<meta property="article:author" content="Gül Eda Aydemir">'))
     return f"""<!DOCTYPE html>
 <html lang="{lang}">
 <head>
@@ -689,8 +689,7 @@ def head(page, pages, by_path):
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{title}</title>
 <meta name="description" content="{desc}">
-<meta name="author" content="Gül Eda Aydemir">
-<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+{'' if page.get("author") == "desk" else '<meta name="author" content="Gül Eda Aydemir">' + chr(10)}<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
 <meta name="apple-itunes-app" content="app-id={APP_ID}">
 <link rel="canonical" href="{canon}">
 {alt_links}
@@ -1143,7 +1142,7 @@ def feed(pages):
     <published>{p["date"]}T08:00:00Z</published>
     <updated>{p["updated"]}T08:00:00Z</updated>
     <summary>{esc(p["description"])}</summary>
-    <author><name>Gül Eda Aydemir</name></author>
+    <author><name>{"SHOOTS Guides" if p.get("author") == "desk" else "Gül Eda Aydemir"}</name></author>
   </entry>""")
     newest = items[0]["updated"] if items else TODAY
     xml = (f'<?xml version="1.0" encoding="utf-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom">\n  <title>SHOOTS Guides &amp; Journal</title>\n'
@@ -1236,6 +1235,7 @@ def main():
     print(f"built {len(pages)} pages")
     if "--no-validate" not in sys.argv:
         sys.path.insert(0, os.path.join(ROOT, "tools"))
+        sys.dont_write_bytecode = True
         import validate
         errors = validate.run(ROOT, pages, DRAFTS)
         if errors and "--strict" in sys.argv:

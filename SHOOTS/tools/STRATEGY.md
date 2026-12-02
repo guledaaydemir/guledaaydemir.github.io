@@ -17,7 +17,8 @@ every build).
   on the welcome screen; tap-to-focus from a remote; Photos album modes (default One per hour);
   Smart reminders (local notifications). All now on Features, Support, Facts, Home and llms.
 - **Claims that had become false:** "no filters" (three pages) and "SHOOTS does not ask for
-  notifications" (privacy policy EN/TR/ES). Corrected; the validator now blocks both phrases.
+  notifications" (privacy policy EN/TR/ES). Corrected. The validator flags "no filters"
+  only when it is said about SHOOTS; nothing checks the notifications claim automatically.
 - **Gates verified in code:** free = every delay, intervals 0.5 s–1 h, 5/10/25 photos, Photo
   mode, hands-free start, all remote controls, Tracking focus, grids, ghost overlay on the camera,
   announcements. SHOOTS+ = burst, 50+/Forever, ProRAW, 48 MP, all non-Photo modes, live
