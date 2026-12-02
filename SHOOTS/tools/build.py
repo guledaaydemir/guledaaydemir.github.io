@@ -46,6 +46,7 @@ CAMPAIGNS = {
     "": "web-shoots-home", "features/": "web-shoots-features", "about/": "web-shoots-about",
     "support/": "web-shoots-support", "privacy/": "web-shoots-privacy", "terms/": "web-shoots-terms",
     "guides/": "web-shoots-guides", "journal/": "web-shoots-journal",
+    "recipes/": "web-shoots-recipes", "facts/": "web-shoots-facts", "editorial-policy/": "web-shoots-editorial",
     "guides/best-self-timer-camera-apps-iphone/": "web-shoots-g-best-timer-apps",
     "guides/take-photos-of-yourself-alone/": "web-shoots-g-photos-alone",
     "guides/solo-travel-photos/": "web-shoots-g-solo-travel",
@@ -83,16 +84,18 @@ CAMPAIGNS = {
 }
 STORE_HREF = re.compile(r'href="https://apps\.apple\.com/(?:[a-z]{2}/)?app/id' + APP_ID + '"')
 
-def campaign_name(path):
+def campaign_name(path, cluster=None):
     if path in CAMPAIGNS:
         return CAMPAIGNS[path]
+    if cluster in CLUSTERS:
+        return CLUSTERS[cluster]["ct"]
     # New page without an entry: derive one and say so, so it can get a proper name above.
     name = ("web-shoots-" + re.sub(r"[^a-z0-9]+", "-", path.lower()).strip("-"))[:30].rstrip("-")
     print(f"note: {path or '(home)'} has no CAMPAIGNS entry, using ct={name}")
     return name
 
-def tag_store_links(out, path):
-    ct = campaign_name(path)
+def tag_store_links(out, path, cluster=None):
+    ct = campaign_name(path, cluster)
     tagged = f'href="https://apps.apple.com/app/apple-store/id{APP_ID}?pt={PROVIDER_TOKEN}&amp;ct={ct}&amp;mt=8"'
     return STORE_HREF.sub(tagged, out)
 
@@ -120,6 +123,8 @@ T = {
   "app_swipe": "Swipe through your camera roll to delete what you don't need and sort the rest into albums.",
   "app_shoots": "The hands-free self timer camera: prop it up, step in, pose. SHOOTS fires the whole photoshoot.",
   "lang_name": "English", "date_fmt": lambda d: date.fromisoformat(d).strftime("%-d %B %Y"),
+  "toc_t": "In this guide", "sources_t": "Sources", "guides_desk": "SHOOTS Guides", "topics_t": "Browse by topic",
+  "f_recipes": "Photo recipes", "f_facts": "Product facts", "f_editorial": "Editorial policy", "pillar_k": "Complete guide",
  },
  "tr": {
   "locale": "tr_TR", "home": "tr/", "features": "tr/ozellikler/", "guides": "tr/rehber/", "support": "tr/destek/", "about": "tr/hakkinda/",
@@ -177,7 +182,80 @@ OTHER_APPS = {
 def url(lang, key):
     return BASE + T[lang][key]
 
+# ---------------------------------------------------------------- topic clusters (English guides)
+# Each cluster gets a crawlable hub at /SHOOTS/<path>. Guides join one with "cluster" in their
+# front matter; "pillar": true marks the complete guide that heads it. `ct` is the App Store
+# campaign name for every guide in the cluster that has no page-level entry in CAMPAIGNS.
+CLUSTERS = {
+ "creator": {"path": "guides/content-creation/", "name": "Content creation", "ct": "web-shoots-cl-creator",
+   "title": "Content Creation Guides for Beginners | SHOOTS",
+   "h1": "Becoming a content creator",
+   "desc": "Beginner guides to becoming a content creator or influencer with just an iPhone: niche, personal brand, gear, routines and shooting content on your own.",
+   "lead": "Where to start, what you actually need and how to keep going when it's just you and a phone. Practical guides for new creators, with or without our app."},
+ "ugc": {"path": "guides/ugc-and-influencers/", "name": "UGC & influencer work", "ct": "web-shoots-cl-ugc",
+   "title": "UGC Creator & Influencer Photo Guides | SHOOTS",
+   "h1": "UGC & influencer work",
+   "desc": "How to become a UGC creator, build a portfolio on iPhone, photograph products for brands at home and prepare your first sponsored shoot, on your own.",
+   "lead": "Brand-ready photos and clips without a studio, a crew or a camera operator: portfolios, product shots, briefs and checklists."},
+ "batching": {"path": "guides/content-batching/", "name": "Content batching", "ct": "web-shoots-cl-batching",
+   "title": "Content Batching Guides for Creators | SHOOTS",
+   "h1": "Content batching",
+   "desc": "Batch a week or a month of social media content in one session: planning, multi-outfit shoots, hands-free capture, picking keepers and a repeatable workflow.",
+   "lead": "Shoot once, post all month. Planning, shooting and sorting a batch of content when you are the whole production team."},
+ "solo": {"path": "guides/solo-photography/", "name": "Solo photography", "ct": "web-shoots-cl-solo",
+   "title": "Solo Photography Guides: Photos of Yourself | SHOOTS",
+   "h1": "Solo photography",
+   "desc": "How to take photos of yourself with no photographer: full-body shots, candids, walking photos, headshots, framing blind and shooting in public with confidence.",
+   "lead": "Everything about being your own photographer: where to put the phone, how to frame what you can't see and how to look natural when nobody is directing you."},
+ "fashion": {"path": "guides/fashion-photography/", "name": "Fashion & outfits", "ct": "web-shoots-cl-fashion",
+   "title": "Outfit & Fashion Photography Guides | SHOOTS",
+   "h1": "Fashion & outfit photography",
+   "desc": "Outfit of the day, lookbooks, street style, golden hour and the digicam flash look: fashion photography guides for shooting yourself on iPhone.",
+   "lead": "OOTDs, lookbooks, street style and flash: how to photograph what you wear, by yourself, so the outfit and you both look right."},
+ "travel": {"path": "guides/travel-couples-groups/", "name": "Travel, couples & groups", "ct": "web-shoots-cl-travel",
+   "title": "Travel, Couple & Group Photo Guides | SHOOTS",
+   "h1": "Travel, couples & groups",
+   "desc": "Solo travel photos, couple photos without asking strangers, landmarks and beaches alone, and group photos with everyone in them, safely.",
+   "lead": "Photos where everyone is in the frame, including you: trips, partners, friends and families, without handing your phone to a stranger."},
+ "camera": {"path": "guides/iphone-camera/", "name": "iPhone camera skills", "ct": "web-shoots-cl-camera",
+   "title": "iPhone Camera Guides: Timer, Focus, Formats | SHOOTS",
+   "h1": "iPhone camera skills",
+   "desc": "The iPhone self-timer, interval shooting, focus and exposure lock, grids, aspect ratios, HEIF vs ProRAW, flash and burst, explained for self-portraits.",
+   "lead": "The camera settings that matter when you are in front of the lens instead of behind it."},
+ "remote": {"path": "guides/remote-control/", "name": "Remotes & hands-free", "ct": "web-shoots-cl-remote",
+   "title": "iPhone Camera Remotes & Hands-Free Start | SHOOTS",
+   "h1": "Remotes & hands-free control",
+   "desc": "Control your iPhone camera from an Apple Watch, iPad, second iPhone or AirPods, or start a shoot with your palm or your voice. What works and when.",
+   "lead": "Every way to fire the shutter from where you stand: your wrist, another device, your AirPods, a raised hand or a word."},
+ "posing": {"path": "guides/posing/", "name": "Posing", "ct": "web-shoots-cl-posing",
+   "title": "Posing Guides for Photos of Yourself | SHOOTS",
+   "h1": "Posing",
+   "desc": "How to pose when you take your own photos: hands, angles, standing and sitting poses, movement and how to stop looking stiff on a timer.",
+   "lead": "Poses that work when nobody is behind the camera telling you to drop your chin."},
+ "video": {"path": "guides/video-creation/", "name": "Video", "ct": "web-shoots-cl-video",
+   "title": "Hands-Free Video Guides: Film Yourself | SHOOTS",
+   "h1": "Hands-free video",
+   "desc": "Record yourself without a camera operator: Reels and TikToks, multiple clips on a timer, B-roll, and photos plus behind-the-scenes video in one session.",
+   "lead": "Film yourself without anyone pressing record: setups, starts, clips and behind-the-scenes."},
+ "consistency": {"path": "guides/consistent-photos/", "name": "Progress & consistency", "ct": "web-shoots-cl-consistency",
+   "title": "Progress Photos & Matching Framing Guides | SHOOTS",
+   "h1": "Progress & consistency",
+   "desc": "Take progress and before-and-after photos with matching framing: the same spot, angle and light every time, with a ghost overlay to line up.",
+   "lead": "The same photo, again and again, so the only thing that changes is the thing you are documenting."},
+ "apps": {"path": "guides/app-comparisons/", "name": "Apps & comparisons", "ct": "web-shoots-cl-compare",
+   "title": "Camera & Creator App Comparisons for iPhone | SHOOTS",
+   "h1": "Apps & comparisons",
+   "desc": "Honest comparisons of self-timer, remote and creator apps for iPhone, and when the built-in Camera is enough. SHOOTS is ours; we say so.",
+   "lead": "Which app for which job, including when you don't need one. SHOOTS, DUMP and Solo.Swipe are made by the author of this site, and each comparison says so."},
+}
+CLUSTER_ORDER = ["creator", "ugc", "batching", "solo", "fashion", "travel", "camera", "remote", "posing", "video", "consistency", "apps"]
+
+FACTS = json.load(open(os.path.join(SRC, "..", "facts.json"), encoding="utf-8"))
+RECIPES = {r["id"]: r for r in json.load(open(os.path.join(SRC, "..", "recipes.json"), encoding="utf-8"))["recipes"]}
+
 # ---------------------------------------------------------------- sources
+DRAFTS = []
+
 def load_pages():
     pages = []
     for f in sorted(glob.glob(os.path.join(SRC, "**", "*.html"), recursive=True)):
@@ -191,6 +269,9 @@ def load_pages():
             sys.exit(f"bad JSON in {f}: {e}")
         meta["body"] = raw[m.end():]
         meta["src"] = f
+        if meta.get("status") == "draft":
+            DRAFTS.append(meta)
+            continue
         meta.setdefault("type", "page")
         meta.setdefault("date", TODAY)
         meta.setdefault("updated", meta["date"])
@@ -254,10 +335,11 @@ def strip_tags(s):
 def post_card(p, feature=False):
     lang = p["lang"]
     t = T[lang]
-    by = "Gül Eda, xoxo" if p.get("author") == "gul" else ("SHOOTS Journal" if p.get("section") == "journal" else "Gül Eda Aydemir")
+    by = ("Gül Eda, xoxo" if p.get("author") == "gul" else "SHOOTS Journal" if p.get("section") == "journal"
+          else "SHOOTS Guides" if p.get("author") == "desk" else "Gül Eda Aydemir")
     slug = og_slug(p)
     return (f'<a class="post{" feature" if feature else ""} rv" href="{p["url"]}"><div class="ph"><img src="{BASE}assets/img/og/{slug}-600.webp" width="600" height="315" alt="" loading="lazy" decoding="async"></div>'
-            f'<div class="tx"><span class="k">{p.get("kicker", "")}</span><h3>{p["h1"]}</h3><p>{p.get("dek", p["description"])}</p>'
+            f'<div class="tx"><span class="k">{"★ " if p.get("pillar") else ""}{p.get("kicker", "")}</span><h3>{p["h1"]}</h3><p>{p.get("dek", p["description"])}</p>'
             f'<span class="by">{by} · {p.get("mins", 5)} {t["min"]}</span></div></a>')
 
 def render_posts(lang, which, pages, exclude=None, limit=None):
@@ -266,6 +348,154 @@ def render_posts(lang, which, pages, exclude=None, limit=None):
     if limit:
         items = items[:limit]
     return '<div class="posts">' + "".join(post_card(p) for p in items) + '</div>'
+
+# ---------------------------------------------------------------- recipes, hubs, facts
+PLUS_TAG = '<span class="plus-tag">SHOOTS+</span>'
+
+def fmt_secs(v):
+    if v == 0:
+        return "Instant"
+    if v < 0.5:
+        return f"Burst, about {round(v * 1000)} ms"
+    if v < 60:
+        return (f"{v:g} s")
+    if v < 3600:
+        return f"{v / 60:g} min"
+    return f"{v / 3600:g} h"
+
+def fmt_len(total):
+    total = round(total)
+    if total < 60:
+        return f"about {total} s"
+    m, sec = divmod(total, 60)
+    return f"about {m} min {sec} s" if sec else f"about {m} min"
+
+def recipe_rows(r):
+    """[(label, value, needs SHOOTS+)] for a recipe, with SHOOTS+ worked out from the values."""
+    video = r["mode"] in ("Video", "Cinematic")
+    rows = [("Use it for", r["use"], False), ("Equipment", r["equipment"], False), ("Camera", r["camera"], False),
+            ("Capture mode", r["mode"], r["mode"] != "Photo"), ("Aspect ratio", r["aspect"], False),
+            ("Photoshoot start", fmt_secs(r["delay"]), False)]
+    if video:
+        rows += [("Clip length", fmt_secs(r["clip_length"]), False), ("Number of clips", str(r["clips"]), False)]
+    else:
+        rows += [("Timer mode", fmt_secs(r["interval"]), r["interval"] < 0.5),
+                 ("Photo limit", str(r["photos"]), r["photos"] > 25)]
+    if r.get("resolution"):
+        rows.append(("Video quality", r["resolution"], False))
+    if r.get("style"):
+        rows.append(("Style", r["style"], True))
+    rows += [("Focus", r["focus"], False), ("Flash", r["flash"], False), ("Start it", r["start"], False)]
+    if r.get("shutter"):
+        rows.append(("Shutter click", r["shutter"], False))
+    if r.get("extra"):
+        rows.append(("Also turn on", r["extra"], "Talk to me" in r["extra"]))
+    rows.append(("Light", r["light"], False))
+    if video:
+        length = r["clips"] * (r["delay"] + r["clip_length"])
+    else:
+        length = r["delay"] + (r["photos"] - 1) * r["interval"]
+    rows.append(("Shoot length", fmt_len(length) + (" (each clip after its own countdown)" if video else f" ({fmt_secs(r['delay']).lower()} start + {r['photos'] - 1} × {(str(round(r['interval'], 3)) + ' s') if r['interval'] < 0.5 else fmt_secs(r['interval'])})"), False))
+    return rows
+
+def recipe_needs_plus(r):
+    return any(p for _, _, p in recipe_rows(r))
+
+def render_recipe(rid, full=False, used_in=None):
+    r = RECIPES.get(rid)
+    if not r:
+        sys.exit(f"unknown recipe: {rid}")
+    rows = "".join(f'<tr><th scope="row">{k}</th><td>{v}{" " + PLUS_TAG if p else ""}</td></tr>' for k, v, p in recipe_rows(r))
+    plus = recipe_needs_plus(r)
+    note = ('<p class="r-note">Items marked SHOOTS+ need the optional upgrade; everything else is free.</p>' if plus
+            else '<p class="r-note">Every setting in this recipe is free in SHOOTS.</p>')
+    tag = PLUS_TAG if plus else '<span class="free-tag">Free</span>'
+    head = f'<h2 id="{rid}">{r["name"]}</h2>' if full else f'<p class="r-hd"><span>Recipe · {r["name"]}</span>{tag}</p>'
+    used = ""
+    if full and used_in:
+        used = '<p class="r-used">Used in: ' + ", ".join(f'<a href="{q["url"]}">{strip_tags(q["h1"])}</a>' for q in used_in) + "</p>"
+    link = "" if full else f'<p class="r-more"><a href="{BASE}recipes/#{rid}">All photo recipes ›</a></p>'
+    return (f'<div class="recipe">{head}<div class="cmp-wrap"><table class="cmp recipe-t"><caption class="sr-only">SHOOTS settings: {r["name"]}</caption><tbody>{rows}'
+            f'<tr><th scope="row">How to shoot it</th><td>{r["workflow"]}</td></tr></tbody></table></div>{note}{used}{link}</div>')
+
+def render_recipe_library(pages):
+    out = ['<nav class="toc" aria-label="Recipes"><b>Recipes</b><ol>']
+    out += [f'<li><a href="#{rid}">{r["name"]}</a></li>' for rid, r in RECIPES.items()]
+    out.append("</ol></nav>")
+    for rid in RECIPES:
+        used = [q for q in pages if q["lang"] == "en" and q["type"] == "article" and f"{{{{recipe:{rid}}}}}" in q["body"]]
+        out.append(render_recipe(rid, full=True, used_in=used))
+    return "\n".join(out)
+
+def guides_en(pages):
+    return [p for p in pages if p["lang"] == "en" and p["type"] == "article"]
+
+def cluster_items(pages, key):
+    items = [p for p in guides_en(pages) if p.get("cluster") == key]
+    items.sort(key=lambda p: (0 if p.get("pillar") else 1, 0 if p.get("section") == "guides" else 1, p.get("order", 50), p["h1"]))
+    return items
+
+def render_topics(pages, current=None):
+    chips = []
+    for k in CLUSTER_ORDER:
+        n = len(cluster_items(pages, k))
+        if not n:
+            continue
+        cur = ' aria-current="page"' if k == current else ""
+        chips.append(f'<li><a href="{BASE + CLUSTERS[k]["path"]}"{cur}>{CLUSTERS[k]["name"]} <span>{n}</span></a></li>')
+    return f'<ul class="topic-nav">{"".join(chips)}</ul>'
+
+def render_featured(pages):
+    pillars = [p for p in guides_en(pages) if p.get("pillar")]
+    pillars.sort(key=lambda p: CLUSTER_ORDER.index(p["cluster"]) if p.get("cluster") in CLUSTER_ORDER else 99)
+    return '<div class="posts">' + "".join(post_card(p) for p in pillars) + "</div>"
+
+def render_by_cluster(pages):
+    out = []
+    for k in CLUSTER_ORDER:
+        items = [p for p in cluster_items(pages, k) if p.get("section") == "guides"]
+        if not items:
+            continue
+        c = CLUSTERS[k]
+        pill = f' <span class="pill">{T["en"]["pillar_k"]}</span>'
+        lis = "".join(f'<li data-q="{html.escape(strip_tags(p["h1"] + " " + p["description"]).lower(), quote=True)}"><a href="{p["url"]}">{p["h1"]}</a>'
+                      f'{pill if p.get("pillar") else ""}<span class="d">{p["description"]}</span></li>' for p in items)
+        out.append(f'<section class="topic-block" aria-labelledby="t-{k}"><h3 id="t-{k}"><a href="{BASE + c["path"]}">{c["name"]}</a></h3><ul class="guide-list">{lis}</ul></section>')
+    return '<div class="topic-blocks">' + "".join(out) + "</div>"
+
+def render_recent(pages, n):
+    items = sorted([p for p in guides_en(pages)], key=lambda p: (p["updated"], p["date"]), reverse=True)[:n]
+    return '<div class="posts">' + "".join(post_card(p) for p in items) + "</div>"
+
+def guide_search():
+    return ('<form class="guide-search" role="search" onsubmit="return false"><label for="gq" class="sr-only">Search the guides</label>'
+            '<input id="gq" type="search" placeholder="Search guides: outfit, Apple Watch, UGC, headshot…" autocomplete="off">'
+            '<p class="gs-count" aria-live="polite"></p></form>')
+
+def render_facts():
+    a = FACTS["app"]
+    rows = [("App Store name", f'{a["store_name"]} ({a["subtitle"]})'), ("Made by", f'{a["developer"]["name"]}, {a["developer"]["type"].lower()}'),
+            ("Platforms", "; ".join(a["platforms"])), ("Not available on", ", ".join(a["not_available_on"])),
+            ("Price", a["price"]), ("On the App Store since", T["en"]["date_fmt"](a["first_release"])),
+            ("Current version", f'{a["current_version"]} ({T["en"]["date_fmt"](a["current_version_date"])})'),
+            ("App languages", ", ".join(a["app_languages"])), ("Category", f'{a["category"]}, rated {a["age_rating"]}'),
+            ("App Store", f'<a href="{a["app_store_url"]}">{a["app_store_url"]}</a>'), ("Not to be confused with", "; ".join(a["not_to_confuse_with"]))]
+    out = ['<h2 id="at-a-glance">SHOOTS at a glance</h2><div class="cmp-wrap"><table class="cmp"><tbody>']
+    out += [f'<tr><th scope="row">{k}</th><td>{v}</td></tr>' for k, v in rows]
+    out.append("</tbody></table></div>")
+    out.append('<h2 id="features">Every feature, free or SHOOTS+</h2><div class="cmp-wrap"><table class="cmp"><thead><tr><th scope="col">Feature</th><th scope="col">What it does</th><th scope="col">Free</th><th scope="col">SHOOTS+</th></tr></thead><tbody>')
+    for f in FACTS["features"]:
+        out.append(f'<tr id="f-{f["id"]}"><th scope="row">{f["name"]}</th><td>{html.escape(f["what"])}</td><td>{html.escape(str(f.get("free", "")))}</td><td>{html.escape(str(f.get("plus", "—")))}</td></tr>')
+    out.append("</tbody></table></div>")
+    out.append('<h2 id="does-not">What SHOOTS does not do</h2><ul>' + "".join(f"<li>{x}</li>" for x in FACTS["does_not"]) + "</ul>")
+    n = FACTS["native_camera_comparison"]
+    out.append(f'<h2 id="native-camera">SHOOTS or the built-in iPhone Camera?</h2><p>{n["native_timer"]} {n["native_watch"]}</p>'
+               f'<p><b>When the built-in Camera is enough:</b> {n["when_native_is_enough"]}</p><p><b>When SHOOTS helps:</b> {n["when_shoots_helps"]}</p>'
+               f'<p class="updated">Source for the built-in Camera: Apple, <a href="https://support.apple.com/guide/iphone/take-photos-iph263472f78/ios">iPhone User Guide: Take photos with your iPhone camera</a>.</p>')
+    priv = next(f for f in FACTS["features"] if f["id"] == "privacy")
+    out.append('<h2 id="permissions">Permissions and why</h2><ul>' + "".join(f"<li>{x}</li>" for x in priv["permissions"]) + "</ul>")
+    out.append(f'<p class="updated">Checked against the app’s source code and its App Store listing on {T["en"]["date_fmt"](FACTS["verified"])}. Machine-readable copy: <a href="{BASE}features.json">features.json</a>.</p>')
+    return "\n".join(out)
 
 def shortcodes(body, lang, page, pages):
     def rep(m):
@@ -304,6 +534,25 @@ def shortcodes(body, lang, page, pages):
             return render_posts(lang, which.strip(), pages, limit=int(lim) if lim else None)
         if kind == "star":
             return star_svg(arg.strip() or "st")
+        if kind == "recipe":
+            return render_recipe(arg.strip())
+        if kind == "recipes":
+            return render_recipe_library(pages)
+        if kind == "topics":
+            return render_topics(pages, arg.strip() or None)
+        if kind == "featured":
+            return render_featured(pages)
+        if kind == "bycluster":
+            return render_by_cluster(pages)
+        if kind == "recent":
+            return render_recent(pages, int(arg or 6))
+        if kind == "guidesearch":
+            return guide_search()
+        if kind == "facts":
+            return render_facts()
+        if kind == "hubposts":
+            items = cluster_items(pages, arg.strip())
+            return '<div class="posts">' + "".join(post_card(q) for q in items) + "</div>"
         if kind == "url":
             return url(lang, arg.strip())
         if kind == "store_url":
@@ -377,9 +626,12 @@ def head(page, pages, by_path):
       person(),
     ]
     crumbs = [{"name": "SHOOTS", "url": SITE + url(lang, "home")}]
-    if page["type"] == "article":
+    if page["type"] in ("article", "hub"):
         sec = "journal" if page.get("section") == "journal" and lang == "en" else "guides"
         crumbs.append({"name": t["journal_t"] if sec == "journal" else t["guides_t"], "url": SITE + url(lang, sec)})
+        cl = cluster_of(page)
+        if page["type"] == "article" and cl and sec == "guides":
+            crumbs.append({"name": CLUSTERS[cl]["name"], "url": SITE + BASE + CLUSTERS[cl]["path"]})
     if page["path"] != T[lang]["home"]:
         crumbs.append({"name": page.get("crumb", page["h1"]), "url": canon})
     webpage = {"@type": "WebPage", "@id": canon + "#webpage", "url": canon, "name": page["title"], "description": page["description"],
@@ -392,11 +644,33 @@ def head(page, pages, by_path):
     if page["type"] in ("home",) or page.get("app_schema"):
         graph.append(app_schema())
     if page["type"] == "article":
-        graph.append({"@type": "BlogPosting" if page.get("section") == "journal" else "Article", "@id": canon + "#article",
-                      "headline": page["h1"], "description": page["description"], "image": og, "inLanguage": lang,
-                      "datePublished": page["date"], "dateModified": page["updated"], "mainEntityOfPage": {"@id": canon + "#webpage"},
-                      "author": {"@id": SITE + "/#person"}, "publisher": {"@id": SITE + "/#person"},
-                      "about": {"@id": SITE + BASE + "#app"}, "wordCount": page.get("words", 0)})
+        art = {"@type": "BlogPosting" if page.get("section") == "journal" else "Article", "@id": canon + "#article",
+               "headline": strip_tags(page["h1"]), "description": page["description"], "image": og, "inLanguage": lang,
+               "datePublished": page["date"], "dateModified": page["updated"], "mainEntityOfPage": {"@id": canon + "#webpage"},
+               "author": {"@id": SITE + "/#person"}, "publisher": {"@id": SITE + "/#person"},
+               "about": {"@id": SITE + BASE + "#app"}, "wordCount": page.get("words", 0)}
+        cl = cluster_of(page)
+        if cl:
+            art["articleSection"] = CLUSTERS[cl]["name"]
+            art["isPartOf"] = {"@id": SITE + BASE + CLUSTERS[cl]["path"] + "#webpage"}
+        if page.get("sources"):
+            art["citation"] = [s["url"] for s in page["sources"]]
+        shots = re.findall(r"\{\{(?:shot|pair):([^|}]+)", page["body"])
+        names = [n.strip() for grp in shots for n in grp.split(",")]
+        if page.get("cover"):
+            names.insert(0, page["cover"])
+        if names:
+            seen_n = []
+            for n in names:
+                if n not in seen_n:
+                    seen_n.append(n)
+            art["image"] = [og] + [{"@type": "ImageObject", "url": SITE + BASE + f"assets/img/shots/{n}-1206.webp",
+                                    "caption": "SHOOTS app screenshot: " + n.replace("-", " ")} for n in seen_n[:4]]
+        graph.append(art)
+    if page["type"] == "hub" or page.get("itemlist"):
+        items = page.get("itemlist") or []
+        graph.append({"@type": "ItemList", "@id": canon + "#list", "name": strip_tags(page["h1"]), "numberOfItems": len(items),
+                      "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": SITE + q["url"], "name": strip_tags(q["h1"])} for i, q in enumerate(items)]})
     if page.get("faq"):
         graph.append({"@type": "FAQPage", "@id": canon + "#faq", "inLanguage": lang, "mainEntity": [
             {"@type": "Question", "name": strip_tags(q["q"]), "acceptedAnswer": {"@type": "Answer", "text": strip_tags(q["a"])}}
@@ -443,7 +717,8 @@ def head(page, pages, by_path):
 </script>
 <script>document.documentElement.classList.add('js');setTimeout(function(){{var d=document.documentElement;if(!d.classList.contains('js-ready'))d.classList.remove('js')}},3000)</script>
 {FONTS}
-{preload}<link rel="stylesheet" href="{BASE}assets/shoots.css?v={asset_v('shoots.css')}">
+{preload}<link rel="alternate" type="application/atom+xml" title="SHOOTS Guides" href="{SITE + BASE}feed.xml">
+<link rel="stylesheet" href="{BASE}assets/shoots.css?v={asset_v('shoots.css')}">
 <script src="{BASE}assets/shoots.js?v={asset_v('shoots.js')}" defer></script>
 </head>
 """
@@ -493,13 +768,13 @@ def footer(page):
    <div><h2>{t['foot_app']}</h2><ul>
     <li><a href="{url(lang, 'features')}">{t['f_features']}</a></li>
     <li><a href="{url(lang, 'guides')}">{t['f_guides']}</a></li>
-    {f'<li><a href="{url(lang, "journal")}">{t["f_journal"]}</a></li>' if lang == 'en' else ''}
+    {f'<li><a href="{url(lang, "journal")}">{t["f_journal"]}</a></li><li><a href="{BASE}recipes/">{t["f_recipes"]}</a></li><li><a href="{BASE}facts/">{t["f_facts"]}</a></li>' if lang == 'en' else ''}
     <li><a href="{url(lang, 'support')}">{t['f_support']}</a></li>
     <li><a href="{url(lang, 'about')}">{t['f_about']}</a></li></ul></div>
    <div><h2>{t['foot_legal']}</h2><ul>
     <li><a href="{url(lang, 'privacy')}">{t['f_privacy']}</a></li>
     <li><a href="{BASE}terms/">{t['f_terms']}</a></li>
-    <li><a href="mailto:{EMAIL}">{t['f_contact']}</a></li></ul></div>
+    <li><a href="mailto:{EMAIL}">{t['f_contact']}</a></li>{f'<li><a href="{BASE}editorial-policy/">{t["f_editorial"]}</a></li>' if lang == 'en' else ''}</ul></div>
    <div class="apps"><h2>{t['foot_more']}</h2><ul>
     <li><a href="/DUMP/{tr}"><img src="/DUMP/appicon-128.webp" width="26" height="26" alt="" loading="lazy">DUMP · {t['f_dump']}</a></li>
     <li><a href="/solo.swipe/{tr}"><img src="/solo.swipe/appicon-128.webp" width="26" height="26" alt="" loading="lazy">Solo.Swipe · {t['f_swipe']}</a></li>
@@ -521,19 +796,54 @@ def footer(page):
 def words_of(body):
     return len(strip_tags(body).split())
 
+def slugify(text):
+    text = html.unescape(re.sub(r"<[^>]+>", "", text)).lower()
+    text = text.replace("“", "").replace("”", "").replace("’", "").replace("'", "")
+    return re.sub(r"[^a-z0-9]+", "-", text).strip("-")[:60] or "section"
+
+def add_heading_ids(body):
+    """Gives every <h2> in an article body a stable id (for the table of contents and
+    deep links). Returns the new body and [(id, text)]."""
+    seen, toc = set(), []
+    def rep(m):
+        attrs, inner = m.group(1) or "", m.group(2)
+        if "id=" in attrs:
+            hid = re.search(r'id="([^"]+)"', attrs).group(1)
+        else:
+            hid = slugify(inner)
+            base, n = hid, 2
+            while hid in seen:
+                hid, n = f"{base}-{n}", n + 1
+            attrs = f' id="{hid}"' + attrs
+        seen.add(hid)
+        toc.append((hid, strip_tags(inner)))
+        return f"<h2{attrs}>{inner}</h2>"
+    body = re.sub(r"<h2([^>]*)>(.*?)</h2>", rep, body, flags=re.S)
+    return body, toc
+
+def cluster_of(page):
+    c = page.get("cluster")
+    return c if c in CLUSTERS and page.get("lang") == "en" else None
+
 def article(page, pages, body):
     lang = page["lang"]
     t = T[lang]
     journal = page.get("section") == "journal"
     sec = "journal" if journal and lang == "en" else "guides"
     sec_name = t["journal_t"] if sec == "journal" else t["guides_t"]
+    cl = cluster_of(page)
     if page.get("author") == "gul":
         by = f'<img src="{BASE}appicon-128.webp" alt="" width="38" height="38"><span>{t["by"]} <b>Gül Eda</b>, xoxo</span>'
     elif journal:
         by = f'<img src="{BASE}appicon-128.webp" alt="" width="38" height="38"><span>{t["by"]} <b>{t["desk"]}</b> · {t["edited"]}</span>'
+    elif page.get("author") == "desk":
+        by = f'<img src="{BASE}appicon-128.webp" alt="" width="38" height="38"><span>{t["by"]} <b>{t.get("guides_desk", "SHOOTS Guides")}</b> · {t["edited"]}</span>'
     else:
         by = f'<img src="{BASE}appicon-128.webp" alt="" width="38" height="38"><span>{t["by"]} <b>Gül Eda Aydemir</b></span>'
     d = t["date_fmt"](page["date"])
+    upd = ""
+    if page.get("updated") and page["updated"] != page["date"]:
+        upd = f'<i class="dot"></i><span>{t["updated"]} <time datetime="{page["updated"]}">{t["date_fmt"](page["updated"])}</time></span>'
     cover = ""
     if page.get("cover"):
         c = page["cover"]
@@ -541,21 +851,44 @@ def article(page, pages, body):
     sign = ""
     if page.get("author") == "gul":
         sign = f'<div class="signoff"><span class="sig">xoxo, Gül Eda</span><small>{t["sig_small"]}</small></div>'
-    related = [p for p in pages if p["lang"] == lang and p["type"] == "article" and p is not page]
-    related.sort(key=lambda p: (0 if p.get("section") == page.get("section") else 1, p.get("order", 50)))
-    related_html = "".join(post_card(p) for p in related[:3])
+    # Table of contents for long reads: every h2 gets an id; the list goes after the short answer.
+    body, heads = add_heading_ids(body)
+    if page.get("words", 0) >= 1100 and len(heads) >= 4 and page.get("toc", True):
+        items = "".join(f'<li><a href="#{h}">{html.escape(x)}</a></li>' for h, x in heads)
+        toc = f'<nav class="toc" aria-label="{t.get("toc_t", "Contents")}"><b>{t.get("toc_t", "Contents")}</b><ol>{items}</ol></nav>'
+        m = re.search(r'(<div class="tldr">.*?</div>)', body, re.S)
+        body = body[:m.end()] + "\n" + toc + body[m.end():] if m else toc + body
+    sources = ""
+    if page.get("sources"):
+        lis = "".join(f'<li><a href="{html.escape(s["url"], quote=True)}" rel="noopener">{s["name"]}</a></li>' for s in page["sources"])
+        sources = f'<section class="sources" aria-labelledby="src-h"><h2 id="src-h">{t.get("sources_t", "Sources")}</h2><ul>{lis}</ul></section>'
+    # Related: the page's own picks first, then its cluster, then its section.
+    by_path = {p["path"]: p for p in pages}
+    related, seen = [], {page["path"]}
+    for rp in page.get("related", []):
+        q = by_path.get(rp)
+        if q and q["path"] not in seen and q["lang"] == lang:
+            related.append(q); seen.add(q["path"])
+    rest = [p for p in pages if p["lang"] == lang and p["type"] == "article" and p["path"] not in seen]
+    rest.sort(key=lambda p: (0 if cl and p.get("cluster") == cl else 1, 0 if p.get("section") == page.get("section") else 1, p.get("order", 50)))
+    related += rest[:max(0, 3 - len(related))]
+    related_html = "".join(post_card(p) for p in related[:6])
+    crumbs = f'<li><a href="{url(lang, "home")}">SHOOTS</a></li><li><a href="{url(lang, sec)}">{sec_name}</a></li>'
+    if cl and not journal:
+        crumbs += f'<li><a href="{BASE + CLUSTERS[cl]["path"]}">{CLUSTERS[cl]["name"]}</a></li>'
     return f"""<main id="main" class="article{' journal' if journal else ''}">
  <div class="wrap narrow">
   <header class="article-head">
-   <ol class="crumbs"><li><a href="{url(lang, 'home')}">SHOOTS</a></li><li><a href="{url(lang, sec)}">{sec_name}</a></li></ol>
+   <nav aria-label="Breadcrumb"><ol class="crumbs">{crumbs}</ol></nav>
    <p class="kicker">{page.get('kicker', '')}</p>
    <h1>{page['h1']}</h1>
    {f'<p class="dek">{page["dek"]}</p>' if page.get('dek') else ''}
-   <div class="byline">{by}<i class="dot"></i><time datetime="{page['date']}">{d}</time><i class="dot"></i><span>{page['mins']} {t['min']}</span></div>
+   <div class="byline">{by}<i class="dot"></i><time datetime="{page['date']}">{d}</time>{upd}<i class="dot"></i><span>{page['mins']} {t['min']}</span></div>
   </header>
   {cover}
   <div class="prose">
 {body}
+{sources}
   </div>
   {sign}
   <div class="author-box"><img src="{BASE}appicon-128.webp" alt="" width="56" height="56" loading="lazy"><p>{t['author_box'].format(e=EMAIL)}</p></div>
@@ -734,22 +1067,139 @@ def llms(pages):
     if not os.path.exists(head_f):
         return
     out = [open(head_f, encoding="utf-8").read().rstrip(), ""]
-    groups = [("English guides", "en", "guides"), ("English journal", "en", "journal"), ("Türkçe rehberler (Turkish)", "tr", None), ("Guías en español (Spanish)", "es", None)]
+    groups = [(f"Guides: {CLUSTERS[k]['name']}", "en", ("cluster", k)) for k in CLUSTER_ORDER]
+    groups += [("Other English guides", "en", ("nocluster", None)), ("English journal", "en", "journal"), ("Türkçe rehberler (Turkish)", "tr", None), ("Guías en español (Spanish)", "es", None)]
+    out.insert(1, f"\nFull reference with every feature, recipe and guide answer: {SITE + BASE}llms-full.txt · Product facts page: {SITE + BASE}facts/ · JSON: {SITE + BASE}features.json\n")
     for title, lang, sec in groups:
-        items = [p for p in pages if p["lang"] == lang and p["type"] == "article" and (sec is None or p.get("section") == sec)]
+        def keep(p):
+            if isinstance(sec, tuple) and sec[0] == "cluster":
+                return p.get("section") == "guides" and p.get("cluster") == sec[1]
+            if isinstance(sec, tuple):
+                return p.get("section") == "guides" and p.get("cluster") not in CLUSTERS
+            return sec is None or p.get("section") == sec
+        items = [p for p in pages if p["lang"] == lang and p["type"] == "article" and keep(p)]
         if not items:
             continue
         items.sort(key=lambda p: (p.get("order", 50), p["h1"]))
         out.append(f"## {title}\n")
         for p in items:
             by = " (by Gül Eda Aydemir, personal post)" if p.get("author") == "gul" else ""
-            out.append(f"- [{p['h1']}]({SITE + p['url']}): {p['description']}{by}")
+            out.append(f"- [{strip_tags(p['h1'])}]({SITE + p['url']}): {p['description']}{by}")
         out.append("")
     open(os.path.join(ROOT, "llms.txt"), "w", encoding="utf-8").write("\n".join(out).rstrip() + "\n")
+
+# ---------------------------------------------------------------- topic hubs
+HUB_BODY = """<main id="main">
+<header class="page-head">
+ <div class="vf" aria-hidden="true"><span class="tl">ISO 1600</span><span class="tr">[{n}]</span><span class="bl">1/250 · F2.8</span><span class="br stamp" data-today>'26 12 01</span></div>
+ <div class="wrap">
+  <nav aria-label="Breadcrumb"><ol class="crumbs"><li><a href="/SHOOTS/">SHOOTS</a></li><li><a href="/SHOOTS/guides/">Guides</a></li><li>{name}</li></ol></nav>
+  <p class="eyebrow">Guides · {name}</p>
+  <h1 class="poster">{h1}</h1>
+  <p class="lead">{lead}</p>
+ </div>
+</header>
+<section class="sec tight" aria-labelledby="hub-h">
+ <div class="wrap">
+  <h2 class="sr-only" id="hub-h">{name}: all guides</h2>
+  {{{{hubposts:{key}}}}}
+ </div>
+</section>
+<section class="sec alt tight" aria-labelledby="more-h">
+ <div class="wrap">
+  <h2 class="poster h2" id="more-h" style="font-size:clamp(32px,4.4vw,52px);margin-bottom:22px">{topics_t}</h2>
+  {{{{topics:{key}}}}}
+  <p style="margin-top:26px"><a class="btn ghost" href="/SHOOTS/guides/">All guides ›</a> <a class="btn ghost" href="/SHOOTS/recipes/">Photo recipes ›</a></p>
+ </div>
+</section>
+</main>
+"""
+
+def make_hubs(pages):
+    hubs = []
+    for k in CLUSTER_ORDER:
+        items = cluster_items(pages, k)
+        if not items:
+            continue
+        c = CLUSTERS[k]
+        body = HUB_BODY.format(n=len(items), name=c["name"], h1=c["h1"], lead=c["lead"], key=k, topics_t=T["en"]["topics_t"])
+        hubs.append({"lang": "en", "path": c["path"], "type": "hub", "nav": "guides", "cluster": k, "section": "guides",
+                     "title": c["title"], "h1": c["h1"], "og_title": c["h1"], "og_line": c["name"] + " · SHOOTS guides",
+                     "crumb": c["name"], "description": c["desc"], "pagetype": "CollectionPage", "body": body, "src": "(hub)",
+                     "date": min(q["date"] for q in items), "updated": max(q["updated"] for q in items),
+                     "url": BASE + c["path"], "itemlist": items})
+    return hubs
+
+# ---------------------------------------------------------------- Atom feed
+def feed(pages):
+    items = sorted(guides_en(pages), key=lambda p: (p["updated"], p["date"]), reverse=True)[:60]
+    esc = lambda x: html.escape(strip_tags(x), quote=True)
+    entries = []
+    for p in items:
+        entries.append(f"""  <entry>
+    <title>{esc(p["h1"])}</title>
+    <link href="{SITE + p["url"]}"/>
+    <id>{SITE + p["url"]}</id>
+    <published>{p["date"]}T08:00:00Z</published>
+    <updated>{p["updated"]}T08:00:00Z</updated>
+    <summary>{esc(p["description"])}</summary>
+    <author><name>Gül Eda Aydemir</name></author>
+  </entry>""")
+    newest = items[0]["updated"] if items else TODAY
+    xml = (f'<?xml version="1.0" encoding="utf-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom">\n  <title>SHOOTS Guides &amp; Journal</title>\n'
+           f'  <subtitle>How to be your own photographer: solo photography, content creation and hands-free iPhone shooting.</subtitle>\n'
+           f'  <link href="{SITE + BASE}"/>\n  <link rel="self" href="{SITE + BASE}feed.xml"/>\n  <id>{SITE + BASE}</id>\n  <updated>{newest}T08:00:00Z</updated>\n'
+           + "\n".join(entries) + "\n</feed>\n")
+    open(os.path.join(ROOT, "feed.xml"), "w", encoding="utf-8").write(xml)
+
+# ---------------------------------------------------------------- features.json + llms-full.txt
+def features_json(pages):
+    guides = [{"title": strip_tags(p["h1"]), "url": SITE + p["url"], "description": p["description"], "topic": CLUSTERS[p["cluster"]]["name"] if p.get("cluster") in CLUSTERS else None,
+               "pillar": bool(p.get("pillar")), "section": p.get("section"), "published": p["date"], "updated": p["updated"], "features": p.get("features", [])}
+              for p in sorted(guides_en(pages), key=lambda p: (CLUSTER_ORDER.index(p["cluster"]) if p.get("cluster") in CLUSTER_ORDER else 99, p.get("order", 50)))]
+    recipes = []
+    for rid, r in RECIPES.items():
+        recipes.append({"id": rid, "name": r["name"], "url": SITE + BASE + "recipes/#" + rid, "needs_shoots_plus": recipe_needs_plus(r),
+                        "settings": {k: strip_tags(v) for k, v, _ in recipe_rows(r)}, "workflow": r["workflow"]})
+    data = {"_about": "Machine-readable facts about the SHOOTS iPhone app, generated from the same source as https://guledaaydemir.github.io/SHOOTS/facts/ .",
+            **{k: v for k, v in FACTS.items() if k != "_about"}, "guides": guides, "recipes": recipes}
+    json.dump(data, open(os.path.join(ROOT, "features.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+def llms_full(pages):
+    head_f = os.path.join(ROOT, "tools", "llms-head.md")
+    out = [open(head_f, encoding="utf-8").read().rstrip(), "", "## Every feature (free or SHOOTS+)", ""]
+    for f in FACTS["features"]:
+        line = f"- **{f['name']}**: {f['what']} Free: {f.get('free', '')}."
+        if f.get("plus"):
+            line += f" SHOOTS+: {f['plus']}."
+        out.append(line)
+    out += ["", "## What SHOOTS does not do", ""] + [f"- {x}" for x in FACTS["does_not"]]
+    n = FACTS["native_camera_comparison"]
+    out += ["", "## SHOOTS or the built-in iPhone Camera?", "", n["native_timer"] + " " + n["native_watch"], "",
+            "When the built-in Camera is enough: " + n["when_native_is_enough"], "", "When SHOOTS helps: " + n["when_shoots_helps"], ""]
+    out += ["## Photo recipes (suggested settings)", ""]
+    for rid, r in RECIPES.items():
+        sets = "; ".join(f"{k}: {strip_tags(v)}{' (SHOOTS+)' if p else ''}" for k, v, p in recipe_rows(r) if k not in ("Use it for",))
+        out.append(f"- [{r['name']}]({SITE + BASE}recipes/#{rid}) — {r['use']} {sets}. {r['workflow']}")
+    out += ["", "## Guides by topic, with their short answers", ""]
+    for k in CLUSTER_ORDER:
+        items = cluster_items(pages, k)
+        if not items:
+            continue
+        out += [f"### {CLUSTERS[k]['name']} ({SITE + BASE + CLUSTERS[k]['path']})", ""]
+        for p in items:
+            out.append(f"- [{strip_tags(p['h1'])}]({SITE + p['url']}): {p['description']}")
+            for q in p.get("faq", [])[:3]:
+                if "q" in q:
+                    out.append(f"  - Q: {strip_tags(q['q'])} A: {strip_tags(q['a'])}")
+        out.append("")
+    out.append(f"Generated from the site's sources on {date.today().isoformat()}.")
+    open(os.path.join(ROOT, "llms-full.txt"), "w", encoding="utf-8").write("\n".join(out).rstrip() + "\n")
 
 # ---------------------------------------------------------------- main
 def main():
     pages = load_pages()
+    pages += make_hubs(pages)
     by_path = {p["path"]: p for p in pages}
     # hreflang must be two-way and complete: every translation of a page links to every other.
     clusters = {}
@@ -774,13 +1224,22 @@ def main():
     for p in pages:
         body = shortcodes(p["body"], p["lang"], p, pages)
         main_html = article(p, pages, body) if p["type"] == "article" else body
-        out = tag_store_links(head(p, pages, by_path) + header(p, by_path) + main_html + footer(p), p["path"])
+        out = tag_store_links(head(p, pages, by_path) + header(p, by_path) + main_html + footer(p), p["path"], p.get("cluster"))
         dest = os.path.join(ROOT, p["path"], "index.html")
         os.makedirs(os.path.dirname(dest), exist_ok=True)
         open(dest, "w", encoding="utf-8").write(out)
     sitemap(pages)
     llms(pages)
+    llms_full(pages)
+    features_json(pages)
+    feed(pages)
     print(f"built {len(pages)} pages")
+    if "--no-validate" not in sys.argv:
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
+        import validate
+        errors = validate.run(ROOT, pages, DRAFTS)
+        if errors and "--strict" in sys.argv:
+            sys.exit(1)
 
 if __name__ == "__main__":
     main()

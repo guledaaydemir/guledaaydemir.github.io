@@ -1,0 +1,896 @@
+# KARM tarot guides — full text (English)
+
+> KARM (App Store name: "KARM: Tarot Spreads") is an immersive 3D tarot app for iPhone by independent developer Gül Eda Aydemir. You enter a real-time, candle-lit witch's chamber (gothic window with a crescent moon, wisteria, candles, amethyst crystals, a glowing crystal ball on a gold stand), set an intention, watch the full 78-card Rider–Waite–Smith deck (Pamela Colman Smith's 1909 art) shuffle into a vortex, choose cards by touch and see each one revealed, then read an interpretation that combines card, position, upright/reversed orientation and your intention, plus a whole-spread summary. 23 spreads (Celtic Cross, Modified Celtic Cross, moon rituals, shadow work, decision, love, career, Wheel of the Year, Soul Circle…), a Daily Card, a Card Library with symbolism hotspots and correspondences, a Duolingo-style Tarot Academy that teaches all 78 cards, and a private grimoire journal. No account, no server, no analytics; readings stay on the device. Free to download (Daily Card, 4 free spreads, Library, Academy); optional KARM Premium monthly or yearly (US $1.99 / $12.99) for unlimited readings and all spreads; optional reward videos (Google AdMob) only by choice. For entertainment and personal reflection — not prediction. iOS 17+, app in English and Turkish; website in English, Turkish and Spanish.
+
+# How do you do your first tarot reading?
+
+URL: https://guledaaydemir.github.io/KARM/guides/how-to-do-your-first-tarot-reading/
+
+**Quick answer:** To do your first tarot reading, pick a simple three-card spread, set a clear and open question, shuffle the full 78-card deck, then draw one card for each position. Read each card in the light of its position and your question, look at the spread as a whole, and write down what it invites you to reflect on.
+
+Key points:
+- Start with a three-card spread such as Past, Present, Future before trying the 10-card Celtic Cross.
+- Ask open questions ("What can I learn about…?") rather than yes/no or prediction questions.
+- Every card is read through three lenses: its own meaning, its position and its orientation (upright or reversed).
+- After the single cards, read the spread as a whole: elements, Major Arcana, repeated suits and numbers.
+- Journal every reading; patterns across weeks teach you more than any single draw.
+
+## Your first reading in one paragraph
+
+A tarot reading is a small ritual of attention. You choose a **spread** (a layout where each position has a meaning), you hold a question in mind, you shuffle a complete deck of **78 cards** and you draw one card for each position. Then you read each card in its place, notice how the cards speak to one another and write down what stays with you. Tarot does not predict the future; it offers images and themes to reflect on. This guide walks you through every step, first as a general method you can use with any deck, then as it happens inside KARM, the 3D tarot app for iPhone.
+
+## Step 1: Enter the chamber and choose a spread
+
+Beginners do best with three cards. A three-card spread is large enough to tell a small story and small enough to hold in your head. Good first choices are **Past, Present, Future**, **Situation, Obstacle, Advice** and **Mind, Body, Spirit**. Save the ten-card Celtic Cross for when single cards feel familiar.
+
+In KARM you open the app into a candle-lit witch's chamber at midnight: a gothic window with a crescent moon, amethyst crystals, old books and a glowing crystal ball above a round velvet table. From the menu you choose a reading and then a spread. KARM has 23 spreads; the Daily Card, Daily Reflection, Past–Present–Future, Situation–Obstacle–Advice and Mind–Body–Spirit are free, and the deeper spreads come with KARM Premium.
+
+(Screenshot: The spread list: each spread shows its number of cards and what it explores.)
+
+## Step 2: Set your intention
+
+The question shapes the reading, so spend a moment on it. Open questions work best: "What can I understand about this new job?" invites reflection, while "Will I get the job?" asks tarot for something it cannot honestly give. Keep the question about yourself and what is in your hands rather than about another person's private thoughts.
+
+KARM turns this into a quiet step of its own. You pick one of **11 intention categories**, such as love, career, personal growth, spiritual reflection, moon rituals or self-discovery, then choose a suggested question or write your own. You can also decide whether **reversed cards** are part of the reading; if you are new, it is perfectly fine to leave them off at first and add them later with the help of the guide to reversed tarot cards.
+
+(Screenshot: Setting an intention: choose a category, then a suggested question or your own.)
+> Tip: Say your question once, slowly, before you shuffle. A clear intention makes the cards **easier to read**, because you know what you are looking at them for.
+
+## Step 3: Shuffle and choose your cards
+
+With a physical deck, shuffle until it feels right, cut the deck and draw from the top or fan the cards out and pick by feel. There is no wrong way, as long as the whole deck is in play.
+
+In KARM the **sacred shuffle** lifts all 78 cards into an orbiting vortex with coloured trails of energy; they reunite and drop onto the table with a soft impact. Tap to quicken it if you like. Then the deck opens into a ribbon **fan** of face-down cards: slide your finger along it and release to choose. Each chosen card arcs to its engraved slot in the spread. If precise gestures are hard for you, "Draw for me" picks for you. The draw is fair: a complete deck, an unbiased cryptographic shuffle, each card's orientation decided independently, and the draw is saved before the reveal, so relaunching the app cannot redraw it.
+
+(Screenshot: The ribbon fan: slide along the face-down cards and release to choose.)
+
+## Step 4: The revelation and reading each card
+
+Turn the cards one at a time. For each card ask three questions: what does this card mean, what does this **position** ask, and is the card upright or reversed? The Fool in a "Past" position might describe a leap you once took without a map; the same card in an "Advice" position might invite a little more openness now.
+
+(Card: The Fool, card 0 of the Major Arcana: beginnings, trust and the first step.)
+In KARM the scene dims and each card levitates over a spinning engraved magic circle, turns in the air and opens with a burst in the colour of its element: fire, water, air or earth. Major Arcana cards get a larger circle. You can reveal in order, tap the cards in any order or choose "Reveal all". Then tap a card to **inspect** it: it floats towards you, you can rotate it with a drag, pinch to zoom up to 3× on the 1909 Pamela Colman Smith art and double-tap a detail. The panel beside it has four tabs: Your Reading, Card Meaning, Symbolism and Correspondences.
+
+## Step 5: Read the whole spread
+
+Single cards are words; the spread is the sentence. Once every card is open, step back. Are there many Major Arcana (bigger life themes) or mostly Minor Arcana (everyday matters)? Does one suit dominate, such as Cups for feelings or Swords for thoughts? Do numbers repeat? Which cards seem to answer each other?
+
+KARM's summary, **The Whole Spread**, does this with you. It offers a theme, a card-by-card reading, the overall energy, the element balance (how many fire, water, air and earth cards), patterns such as Majors, reversals and repeated suits or numbers, and connections between cards. It closes with reflection questions and small steps you could take. All of this comes from an offline interpretation engine that combines each card, its position, its orientation, your intention category and the patterns of the whole spread. No internet is needed and nothing is sent to a server.
+
+(Screenshot: The Whole Spread: theme, element balance, patterns and reflection questions.)
+
+## Step 6: Keep it in your grimoire, then come back tomorrow
+
+Write down the date, your question, the cards and one sentence about what they made you think. Reading old entries a month later is one of the fastest ways to learn tarot, because you see how the images lived in real days.
+
+In KARM every reading goes into your **grimoire**, a private journal shown as an open old book in the chamber. You can reopen any reading with the cards in their original layout, add notes, mark favourites, search, and delete one reading or all of them. It stays on your phone; KARM has no account and no server.
+
+For a gentle daily habit, try the **Daily Card**: one card per local day, which you can revisit at any time. After you draw it, the deck is sealed by a golden circle with a countdown to midnight. Our guide to the daily tarot card shows how to make that one card a small morning ritual.
+
+- [ ] Choose a three-card spread
+- [ ] Write one open question
+- [ ] Shuffle the full deck
+- [ ] Read each card in its position
+- [ ] Look at the whole spread
+- [ ] Write one sentence in your journal
+
+## Common beginner mistakes
+
+- **Asking for predictions.** Tarot is for reflection and entertainment. Treat each card as an invitation to think, not a verdict.
+
+- **Re-drawing until you like the answer.** Sit with the first draw; difficult cards often carry the most useful questions.
+
+- **Reading cards in isolation.** A card's position and its neighbours change its tone.
+
+- **Trying to memorise everything first.** You learn the cards by reading them. The guide on learning the 78 tarot card meanings shows a calmer route.
+
+Tarot readings do not predict the future with certainty and are not a substitute for medical, legal, financial or professional advice. Used with curiosity, they are a beautiful mirror for the questions you are already living.
+
+## Questions people ask
+
+**What is the best tarot spread for beginners?** A three-card spread such as Past, Present, Future or Situation, Obstacle, Advice. It tells a small story but is easy to hold in your head. Move to the 10-card Celtic Cross once single cards feel familiar.
+
+**Should beginners use reversed cards?** It is optional. Many beginners read only upright cards at first and add reversals later. In KARM you can turn reversals on or off when you set your intention.
+
+**Can tarot predict the future?** No. Tarot is a tool for reflection and entertainment. The cards offer images and themes to think about; they do not tell you what will happen.
+
+**Do I need the internet to do a reading in KARM?** No. KARM's interpretation engine works offline on your iPhone, and your questions, readings and notes stay on the device.
+
+**How many cards are in a tarot deck?** A full tarot deck has 78 cards: 22 Major Arcana and 56 Minor Arcana in four suits. KARM uses the complete Rider–Waite–Smith deck with the 1909 Pamela Colman Smith art.
+
+Sources:
+- A. E. Waite, The Pictorial Key to the Tarot (1910) https://www.sacred-texts.com/tarot/pkt/index.htm
+
+---
+
+# How do you learn the 78 tarot card meanings without memorising a book?
+
+URL: https://guledaaydemir.github.io/KARM/guides/how-to-learn-tarot-card-meanings/
+
+**Quick answer:** Learn the structure first, not 78 separate definitions: 22 Major Arcana tell the big life themes, and 56 Minor Arcana combine 4 suits (each tied to an element) with the numbers Ace to 10 and four court cards. Once you know what each suit and each number means, most Minor cards decode themselves; then a few minutes of daily practice with spaced repetition and a reading journal does the rest.
+
+Key points:
+- A tarot deck has 78 cards: 22 Major Arcana and 56 Minor Arcana in 4 suits of 14 cards.
+- Suit + number explains most Minor cards: Wands are fire, Cups water, Swords air, Pentacles earth.
+- The numbers follow a pattern from Ace (seed) to 10 (completion) that repeats in every suit.
+- Short daily sessions with spaced repetition beat long cramming sessions.
+- KARM's free Tarot Academy turns this method into a daily game with candles as lives and a study streak.
+
+## Why tarot feels hard to learn, and why it isn't
+
+Seventy-eight cards sounds like seventy-eight things to memorise. It isn't. A tarot deck is a system, and once you see its structure most cards explain themselves. The fastest way to learn the tarot card meanings is to learn the **building blocks** first (the suits, their elements, the numbers and the court ranks) and then practise a little every day, ideally by reading real cards rather than reading about them. This guide gives you that method step by step and shows how KARM's Tarot Academy turns it into a small daily game.
+
+## The structure of the deck: 22 + 56
+
+Every standard tarot deck, including the Rider–Waite–Smith deck that most modern books are based on, has **78 cards** in two parts.
+
+- **22 Major Arcana**, numbered 0 to 21, from The Fool to The World. They describe large themes and turning points: love and choice (The Lovers), endings and change (Death), hope (The Star). Many readers think of them as "The Fool's Journey", a story of growth told in 22 images.
+
+- **56 Minor Arcana**, in **4 suits** of 14 cards each: Ace to Ten, plus four court cards (Page, Knight, Queen, King). They describe everyday life: moods, conversations, work, money, small decisions.
+
+So 22 cards need to be learned as individual archetypes, but the other 56 follow rules. That is good news.
+
+## Step 1: Learn the four suits and their elements
+
+In the Rider–Waite–Smith tradition each suit is linked to one of the four classical elements. Learn these four lines and you already know the "flavour" of 56 cards:
+
+| Suit | Element | Themes |
+
+| Wands | Fire | Energy, desire, creativity, action, ambition |
+
+| Cups | Water | Feelings, relationships, intuition, dreams |
+
+| Swords | Air | Thought, speech, truth, conflict, decisions |
+
+| Pentacles | Earth | Body, work, money, home, the material world |
+
+Now a card like the Three of Swords stops being a mystery: Swords are the mind and words, three is a number of growth and connection, and the picture shows three blades through a heart. The card can point to a painful truth, sorrow or heartbreak, an experience to move through rather than a fate.
+
+(Card: Three of Swords: the suit of air meets the number three, a sorrow spoken out loud.)
+
+## Step 2: Learn the numbers once, use them four times
+
+The numbered Minor cards follow a rhythm that repeats in every suit. Different books phrase it differently, but a common, practical pattern is:
+
+- **Ace:** the seed, a pure beginning of the suit's energy.
+
+- **Two:** balance, partnership or a choice.
+
+- **Three:** growth, expression, the first result.
+
+- **Four:** stability, structure, sometimes standing still.
+
+- **Five:** challenge, friction, loss of balance.
+
+- **Six:** harmony restored, generosity, moving on.
+
+- **Seven:** assessment, testing, inner work.
+
+- **Eight:** movement, effort, skill.
+
+- **Nine:** near completion, intensity, fruit.
+
+- **Ten:** culmination, the end of a cycle and the weight or gift it brings.
+
+Combine suit and number and you can make a first reading of almost any Minor card: the Nine of Pentacles is earth near completion, a picture of self-sufficiency and enjoying what you have grown.
+
+(Card: Nine of Pentacles: earth near completion, the quiet pleasure of what you have cultivated.)
+
+## Step 3: Courts, symbols and the Major Arcana
+
+**Court cards** are often described as people, attitudes or stages of maturity: the Page as a curious student or a message, the Knight as action and pursuit, the Queen as inner mastery of the suit, the King as outward mastery and responsibility. A King of Cups is emotional maturity; a Page of Swords is a sharp, curious mind still learning.
+
+For the **Major Arcana**, learn through **symbols**. Pamela Colman Smith filled the 1909 cards with details that carry meaning: The High Priestess sits between two pillars with a scroll, The Star pours water onto land and pool, The Hermit holds a lantern. When you remember what the picture shows, you remember what the card means.
+
+Two habits lock everything in. **Spaced repetition**: review cards you know rarely and cards you struggle with often, in short sessions. **Journaling**: draw a card each day, write one sentence about how it showed up, and re-read your notes. The daily tarot card ritual is ideal for this. Reversals can wait until the upright meanings feel natural; the guide to reversed tarot cards covers them when you are ready.
+
+## How KARM's Tarot Academy turns this into a daily game
+
+KARM, the 3D tarot app for iPhone, includes a free **Tarot Academy**: a Duolingo-style learning game played over the live candle-lit chamber. It follows the same order as the method above. A glowing gold path of lessons climbs through units: **Elements & Suits**, **Major Arcana I, II and III**, **Wands, Cups, Swords and Pentacles**, **Court Cards**, **Symbols**, **Reversals** and **Stars & Letters**, with 34 lessons on the path.
+
+(Screenshot: The Academy learning path: units of lessons climbing from the crystal ball.)
+Each lesson has **8 questions**, and three candles are your lives: a wrong answer blows out a real candle in the chamber. The questions vary so you see each card from several sides: name the card while its title is veiled by a velvet seal, find the card among four, identify its suit or element, match an upright or reversed keyword, spot a symbol while a gold ring pulses around it on the art, recall a Major Arcana numeral, and, in the later units, numerology, astrology, court elements and Hebrew letters. After every answer a short teaching note explains why.
+
+(Screenshot: A symbol question: a gold ring pulses around one detail of the card art.)
+The Academy also does the spaced repetition for you. Each card has a **mastery level from 0 to 5**, and the cards you know least come up most often; a card at mastery 3 or more counts as learned, so you can watch a line like "12/78 cards learned" grow. XP, a speed bonus, combo milestones at 3, 5, 10, 15 and 20 correct answers in a row, stars (three for a flawless lesson), levels and a **daily study streak** keep you coming back, and new regions of the map open as the clouds part. When you want a challenge, the endless **Record Run** keeps going until your three candles are out and saves your personal record. All progress stays on your device.
+
+(Screenshot: A wrong answer: one candle goes out, and a teaching note explains the card.)
+
+## The Card Library and the Secrets of the Card
+
+Outside the game, KARM's **Card Library** is your reference book: all 78 cards with filters for Major Arcana, Wands, Cups, Swords and Pentacles, search, upright and reversed keywords, the archetype, the meaning, the symbolism and correspondences labelled by tradition (Rider–Waite–Smith, Golden Dawn or contemporary): element, astrology, numerology and Hebrew letter. Keeping traditions apart matters, because different schools assign some correspondences differently.
+
+The **Secrets of the Card** add interactive symbolism hotspots to every one of the 78 cards. Tap a detail on the art, such as a pillar, a lantern or a pool of water, and read what it means. It is the symbol method from Step 3, built into the cards themselves. And when you are ready to use what you have learned, the first reading guide takes you through a full spread.
+
+(Screenshot: A card in the Card Library: keywords, meaning, symbolism and correspondences.)
+
+## A simple 30-day plan
+
+- [ ] Days 1-3: the four suits and their elements
+- [ ] Days 4-7: the numbers Ace to Ten
+- [ ] Days 8-14: the 22 Major Arcana, a few each day, through their symbols
+- [ ] Days 15-21: the 16 court cards
+- [ ] Days 22-30: one daily card, one journal sentence, one short review
+Ten minutes a day is enough. Tarot is a language of images for reflection and entertainment, not a tool for prediction, and like any language it grows with use.
+
+## Questions people ask
+
+**How long does it take to learn all 78 tarot cards?** It varies from person to person. If you learn the suits, elements and numbers first and practise a few minutes every day, the basic meanings usually start to feel familiar within weeks rather than months.
+
+**Do I have to memorise every tarot card meaning?** No. Most of the 56 Minor Arcana can be understood from their suit and number. Learn the 22 Major Arcana through their symbols, and let regular readings and a journal do the rest.
+
+**Which suit goes with which element?** In the Rider–Waite–Smith tradition, Wands are fire, Cups are water, Swords are air and Pentacles are earth.
+
+**Is KARM's Tarot Academy free?** Yes. The Tarot Academy and the Card Library are free in KARM, and your learning progress stays on your device.
+
+**Should I learn reversed meanings at the same time?** Most learners find it easier to master the upright meanings first and add reversals later. KARM's Academy has a separate Reversals unit for that stage.
+
+Sources:
+- A. E. Waite, The Pictorial Key to the Tarot (1910) https://www.sacred-texts.com/tarot/pkt/index.htm
+
+---
+
+# What do the 10 positions of the Celtic Cross spread mean?
+
+URL: https://guledaaydemir.github.io/KARM/guides/celtic-cross-spread-positions-explained/
+
+**Quick answer:** The Celtic Cross is a 10-card tarot spread published by A. E. Waite in 1910. Six cards form a cross (the present situation, what crosses it, the foundation, the recent past, the conscious aim and what may come next) and four cards rise in a staff beside it (your attitude, your environment, your hopes and fears, and the potential direction). Read the cross as the situation and the staff as your relationship to it.
+
+Key points:
+- The Celtic Cross uses 10 cards: 6 in the cross and 4 in the vertical staff.
+- It was first described by A. E. Waite in The Pictorial Key to the Tarot (1910), with a significator card under card 1.
+- Modern readers usually swap Waite's cards 3 and 4; KARM's classic version uses that modern order and leaves out the significator.
+- Read the spread in pairs (1–2, 3–5, 4–6, 7–8, 9–10) rather than as ten separate cards.
+- KARM's Modified Celtic Cross keeps the cross but turns the staff into four reflective themes for the coming year.
+
+## The Celtic Cross in one paragraph
+
+The Celtic Cross is the best-known ten-card tarot spread. **Six cards form a cross**: one at the heart of the matter, one laid across it, and four around them for the foundation, the recent past, the conscious aim and what may come next. **Four cards form a staff** beside the cross, read from bottom to top: your attitude, your environment, your hopes and fears, and the potential direction. A. E. Waite published it in 1910 as "An Ancient Celtic Method of Divination" in *The Pictorial Key to the Tarot*, and it has been the standard deep spread ever since. Its strength is that it tells a full story; its challenge is that ten cards can feel like a lot. This guide gives you each position, a way to read them together and a worked example.
+
+## The 10 positions, from Waite to today
+
+Waite began by choosing a **significator**, a card to represent the person asking, and laid card 1 on top of it. Many modern readers, KARM included, leave the significator out and keep all 78 cards in the draw. Waite placed the "crowning" card above and the foundation below; most modern books swap those two and renumber, and that is the order KARM's classic Celtic Cross uses:
+
+| # | Position (KARM classic) | Placement | What it asks |
+
+| 1 | Present situation | Centre | The heart of the matter; Waite's card that "covers" you. |
+
+| 2 | Crossing influence or challenge | Across card 1 | What crosses the situation: a tension to work through. |
+
+| 3 | Underlying foundation | Below | The root: deeper causes and unspoken motives. |
+
+| 4 | Recent past | Left | An influence that is passing but still felt. |
+
+| 5 | Conscious focus or aspiration | Above | The aim crowning the situation, not yet realised. |
+
+| 6 | Near-term possibilities | Right | A door that may open soon. |
+
+| 7 | Personal attitude | Staff, bottom | How you see yourself and the role you play. |
+
+| 8 | External influences | Staff | People, places and tendencies around you, as you experience them. |
+
+| 9 | Hopes and fears | Staff | Often two faces of the same wish. |
+
+| 10 | Potential outcome or direction | Staff, top | Where things may lead if current energies continue. |
+
+Card 10 is the one people read first and worry about most. Treat it as a direction to consider, not a verdict: your choices can still shape it.
+
+(Screenshot: A Modified Celtic Cross laid out on the velvet table: the cross on the left, the staff on the right.)
+
+## How to read it as one story
+
+Ten cards read one by one become a list. Read in relationships, they become a story. Start with two halves: the **cross** describes the situation itself, and the **staff** describes you inside it. Then read in pairs:
+
+- **1 and 2, the heart of the matter.** What is happening and what pulls against it. Even a gentle card in position 2 names something to work through.
+
+- **3 and 5, foundation and aspiration.** What lies underneath compared with what you consciously want. A gap between them is often the most useful insight of the reading.
+
+- **4 and 6, passing and coming.** The influence leaving and the one arriving: the movement of time across the cross.
+
+- **7 and 8, self and environment.** Your stance compared with the world around you.
+
+- **9 and 10, hopes or fears and direction.** Does the direction match what you hope, or what you fear? Compare card 10 with card 5 too: aspiration and direction side by side.
+
+Then look at the whole: how many Major Arcana appear, which suit or element dominates, which numbers repeat, how many cards are reversed. If reversals are new to you, the guide to reversed tarot cards explains how to read them.
+
+> Tip: If ten cards feel overwhelming, read the six cards of the cross first, pause, then read the staff. **Two short readings** are easier than one long one.
+
+## A worked example
+
+Imagine the question: "What can I understand about changing careers?" The cards fall like this:
+
+- **Present situation: Wheel of Fortune.** A turning point; a cycle is changing, whether or not you chose the timing.
+
+- **Crossing: Four of Pentacles.** Holding on tightly to security; fear of letting go of what is known.
+
+- **Foundation: Ten of Wands.** Underneath it all, tiredness from carrying too much for too long.
+
+- **Recent past: Five of Cups.** A disappointment you are still processing.
+
+- **Aspiration: Ace of Wands.** What you consciously want is a spark: new energy and creative purpose.
+
+- **Near-term possibilities: Page of Pentacles.** A chance to study or try something small and practical.
+
+- **Attitude: The Hermit.** You are approaching this alone and reflectively.
+
+- **Environment: Three of Pentacles.** Around you, collaboration and skilled people are available.
+
+- **Hopes and fears: The Moon.** Uncertainty: you cannot see the whole path yet.
+
+- **Direction: The Star.** Renewal and quiet hope, if the current energies continue.
+
+(Card: Wheel of Fortune in position 1: a cycle turning at the heart of the question.)
+Read as a story: a cycle is turning (1), but you are gripping what feels safe (2), mostly because you are exhausted (3) and still hurt by a recent disappointment (4). What you truly want is fresh fire (5), and a small, practical first step is within reach (6). Pair 7–8 is the key: you are doing this alone (Hermit) while help surrounds you (Three of Pentacles). The Moon in position 9 names the fear of not knowing; The Star in position 10 invites hope and recovery rather than certainty. A reflective takeaway might be: "Rest first, then try one small thing with other people." Notice too that four of the ten are Major Arcana, a sign that this is a meaningful chapter, and that Pentacles appear three times, keeping the practical side in view.
+
+(Card: The Star in position 10: a direction of renewal to reflect on, not a promise.)
+
+## The Celtic Cross in KARM
+
+In KARM, the 3D tarot app for iPhone, the Celtic Cross is one of 23 spreads and is part of KARM Premium. You set your intention, watch the 78-card shuffle, choose ten cards from the fan and see each one arc to its engraved slot: the crossing card lies at 90 degrees over the first, exactly as on a real table. The draw is fair and saved before the reveal. When the cards are open, The Whole Spread summary gathers the story: a theme, a card-by-card reading, element balance, patterns such as Majors and repeated suits, connections between cards, reflection questions and small steps. The interpretation runs offline, on your phone.
+
+(Screenshot: Choosing the cards: each one arcs into its engraved place in the Celtic Cross.)
+
+## The Modified Celtic Cross
+
+KARM's featured deep reading is the **Modified Celtic Cross**, a contemporary reworking after the version presented by Modern Fortune Teller. It keeps the shape but changes the questions. The cross explores your question in six directions, and the staff becomes a calendar of reflection for the coming year:
+
+| # | Position | Placement |
+
+| 1 | Theme | Centre |
+
+| 2 | Blocks | Across card 1 |
+
+| 3 | Past | Left |
+
+| 4 | Future possibilities | Right |
+
+| 5 | Physical foundation | Below |
+
+| 6 | Spiritual guidance | Above |
+
+| 7 | Now to three months | Staff, bottom |
+
+| 8 | Three to six months | Staff |
+
+| 9 | Six to nine months | Staff |
+
+| 10 | Nine to twelve months | Staff, top |
+
+Read it in pairs too: theme and blocks (1–2), past and future possibilities (3–4), the physical and the spiritual (5–6), the block and the first season (2–7), and the arc of the year from first to last season (7–10). Every season card is a theme to reflect on during that period, not a forecast of events. It suits birthdays, new years and any moment when you want a long view. For other layouts, see how to choose a tarot spread, and if this is your first reading, start with the first reading guide.
+
+(Screenshot: The Whole Spread summary after a ten-card reading: theme, elements and patterns.)
+
+## Tips for a calmer Celtic Cross
+
+- [ ] Choose an open question about your own path
+- [ ] Read the cross, pause, then read the staff
+- [ ] Read in pairs: 1–2, 3–5, 4–6, 7–8, 9–10
+- [ ] Compare card 10 with card 5
+- [ ] Count Majors, suits and reversals
+- [ ] Write one sentence to remember
+The Celtic Cross is a rich mirror, offered for reflection and entertainment. Tarot readings do not predict the future with certainty and are not a substitute for medical, legal, financial or professional advice.
+
+## Questions people ask
+
+**How many cards are in a Celtic Cross spread?** Ten. Six cards form the cross and four form the vertical staff beside it. Waite's original also used a significator under card 1, which many modern readers, including KARM, leave out.
+
+**What does card 10 in the Celtic Cross mean?** Card 10 is usually read as the potential outcome or direction: where the situation may lead if its current energies continue. It is a direction to consider, not a fixed result.
+
+**Who created the Celtic Cross spread?** It was first published by A. E. Waite in The Pictorial Key to the Tarot (1910), where he called it an ancient Celtic method. Its earlier history is not documented.
+
+**Is the Celtic Cross good for beginners?** It is better as a second step. Start with three-card spreads, then move to the Celtic Cross once single cards feel familiar. Reading it in pairs makes it much easier.
+
+**What is the Modified Celtic Cross?** A contemporary version of the spread. In KARM its cross covers theme, blocks, past, future possibilities, physical foundation and spiritual guidance, and its staff offers a reflective theme for each quarter of the coming year.
+
+Sources:
+- A. E. Waite, The Pictorial Key to the Tarot (1910) https://www.sacred-texts.com/tarot/pkt/index.htm
+
+---
+
+# Daily tarot card: a 5-minute ritual for reflection and journaling
+
+URL: https://guledaaydemir.github.io/KARM/guides/daily-tarot-card-ritual-journaling-prompts/
+
+**Quick answer:** A daily tarot card is a one-card pull you make once a day as a small ritual of reflection. You breathe, hold a question in mind, draw a single card, look at the image before reading any meaning, and write a few lines in a journal. Done every day, it is the gentlest way to learn all 78 cards and to notice the themes moving through your life.
+
+Key points:
+- One card a day takes about five minutes and teaches the 78 cards through lived experience, not memorisation.
+- Look at the image first, then read the meaning: your own first impression is half of the reading.
+- Three journal prompts are enough: what you see, where it touches your day, and one small step.
+- Revisit the card in the evening to notice how the theme actually showed up.
+- In KARM the Daily Card is free: one card per local day, saved to your grimoire with your notes.
+
+## Why one card a day works
+
+A daily tarot card is the simplest tarot practice there is: one card, drawn once a day, used as a mirror for reflection rather than a forecast. It works because it is small. A full spread asks you to hold ten positions and their relationships in your head; a single card asks only one thing of you: notice this image, and notice where it meets your life today.
+
+That small scale is also why the daily card is the classic way to learn tarot. The deck has 78 cards: 22 Major Arcana and 56 Minor Arcana in 4 suits. Reading a list of meanings is forgettable. Meeting The Star on a morning when you are tired, and then watching what “hope” and “renewal” mean in an ordinary Tuesday, is not. Over a few months you build a personal relationship with each card, one day at a time. If you want a structured overview to go with it, see how to learn the tarot card meanings.
+
+Finally, a daily card is a reliable journaling habit. It gives you a prompt you did not choose, which is often exactly what gets you writing about something you had been avoiding.
+
+## A simple 5-minute daily tarot ritual
+
+You do not need candles or crystals, although they can help you slow down. What matters is a short, repeatable sequence that tells your mind: this is a moment for reflection.
+
+- **Breathe (30 seconds).** Sit still, take three slow breaths and let your shoulders drop.
+
+- **Set an intention (30 seconds).** Hold an open question in mind, such as “What do I need to notice today?” or “What can I bring to this meeting?”. Open questions work better than yes/no questions.
+
+- **Draw one card (30 seconds).** Shuffle until it feels right, then take a single card.
+
+- **Look before you read (1 minute).** Before you look up any meaning, look at the image: the colours, the figure’s posture, where their eyes go, what is in the background. Notice your first feeling.
+
+- **Journal (2 minutes).** Answer three short prompts (below). Then, if you like, read the traditional meaning and see what it adds.
+
+- **Revisit in the evening (30 seconds).** Look at the card again before bed and write one line: where did this theme show up?
+
+(Screenshot: The Daily Card ritual in KARM: a single card drawn at the round velvet table)
+
+## Three journal prompts for any card
+
+These three questions work with every one of the 78 cards. Keep them the same every day; the repetition is what makes the practice easy to keep.
+
+- **What do I see?** Describe the image in two or three sentences, as if to someone who cannot see it.
+
+- **Where does this touch my day?** Which situation, person or feeling comes to mind when you look at the card?
+
+- **What is one small step?** One concrete thing you could do, say or let go of today in the spirit of the card.
+
+> Tip: Write the date and the card’s name at the top of every entry. After a month you can see which cards keep returning, and which suits or **Major Arcana** dominate a season of your life.
+
+## Example prompts for real cards
+
+Once the three basic prompts feel natural, you can add one prompt tailored to the card. Here are examples for a few cards, based on their traditional upright keywords.
+
+(Card: The Star: hope, renewal, healing)
+
+### The Star
+
+Keywords: hope, renewal, healing, inspiration, serenity. Prompt: *“What is quietly refilling me right now, and how can I give it a little more room today?”* The Star often appears after something difficult; it invites you to notice what is already healing rather than what is still broken.
+
+### The Hermit
+
+Keywords: introspection, solitude, inner guidance, patience. Prompt: *“What question have I been too busy to sit with?”* A Hermit day can be a good day to protect an hour of quiet, take a walk alone or simply say no to one thing.
+
+### Ace of Cups
+
+Keywords: new feeling, love, compassion, emotional renewal, open heart. Prompt: *“Where is a new feeling trying to begin, and am I letting myself receive it?”* Aces are beginnings; this one speaks of the heart.
+
+### The Tower
+
+Keywords: sudden change, revelation, breakthrough, collapse of illusions. Prompt: *“What story am I telling myself that may not be true anymore?”* The Tower does not predict disaster; as a daily card it can simply invite honesty about something that needs to change.
+
+### Three of Swords
+
+Keywords: heartache, grief, painful truth, emotional release. Prompt: *“What hurt am I carrying that deserves to be acknowledged, not fixed?”* Be gentle with yourself on days like this.
+
+If a card comes up upside down, its reversed keywords can shift the prompt. The guide reversed tarot cards explains the main ways to read them.
+
+## How the Daily Card works in KARM
+
+KARM is an iPhone app that turns this ritual into a candle-lit scene: a real-time 3D witch’s chamber at midnight, with a crescent moon in the gothic window, candles, crystals and a round velvet table. The Daily Card is free forever, and it follows a few simple rules designed to keep the practice meaningful.
+
+- **One card per local day.** The deck gives you a single daily card, based on your own local day: it changes at your midnight.
+
+- **A quick riffle.** The complete 78-card Rider–Waite–Smith deck is shuffled with a short riffle, using a fair cryptographic shuffle. Each card’s orientation (upright or reversed) is drawn independently.
+
+- **The revelation.** The card rises over a spinning engraved magic circle, turns in the air and reveals the 1909 Pamela Colman Smith artwork.
+
+- **Revisit any time.** You can come back to today’s card as often as you like during the day, for example for your evening reflection.
+
+- **The sealed deck.** After your daily card, the deck is sealed by a golden circle with a countdown to local midnight, when a new card awaits. There is no way to redraw today’s card, which keeps the practice honest.
+
+(Screenshot: The quick riffle shuffle before the Daily Card is drawn)
+(Screenshot: The card levitates over the engraved magic circle and turns to reveal its face)
+Once the card is revealed, you can tap it to inspect it up close: it floats toward you, you can rotate it with a finger and pinch to zoom up to 3× into the 1909 scan. The panel offers your reading, the card meaning, its symbolism and correspondences, and “Secrets of the Card” hotspots point out symbols on the art. That makes the “look before you read” step easy: zoom in first, read second.
+
+(Screenshot: Inspecting the daily card up close, with its meaning and symbolism panel)
+
+## Keeping a daily tarot journal in the grimoire
+
+Every reading, including your Daily Card, is kept in the grimoire: a private journal shown as an open old book in the chamber. You can reopen an entry with the card exactly as it was drawn, add your notes, mark favourites and search past entries. It is a natural home for your three journal prompts and your evening line.
+
+Everything stays on your iPhone. KARM has no account and no server: your questions, readings and notes are stored only on the device, and you can delete one entry or all of them from Settings at any time.
+
+(Screenshot: The grimoire: past readings and notes kept in an old book in the chamber)
+
+## Your daily card checklist
+
+Print this, copy it into your journal, or simply tick it off on your screen for the next seven mornings.
+
+- [ ] Take three slow breaths
+- [ ] Hold one open question in mind
+- [ ] Draw a single card
+- [ ] Look at the image for a full minute before reading any meaning
+- [ ] Write what you see
+- [ ] Write where it touches your day
+- [ ] Choose one small step
+- [ ] Revisit the card in the evening and write one line
+When one card a day starts to feel easy, you may want to try a three-card spread such as Past–Present–Future. The guide how to choose a tarot spread helps you pick the next step, and the KARM quick start walks you through your first ritual in the app.
+
+A gentle reminder: a daily tarot card is a tool for reflection and entertainment. It can point to a theme worth thinking about; it does not predict what will happen, and it is not a substitute for medical, legal, financial or professional advice.
+
+## Questions people ask
+
+**What does a daily tarot card mean?** A daily tarot card is a theme to reflect on for the day, not a prediction. Read it as a question the card asks you: where does this image, and its traditional keywords, meet what you are living today?
+
+**Is it okay to draw more than one card a day?** You can, but a single card keeps the practice focused and makes it easier to learn the 78 cards. In KARM the Daily Card is one card per local day; you can revisit it as often as you like, and other spreads are separate readings.
+
+**Should I read reversed cards in a daily pull?** It is your choice. Reversals add nuance, such as blocked, delayed or inward energy, but many readers keep daily pulls upright. In KARM reversals are on by default and can be switched off in Settings.
+
+**What should I write in a daily tarot journal?** Write the date and card, what you see in the image, where it touches your day, and one small step. In the evening add one line about how the theme actually showed up.
+
+**Is the Daily Card in KARM free?** Yes. The Daily Card is free forever, along with four multi-card spreads, the Card Library, the Tarot Academy and the grimoire. It works offline and your readings stay on your iPhone.
+
+Sources:
+- A. E. Waite, The Pictorial Key to the Tarot (1910) https://www.sacred-texts.com/tarot/pkt/index.htm
+
+---
+
+# Reversed tarot cards: what do they mean, and should you read them?
+
+URL: https://guledaaydemir.github.io/KARM/guides/reversed-tarot-cards-meaning/
+
+**Quick answer:** A reversed tarot card is a card that appears upside down in a reading. Most modern readers do not treat a reversal as the simple opposite of the upright meaning: it can point to energy that is blocked, delayed, turned inward, or present in excess or lack. Reading reversals is optional; many experienced readers read every card upright, and both approaches are valid.
+
+Key points:
+- A reversal is a card that lands upside down; A. E. Waite’s 1910 book already gives a reversed meaning for all 78 cards.
+- Common readings: blocked or delayed energy, energy turned inward, too much or too little of the card, and, less often, the opposite.
+- The “no reversals” school reads every card upright, because the 78 cards already contain each theme and its counterpart.
+- Pick one approach and use it consistently; decide before you shuffle, not after you see the card.
+- In KARM reversals are on by default and can be switched off in Settings or for a single ritual at the intention step.
+
+## What is a reversed tarot card?
+
+A reversed tarot card is simply a card that comes up upside down when you turn it over. In a deck that has been shuffled thoroughly, some cards naturally end up inverted, and many readers give those cards a different shade of meaning from their upright position. The upright card shows a theme in its most open, flowing form; the reversed card invites you to ask how that same theme might be held back, hidden, overdone or still developing.
+
+Reversals are not a modern invention. Reversed meanings already appear in 18th-century French cartomancy, associated with Etteilla, and A. E. Waite’s *The Pictorial Key to the Tarot* (1910), the companion book to the Rider–Waite–Smith deck, lists a reversed meaning for every one of the 78 cards. At the same time, reading reversals has never been universal, and plenty of respected readers leave them out entirely.
+
+If you are still learning the upright meanings, our guide on how to learn the tarot card meanings is a good companion to this one.
+
+(Screenshot: A card turns in the air during the revelation; it can land upright or reversed)
+
+## Four common ways to read a reversal
+
+There is no single official rule. Contemporary tarot writers describe several strategies, and most readers blend two or three of them depending on the card and the question. Here are the four most widely used.
+
+### 1. Blocked or delayed energy
+
+The energy of the card is present but cannot flow freely yet. A reversed Ace of Wands might speak of a creative spark that has not caught fire; a reversed Sun, of joy that is temporarily clouded. This reading is gentle and practical: it asks what is in the way.
+
+### 2. Energy turned inward
+
+The theme is happening inside you rather than in the outer world. A reversed Tower can describe an inner upheaval rather than an outer event; a reversed Hermit, a solitude that has turned into isolation. This approach is popular for reflective and shadow-work readings.
+
+### 3. Excess or lack
+
+The card’s quality is out of balance: too much or too little of it. A reversed Strength can point to low energy and self-doubt, or to harshness and raw emotion. A reversed Nine of Pentacles can suggest independence tipping into isolation, or comfort that feels hollow.
+
+### 4. The opposite meaning
+
+The oldest and simplest method reads a reversal as the reverse of the upright card. It can be useful, for example a reversed Three of Swords as healing after heartache, but used alone it flattens the cards, and many readers consider “reversed = opposite” an oversimplification. Use it as one option, not the only one.
+
+> Tip: A useful question for any reversed card: **“Where is this energy blocked, hidden, overdone or not yet ready in me?”** One of those four words usually fits better than the others.
+
+## The “no reversals” school
+
+A well-established tradition does not read reversals at all: if a card comes out upside down, the reader simply turns it upright. The reasoning is elegant. The 78 cards already contain each theme and, very often, its counterpart: The Moon speaks of uncertainty and The Sun of clarity; the Three of Swords of heartbreak and The Star of healing; Death of endings and The Fool of beginnings. Nuance comes from the position in the spread and the cards around it, not from orientation.
+
+Readers who skip reversals often say it lets them focus on the images and the story of the whole spread. Readers who use them say reversals add depth, especially in single-card pulls where there are no neighbouring cards to give context. Neither side is “right”. What matters is consistency: decide before you shuffle whether reversals count, and do not change the rule after you see a card you dislike.
+
+## Six examples: upright vs reversed keywords
+
+These keywords come from KARM’s card library, which follows the Rider–Waite–Smith tradition. Notice how few reversed keywords are true opposites: most describe a blocked, inward or unbalanced version of the same theme.
+
+| Card | Upright keywords | Reversed keywords |
+
+| The Tower | sudden change, revelation, breakthrough, liberation | resisted change, inner upheaval, delayed disruption, gradual release |
+
+| The Star | hope, renewal, healing, inspiration | discouragement, disconnection, lost inspiration, hidden hope |
+
+| The Hermit | introspection, solitude, inner guidance, patience | isolation, withdrawal, avoidance, rejoining the world |
+
+| Strength | inner strength, courage, compassion, patience | self-doubt, low energy, impatience, hidden courage |
+
+| Ace of Cups | new feeling, love, emotional renewal, open heart | guarded feelings, emotional block, difficulty receiving, inner dryness |
+
+| Three of Swords | heartache, grief, painful truth, emotional release | healing, releasing pain, lingering hurt, suppressed grief |
+
+(Card: The Tower: reversed, it can speak of change you are resisting or an upheaval happening inside)
+Look at The Tower. Upright it describes a sudden shake-up and the collapse of illusions. Reversed, the same energy is *resisted*, *delayed* or *internal*: a change you can feel coming but are holding off, or a slow, gradual release instead of a dramatic fall. That is the “blocked” and “inward” approaches at work.
+
+The Star reversed is a beautiful example of nuance. “Discouragement” and “lost inspiration” sound like opposites of hope, but the list also includes *hidden hope*: the light is still there, just harder to see. The Hermit reversed even holds two directions at once: *isolation* (too much solitude) and *rejoining the world* (the retreat coming to an end).
+
+(Card: Three of Swords: heartache upright; healing or lingering hurt reversed)
+The Three of Swords shows why context matters. Reversed it can mean *healing* and *forgiveness*, or *lingering hurt* and *suppressed grief*. Which one fits depends on the position, the question and the cards around it, which is exactly why a reversed card is a question to sit with rather than a verdict.
+
+## How KARM handles reversed cards
+
+KARM is an iPhone tarot app set in a candle-lit 3D witch’s chamber, and it treats reversals the way this guide does: as an option with nuance, never as a simple “bad” version of a card.
+
+- **On by default, your choice.** Reversed cards are on by default. You can switch them off in Settings (when off, every card is read upright), or decide for a single ritual with the “Allow reversed cards” toggle at the intention step.
+
+- **A fair, independent orientation.** The complete 78-card Rider–Waite–Smith deck is shuffled with an unbiased cryptographic shuffle, and each card’s orientation is drawn independently. The draw is saved before the reveal, so relaunching the app cannot redraw it.
+
+- **Readings that know the orientation.** The offline interpretation engine combines the card, its position, its orientation, your intention and the patterns of the whole spread. The spread summary even notes patterns such as how many reversals appeared.
+
+- **Both keyword sets in the Card Library.** Every one of the 78 cards shows upright and reversed keywords, alongside its meaning, symbolism and correspondences.
+
+(Screenshot: The intention step, where you can allow or turn off reversed cards for this ritual)
+(Screenshot: A card page in the Card Library, with upright and reversed keywords)
+
+## Learning reversals in the Tarot Academy
+
+Memorising 78 reversed meanings on top of 78 upright ones is hard from a book. KARM’s free Tarot Academy turns it into a short daily game played over the live 3D chamber. Its learning path includes a dedicated **Reversals** unit, with one lesson for the Major Arcana reversed and one for the Minor Arcana, and reversed-keyword questions also appear in other units.
+
+A typical question shows a card upside down and asks what it speaks of reversed. The trap is deliberate: one of the wrong answers is often the card’s own *upright* keywords, so you learn to feel the difference instead of guessing “the opposite”. After each answer a short teaching note explains the reversed meaning. Cards you know least come up most often, and your progress stays on your iPhone.
+
+(Screenshot: The Tarot Academy learning path, with units from Elements and Suits to Reversals)
+If you prefer to practise with real readings, a single card a day is the easiest way to meet reversals in context; see our daily tarot card guide. For larger layouts where reversals interact with positions, the Celtic Cross guide walks through all 10 positions.
+
+## So, should you read reversed tarot cards?
+
+Read reversals if you enjoy nuance, if you often pull single cards, or if you want an extra layer of reflection on how a theme is showing up for you. Skip them if you are a complete beginner who wants to learn the 78 upright meanings first, or if you prefer to let positions and neighbouring cards carry the nuance. Many readers start without reversals and add them later.
+
+Whatever you choose, remember that a reversed card is not a bad omen. Tarot is a tool for reflection and entertainment: a reversal can point to a theme worth looking at more closely, but it does not predict what will happen.
+
+## Questions people ask
+
+**What does it mean when a tarot card is reversed?** A reversed card appears upside down. It usually shows the same theme in a blocked, delayed, inward, excessive or lacking form, and only sometimes as the opposite of the upright meaning.
+
+**Should beginners read reversed tarot cards?** It is optional. Many beginners learn the 78 upright meanings first and add reversals later. Others start with reversals from day one. Choose one approach and use it consistently.
+
+**Is a reversed card always negative?** No. Some reversals soften a difficult card: the Three of Swords reversed can speak of healing and forgiveness. A reversal is a nuance to reflect on, not a bad omen.
+
+**Can I turn off reversed cards in KARM?** Yes. Reversals are on by default. Switch them off in Settings so every card is read upright, or use the Allow reversed cards toggle at the intention step for a single ritual.
+
+**Are reversals random in KARM?** Yes. The full 78-card deck is shuffled with an unbiased cryptographic shuffle and each card’s orientation is drawn independently. Paying for Premium never changes which cards appear.
+
+Sources:
+- A. E. Waite, The Pictorial Key to the Tarot (1910) https://www.sacred-texts.com/tarot/pkt/index.htm
+
+---
+
+# Which tarot spread should I use?
+
+URL: https://guledaaydemir.github.io/KARM/guides/which-tarot-spread-should-i-use/
+
+**Quick answer:** Choose a tarot spread by the size of your question: one card for a daily thought, three cards for a clear situation, five to seven cards for love, decisions or career, and ten or more for a deep look at a whole chapter of life. The best spread is the one whose positions ask the questions you actually have.
+
+Key points:
+- 1 card suits a daily reflection; 3 cards suit most everyday questions.
+- 5-7 card spreads such as Decision Making or Love & Connection give a question room to breathe.
+- 10-card Celtic Crosses and the 13-card Wheel of the Year are for big, open life themes.
+- Ask open questions ("What do I need to understand about...") instead of yes/no or "Will he...".
+- KARM has 23 spreads: 5 are free, the rest come with KARM Premium.
+
+## The short answer: let the question choose the spread
+
+A tarot spread is a layout in which every position carries its own question: "the obstacle", "what supports connection", "a practical next step". When you pick a spread, you are really picking a set of questions. So the most reliable rule is simple: **the smaller and clearer your question, the fewer cards you need; the bigger and more tangled it is, the more positions help.**
+
+More cards do not make a reading more "accurate". They simply give a complex question more angles. A single card can say more about your day than ten cards scattered over a question you never really formed. Tarot is a mirror for reflection, not a forecast, and the spread is the frame you hold that mirror in.
+
+## 1, 3, 5-7 or 10+ cards: how many do you need?
+
+### One card
+
+One card is perfect for a daily check-in, a word to carry through the day, or a moment when you just want to pause. It is also the gentlest way to learn the 78 cards one at a time. Our daily tarot card guide covers the ritual in detail.
+
+### Three cards
+
+The classic **3 card tarot spread** is the workhorse of tarot. Three positions are enough to tell a small story (past, present, possible direction) or to name a problem, its block and a way through. Most everyday questions fit here, and three cards are easy to read as a whole.
+
+### Five to seven cards
+
+When a question has several moving parts, such as two options, two people, or strengths and challenges, five to seven positions let each part have its own card. This is the sweet spot for love, decisions and career.
+
+### Ten or more cards
+
+Ten-card spreads like the Celtic Cross, or the 13-card Wheel of the Year, are for open, life-sized questions: a turning point, a new year, a chapter you want to understand from every side. They take longer, often 20 minutes or more, and reward a quiet evening.
+
+(Screenshot: The spread gallery in KARM: each spread shows its card count, difficulty and time.)
+
+## Question type and recommended spread
+
+Use this table as a starting point. Every spread named here exists in KARM with these exact positions.
+
+| Your question is about... | Recommended spread | Cards |
+
+| A thought for today | Daily Card | 1 |
+
+| Focusing your day | Daily Reflection | 3 |
+
+| How a situation has unfolded | Past, Present, Future | 3 |
+
+| A problem you feel stuck in | Situation, Obstacle, Advice | 3 |
+
+| How you are really doing | Mind, Body, Spirit | 3 |
+
+| How you love and what helps love grow | Love & Connection | 5 |
+
+| A specific relationship | Relationship Dynamics | 6 |
+
+| Choosing between two paths | Decision Making | 5 |
+
+| Work and direction | Career & Purpose | 5 |
+
+| Recurring patterns | Deep Shadow Work | 7 |
+
+| A big crossroads in life | Modified Celtic Cross or Celtic Cross | 10 |
+
+| The year ahead or a birthday | Wheel of the Year or Birthday: A New Chapter | 13 / 7 |
+
+## KARM's 23 spreads, grouped by purpose
+
+### Daily and quick
+
+**Daily Card** (1) offers one quiet thought for today. **Daily Reflection** (3) asks what deserves your attention, what may challenge you and how you can approach today. **Past, Present, Future** (3) reads past influences, present circumstances and a possible direction if patterns continue. **Situation, Obstacle, Advice** (3) names the knot and a constructive approach. **Mind, Body, Spirit** (3) is a gentle check-in with your thoughts, your everyday needs and your inner life. **The Week Ahead** (7) gives one card for each of the next seven days.
+
+### Love and relationships
+
+Looking for the **best tarot spread for love**? Start with **Love & Connection** (5): your emotional state, what you bring to relationships, what deserves attention, what supports connection and a direction for growth. For one particular bond, **Relationship Dynamics** (6) explores your perspective, your needs, your perception of the other person's role, the dynamic, the central challenge and a constructive path. **Heartbreak & Letting Go** (5) and **Self-Love** (4) are tender spreads for healing and kindness toward yourself. Notice that none of them claims to read another person's mind: they stay with your side of the story.
+
+(Card: The Lovers: a card of choice and values as much as romance.)
+
+### Decisions and career
+
+The best **tarot spread for decisions** is one that weighs options side by side. **Decision Making** (5) sets the central decision in the middle, then the opportunities and challenges of option A and of option B. In KARM's summary the two paths are compared, and the choice stays yours. **Career & Purpose** (5) looks at your current situation, strengths, challenges, opportunities and a practical next step. **Money & Abundance** (5) reflects on habits and resources, never on financial predictions.
+
+(Screenshot: A Decision Making reading: option A and option B laid out side by side.)
+
+### Shadow and healing
+
+**Deep Shadow Work** (7) is a gentle descent into a pattern worth noticing, its possible source, an emotion you may avoid and a compassionate next step. It is a reflective exercise, not therapy. **Past Life Reflection** (6) is an imaginative journey through a symbolic life to themes alive in you now.
+
+### Moon rituals
+
+**New Moon Intentions** (5) helps you plant a concrete intention; **Full Moon Release** (5) looks at what has ripened, what no longer serves you and what deserves gratitude.
+
+### The big picture
+
+The classic **Celtic Cross** (10) follows A. E. Waite's 1910 layout without a significator. The **Modified Celtic Cross** (10), KARM's featured spread, reads Theme, Blocks, Past and Future possibilities in the cross, then a staff of seasons from now to twelve months. Read more in our Celtic Cross guide. The **Horseshoe** (7) is a classic arc from past influences to a potential direction. **Wheel of the Year** (13) places twelve months around a single theme, and **Birthday: A New Chapter** (7) closes one year of your life with gratitude. **Soul Circle** (8) is a KARM original: eight cards in a ring around your present self, touching inner strength, needs, patterns, values, what to release, what to nurture and a direction for growth.
+
+## How to phrase a good tarot question
+
+The spread can only answer the question you bring. Yes/no questions and questions about other people ("Will he come back?", "Does she love me?") leave the cards nowhere to go, and tarot cannot read anyone's private thoughts. Open, first-person questions work far better.
+
+- Instead of "Will I get the job?" try "What do I need to understand about this career step?"
+
+- Instead of "Will he text me?" try "What can I learn about how I show up in this connection?"
+
+- Instead of "Should I move?" try "What would help me choose between staying and moving?" and use Decision Making.
+
+> Tip: Start your question with **"What do I need to understand about..."** or **"How can I approach..."**. It keeps the reading on what you can actually change.
+In KARM you set your intention before the shuffle: pick one of 11 categories, take a suggested question or type your own, and decide whether reversed cards are allowed. If you are new to reversals, see our guide to reversed tarot cards.
+
+(Screenshot: Setting an intention: a category, a suggested question or your own words.)
+
+## Free spreads and Premium, honestly
+
+Five spreads are free in KARM: Daily Card (one per day), Daily Reflection, Past, Present, Future, Situation, Obstacle, Advice and Mind, Body, Spirit. On the free tier you can unlock one basic multi-card reading a day by choosing to watch an optional rewarded video; ads never interrupt a ritual. The other 18 spreads, including both Celtic Crosses, the moon rituals, shadow work and the Wheel of the Year, come with KARM Premium (US $1.99 a month or US $12.99 a year; prices vary by country and are shown in the App Store). Paying never changes which cards appear: every reading uses the full 78-card deck and a fair shuffle.
+
+## A simple way to decide in ten seconds
+
+Ask yourself three things. Is this about today? Pull one card. Is it one clear situation? Use three. Does it have two sides, two people or two options? Go to five to seven. Is it a whole chapter of life? Reach for ten or more. Then read each card through its position, and finish with the spread as a whole: which elements dominate, whether Major Arcana cluster, which suits repeat. KARM's "The Whole Spread" summary does exactly that, and our quick start guide walks you through your first reading.
+
+(Screenshot: The Whole Spread: element balance, patterns and reflection questions.)
+
+## Questions people ask
+
+**What is the best tarot spread for beginners?** A three-card spread such as Past, Present, Future or Situation, Obstacle, Advice. Three positions are easy to read together and fit most everyday questions.
+
+**What is the best tarot spread for love?** Love & Connection (5 cards) is a good start because it focuses on how you love and what helps love grow. For one specific bond, Relationship Dynamics (6 cards) explores your side of the connection.
+
+**Which tarot spread is best for making a decision?** A spread that compares options side by side, such as Decision Making: the central decision plus the opportunities and challenges of option A and option B. The choice always stays yours.
+
+**Do more cards give a more accurate reading?** No. More cards give a complex question more angles, not more certainty. Tarot is a tool for reflection, so pick the spread whose positions match your question.
+
+**How many spreads are free in KARM?** Five: Daily Card, Daily Reflection, Past, Present, Future, Situation, Obstacle, Advice and Mind, Body, Spirit. The other 18 spreads come with KARM Premium.
+
+Sources:
+- A. E. Waite, The Pictorial Key to the Tarot (1910) https://www.sacred-texts.com/tarot/pkt/index.htm
+
+---
+
+# How do I choose a good tarot app for iPhone?
+
+URL: https://guledaaydemir.github.io/KARM/guides/choosing-a-tarot-app-for-iphone/
+
+**Quick answer:** A good tarot app for iPhone uses a complete 78-card deck with real art, draws cards fairly, explains each card in its position rather than with generic text, and keeps your questions private on your device. It should also work offline, be honest that tarot is for reflection rather than prediction, and show its ads and prices clearly.
+
+Key points:
+- Check for all 78 cards (22 Major and 56 Minor Arcana) and real, recognisable deck art.
+- Readings should explain each card in its position, not repeat one generic paragraph.
+- Your questions are intimate: prefer no account and data stored only on your iPhone.
+- Look for offline readings, ads that never interrupt, and prices shown up front.
+- Avoid apps that promise to predict your future or create urgency to pay.
+
+## The short answer
+
+The best tarot app for iPhone is not the one with the boldest promises, but the one that respects both the tradition and you. Look for a complete 78-card deck (22 Major Arcana and 56 Minor Arcana in 4 suits), a fair random draw, interpretations that change with each card's position, and real privacy: ideally no account at all and your readings stored only on your phone. Everything else, from beautiful animations to learning tools, is a bonus on top of those foundations.
+
+Below is a buyer's checklist you can use with any app, followed by how KARM, an immersive 3D tarot app for iPhone, answers each point. We are its makers, so we have tried to be specific and honest, including about what costs money.
+
+## The checklist: what to check, why it matters, and how KARM does it
+
+| What to check | Why it matters | In KARM |
+
+| Real deck art | Symbolism lives in the images; redrawn or AI-generated cards can lose details | The 1909 Pamela Colman Smith scans of the Rider–Waite–Smith deck, unchanged |
+
+| All 78 cards | A partial deck skews every reading | Complete deck in every reading, free or Premium |
+
+| Fair random draw | You should be able to trust the cards were not chosen for you | Unbiased cryptographic Fisher–Yates shuffle; orientation drawn independently; the draw is saved before the reveal |
+
+| Position-based explanations | The same card means something different as "obstacle" or "advice" | Offline engine combining card, position, upright or reversed, your intention and the whole spread |
+
+| Learning tools | Understanding the cards makes readings richer | Card Library with all 78 cards and the free Tarot Academy game |
+
+| Privacy | Tarot questions are personal | No account, no server, no analytics SDK; data stays on the device |
+
+| Offline use | Readings should not depend on a connection | Readings and interpretations work without internet |
+
+| Ad behaviour | Ads in the middle of a ritual break the mood | No banners; only an optional rewarded video you choose to watch |
+
+| Honest framing | No app can predict your future | Framed as entertainment and reflection, with a clear disclaimer |
+
+| Price transparency | You should know what is free and what is paid | Free core; Premium US $1.99 a month or US $12.99 a year |
+
+| Accessibility | Rich visuals must not exclude anyone | Reduced motion, text size, "Draw for me", no strobing |
+
+## The deck: real art, complete and fairly shuffled
+
+Start with the cards themselves. Many people learn tarot through the Rider–Waite–Smith deck, first published in 1909 with art by Pamela Colman Smith. Its details carry meaning: the pomegranates behind the High Priestess, the eight stars above the Star, the posture of every figure. An app should show those images clearly and let you look closely. In KARM you can lift any card to the camera, turn it with a drag and pinch to zoom up to 3× on the original scan; "Secrets of the Card" hotspots point out the symbols on all 78 cards.
+
+(Card: The High Priestess, from the 1909 Rider–Waite–Smith deck.)
+Next, fairness. A trustworthy app uses the complete deck for every reading, shuffles without bias and decides each card's orientation independently. KARM uses a cryptographic Fisher–Yates shuffle and saves your draw before the reveal, so closing and reopening the app cannot redraw the cards. Paying never changes which cards appear.
+
+(Screenshot: Inspecting a card up close: drag to turn it, pinch to zoom on the scan.)
+
+## Readings: explanations that fit the position
+
+The quickest test of a tarot app: draw the same card in two different spreads. If the text is identical, the app is showing a dictionary entry, not a reading. A card in the "obstacle" position should read differently from the same card in the "advice" position, and a reversed card should shift the tone. KARM's interpretation engine runs on your iPhone and combines the card, its position, its orientation, your intention category and the patterns of the whole spread: element balance, Major Arcana, reversals, repeated suits and numbers. The summary closes with reflection questions and small steps instead of verdicts.
+
+Spread choice matters too. KARM offers 23 spreads, from a single Daily Card to the 10-card Celtic Cross and the 13-card Wheel of the Year; our guide Which tarot spread should I use? helps you match a spread to your question.
+
+## Learning: does the app help you grow?
+
+A good app should leave you knowing more than when you started. Look for a full card library with upright and reversed keywords and symbolism. KARM's Card Library covers all 78 cards with meanings and correspondences labelled by tradition (Rider–Waite–Smith, Golden Dawn, contemporary). The Tarot Academy turns study into a short daily game: lessons of 8 questions, three candles as lives, XP, streaks and a map of regions. The cards you know least come up most often, and both are free. Our tarot card meanings guide explains the method.
+
+(Screenshot: The Tarot Academy learning path, drawn over the candle-lit chamber.)
+
+## Privacy, offline use and ads
+
+People ask tarot about love, grief, work and family. Those questions deserve the same care as a diary. When searching for a **private tarot app with no account**, check three things: whether you must sign up, where your readings are stored, and whether analytics or ad networks can see your questions.
+
+KARM has no account, no server and no analytics SDK. Your questions, readings, notes, Academy progress and settings are stored only on your iPhone, and "Delete all my data" in Settings removes them. The developer collects nothing. Because interpretations are generated on the device, KARM also works as a **tarot app offline**: no internet is needed for a reading.
+
+About ads, honestly: KARM has no banner ads, and ads never interrupt a ritual. Free users can choose to watch an optional rewarded video, served by Google AdMob, to unlock one basic multi-card reading a day. Google may collect device identifiers, IP address, approximate location, ad interactions and diagnostics; where the law requires (EEA/UK) you are asked for consent through Google's form, and you can change it any time in Settings › Ad privacy choices. KARM does not request App Tracking Transparency permission, and your intentions, questions and notes are never passed to ads. Full details are on our privacy page.
+
+(Screenshot: The grimoire: your private journal of readings, kept on your device.)
+
+## Honest framing and clear prices
+
+Be wary of any app that promises to reveal your future, tells you what another person secretly feels, or pushes you to pay "before it is too late". Tarot is a tradition of symbols for reflection. KARM shows a disclaimer in onboarding, in Settings and on every spread summary: readings are for entertainment and personal reflection, do not predict the future with certainty and do not replace medical, legal, financial or professional advice. After many readings in one day, a gentle pause message appears.
+
+KARM is free to download. Free forever: the Daily Card, four three-card spreads, the Card Library, the Tarot Academy, the grimoire, notes, deletion and every accessibility setting. KARM Premium is an auto-renewable subscription through Apple at US $1.99 a month or US $12.99 a year (prices vary by country and are shown in the App Store). It adds unlimited readings, all 23 spreads including the Celtic Cross, moon rituals and shadow work, and removes ads. Your history and notes are never locked. Apple bills the subscription, the developer never sees your payment details, and you can cancel in your App Store account settings.
+
+(Screenshot: The Premium screen lists what is included, with prices before you subscribe.)
+
+## Accessibility and comfort
+
+An immersive app should never be exhausting. KARM offers reduced motion (no drift or shake, fewer particles, shorter timings), adjustable text size, a "Draw for me" option instead of the swipe gesture, and no strobing. You can tune effect intensity, camera shake, music, sound and haptics. KARM runs on iPhone with iOS 17 or later and is available in English and Turkish. To try a gentle first ritual, start with the daily tarot card.
+
+## Questions people ask
+
+**What is the best tarot app for iPhone?** The best one for you uses a complete 78-card deck with real art, draws fairly, explains each card in its position, keeps your data private and is honest that tarot is for reflection. KARM was built around exactly those points.
+
+**Is there a tarot app with no account?** Yes. KARM needs no account and has no server: questions, readings and notes stay on your iPhone, and you can delete everything from Settings.
+
+**Can I use a tarot app offline?** KARM's readings and interpretations are generated on your iPhone, so no internet connection is needed for a reading.
+
+**Does KARM show ads?** There are no banner ads and ads never interrupt a ritual. Free users can choose to watch an optional rewarded video from Google AdMob to unlock one basic multi-card reading a day. Premium removes ads.
+
+**How much does KARM Premium cost?** US $1.99 a month or US $12.99 a year, billed by Apple; prices vary by country and are shown in the App Store. Paying never changes which cards appear.
+
+
+---

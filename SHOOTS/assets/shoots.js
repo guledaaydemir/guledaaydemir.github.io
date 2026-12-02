@@ -346,3 +346,32 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', tag);
   else tag();
 })();
+
+/* Guides hub search: filters the crawlable topic lists in place (the lists work without JS). */
+(function () {
+  function init() {
+    var q = document.getElementById('gq');
+    if (!q) return;
+    var items = Array.prototype.slice.call(document.querySelectorAll('.guide-list li[data-q]'));
+    var blocks = Array.prototype.slice.call(document.querySelectorAll('.topic-block'));
+    var count = document.querySelector('.gs-count');
+    q.addEventListener('input', function () {
+      var words = q.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+      var shown = 0;
+      items.forEach(function (li) {
+        var hit = words.every(function (w) { return li.getAttribute('data-q').indexOf(w) > -1; });
+        li.hidden = !hit;
+        if (hit) shown++;
+      });
+      blocks.forEach(function (b) { b.hidden = !b.querySelector('li:not([hidden])'); });
+      count.textContent = words.length ? shown + (shown === 1 ? ' guide below' : ' guides below') : '';
+    });
+    q.addEventListener('keydown', function (e) {
+      if (e.key !== 'Enter') return;
+      var first = document.querySelector('.guide-list li:not([hidden]) a');
+      if (first) { document.querySelector('.topic-blocks').scrollIntoView({ block: 'start', behavior: 'smooth' }); first.focus({ preventScroll: true }); }
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+})();

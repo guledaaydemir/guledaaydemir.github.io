@@ -1,0 +1,1719 @@
+{
+ "_about": "Machine-readable facts about the SHOOTS iPhone app, generated from the same source as https://guledaaydemir.github.io/SHOOTS/facts/ .",
+ "verified": "2026-12-01",
+ "app": {
+  "name": "SHOOTS",
+  "store_name": "SHOOTS: Self Timer Camera",
+  "subtitle": "Hands-Free Interval Photoshoot",
+  "app_store_id": "6825732746",
+  "app_store_url": "https://apps.apple.com/app/id6825732746",
+  "website": "https://guledaaydemir.github.io/SHOOTS/",
+  "category": "Photo & Video",
+  "age_rating": "4+",
+  "price": "Free to download; optional SHOOTS+ auto-renewing subscription (monthly or annual, price shown on the App Store)",
+  "first_release": "2026-11-05",
+  "current_version": "1.2",
+  "current_version_date": "2026-11-16",
+  "platforms": [
+   "iPhone (iOS 18.6 or later)",
+   "iPad (iPadOS 18.6 or later)",
+   "Apple Watch app (watchOS 10.6 or later, works with iPhone only)"
+  ],
+  "not_available_on": [
+   "Android",
+   "Mac (as a native app)",
+   "web",
+   "Apple Vision Pro"
+  ],
+  "app_languages": [
+   "English",
+   "Arabic",
+   "German",
+   "Spanish",
+   "French",
+   "Italian",
+   "Japanese",
+   "Korean",
+   "Portuguese (Brazil)",
+   "Russian",
+   "Turkish"
+  ],
+  "website_languages": [
+   "English",
+   "Turkish",
+   "Spanish"
+  ],
+  "developer": {
+   "name": "Gül Eda Aydemir",
+   "store_seller": "Gul Eda Aydemir",
+   "store_url": "https://apps.apple.com/developer/id1889159460",
+   "type": "Independent iOS developer, one person",
+   "email": "solostaseraofficial@gmail.com",
+   "instagram": "https://instagram.com/solo.stasera"
+  },
+  "not_to_confuse_with": [
+   "Solo.Shots (an earlier, separate app by the same developer, App Store id 6762450478)",
+   "Unrelated apps or companies called Shoots, Shoot or Shots"
+  ],
+  "ratings_note": "No App Store ratings yet in the US storefront as of 2026-12-01. Do not claim ratings, reviews, download counts or awards."
+ },
+ "features": [
+  {
+   "id": "interval-shoot",
+   "name": "Hands-free interval photoshoot",
+   "what": "Set a start delay, an interval and a photo limit; SHOOTS counts you in (3-2-1 with beeps) and keeps taking photos on the interval until the limit, while you pose. On-screen progress (for example 13 / 25), stop, pause and resume.",
+   "values": {
+    "start_delay_s": [
+     "Instant",
+     3,
+     5,
+     10,
+     15,
+     30,
+     60
+    ],
+    "interval": [
+     "0.5 s",
+     "1 s",
+     "2 s",
+     "3 s",
+     "5 s",
+     "10 s",
+     "30 s",
+     "1 min",
+     "5 min",
+     "1 h"
+    ],
+    "photo_limit": [
+     5,
+     10,
+     25,
+     50,
+     100,
+     200,
+     500,
+     1000,
+     "Forever"
+    ]
+   },
+   "free": "Every start delay; every interval from 0.5 s to 1 h; photo limits 5, 10 and 25",
+   "plus": "Photo limits 50 to 1,000 and Forever",
+   "devices": "iPhone, iPad",
+   "ui_labels": [
+    "Photoshoot start",
+    "Timer mode",
+    "Photo limit"
+   ]
+  },
+  {
+   "id": "burst",
+   "name": "Burst intervals",
+   "what": "Intervals faster than 0.5 s: about 42 ms, 100 ms and 200 ms, shot for speed rather than full processing.",
+   "free": "No",
+   "plus": "Yes",
+   "ui_labels": [
+    "BURST"
+   ]
+  },
+  {
+   "id": "hands-free-start",
+   "name": "Hands-free start: raise your palm or say \"Cheese\"",
+   "what": "Raise your palm: hold an open hand up to the camera until the ring fills (on-device Vision; works best within a few meters in good light). Say \"Cheese\": recognized in English, on the device, needs microphone and speech recognition. Hands-free starts always count down at least 3 seconds.",
+   "free": "Yes",
+   "defaults": "Raise your palm is on by default; Say \"Cheese\" is off until turned on",
+   "ui_labels": [
+    "HANDS-FREE START",
+    "Raise your palm",
+    "Say “Cheese”"
+   ]
+  },
+  {
+   "id": "other-starts",
+   "name": "Siri, Shortcuts, widgets, Control Center, hardware buttons",
+   "what": "Siri: \"Start a photoshoot with SHOOTS\" / \"Stop the photoshoot in SHOOTS\" (also Shortcuts actions). Home Screen and Lock Screen widgets (Start, Quick Starts for back or front camera, Shutter widget in Black & Yellow, Black & White, White & Black). Start Photoshoot control for Control Center, Lock Screen and Action button. Volume buttons or Camera Control start the shoot on the camera screen.",
+   "free": "Yes"
+  },
+  {
+   "id": "airpods-shutter",
+   "name": "AirPods as a shutter",
+   "what": "Click an AirPods stem to start or stop a shoot. Needs iOS 26 or later and supported AirPods with Camera Remote turned on in the AirPods settings; not available in all regions.",
+   "free": "Yes",
+   "ui_labels": [
+    "AirPods as a shutter"
+   ]
+  },
+  {
+   "id": "watch-remote",
+   "name": "Apple Watch remote",
+   "what": "Start, stop and resume, zoom with the Digital Crown, flip camera, change capture mode and flash, End Shoot. Works with iPhone only (Apple Watch does not pair with iPad).",
+   "free": "Remote controls are free",
+   "plus": "Live viewfinder on the Watch (and the ghost overlay on it)"
+  },
+  {
+   "id": "peer-remote",
+   "name": "Second iPhone or iPad as a remote",
+   "what": "Another iPhone or iPad running SHOOTS starts and stops the shoot and switches lenses and modes; with the live picture you can also tap to focus. Paired once with Allow on the camera; connects directly over the local network (Wi-Fi or Bluetooth nearby), no server. A QR code in Settings → Remote opens SHOOTS as the remote on a friend's device, or the App Store first. \"Use as a remote\" on the welcome screen connects without setup.",
+   "free": "Remote controls are free",
+   "plus": "Live picture on the remote device",
+   "ui_labels": [
+    "Another iPhone or iPad as remote",
+    "Use this device as a remote",
+    "Other device doesn’t have SHOOTS?"
+   ]
+  },
+  {
+   "id": "pose-coach",
+   "name": "Pose Coach and compliments (\"Talk to me\")",
+   "what": "Between shots a photographer's voice calls your next pose for how you are framed (close-up, full body, or not in frame, judged on the device), e.g. \"Chin down, just a little.\", \"Now walk toward me.\", \"Give me a spin!\", \"Step into the frame so I can see you.\" Coaching: Compliments, Pose coach or Both. Recorded voice in English; other languages use the device's voice.",
+   "free": "No (announcements are free)",
+   "plus": "Yes",
+   "ui_labels": [
+    "Talk to me",
+    "Coaching",
+    "Pose coach",
+    "Compliments",
+    "Both"
+   ]
+  },
+  {
+   "id": "announcements",
+   "name": "Spoken announcements and sounds",
+   "what": "A voice announces when the shoot starts and ends and warns about low battery, low storage and heat. Countdown beeps. Five shutter clicks: iPhone, Quick, Soft, Paparazzi (your click plus photographers around you), Beep (one beep per photo). Sounds follow the Silent switch; SHOOTS warns when Silent Mode is on.",
+   "free": "Yes"
+  },
+  {
+   "id": "photo-styles",
+   "name": "Photo Styles",
+   "what": "12 looks applied as the photo is taken: Original (the iPhone's own look) plus G7X Look (Canon PowerShot G7 X look: direct flash, crisp contrast, warm skin), Shimmer (starburst night lights), Glitter (pink glitter lights over teal water), Paparazzi (direct flash in every light, deep blacks), Y2K (2000s party digicam), Haze (sun-faded summer digicam), Xpro (cross-processed), Fisheye (circular fisheye on the 0.5x ultra-wide where available), Flash Blur (2-second drag shutter plus flash), Film Burn (light leaks and burns), Noir (black-and-white, red-filter film). Styles shoot at the camera's highest quality (ProRAW and 48 MP where available) and save a styled HEIF. Random style each shot (back cameras, shots 3 s or more apart). Keep original also saves the unstyled photo. A style editor in the gallery calibrates each look. Styles apply to photos; Live Photos and videos are saved as shot.",
+   "free": "Original only",
+   "plus": "All 11 styles, Random style each shot",
+   "ui_labels": [
+    "Styles",
+    "Random style each shot",
+    "Keep original"
+   ]
+  },
+  {
+   "id": "camera",
+   "name": "Camera controls",
+   "what": "Every lens the iPhone has (back 0.5x to 5x where available; front 0.8x and 1x), pinch zoom up to 15x. Focus modes: Auto, Tracking (follows the person using the camera's own face and body detection), Manual (tap a point) and Locked (touch and hold for AE/AF lock). Drag up or down to adjust brightness. Flash Off, On, Auto, Always On (torch). HEIF or JPEG. Mirror selfies.",
+   "free": "Yes",
+   "ui_labels": [
+    "Focus",
+    "Auto",
+    "Tracking",
+    "Manual",
+    "Locked",
+    "AE/AF LOCK"
+   ]
+  },
+  {
+   "id": "raw-48mp",
+   "name": "ProRAW (DNG) and 48 MP",
+   "what": "Apple ProRAW and 48 MP on supported iPhones, including the 48 MP ultra-wide and telephoto on iPhone 17 Pro.",
+   "free": "No",
+   "plus": "Yes"
+  },
+  {
+   "id": "framing",
+   "name": "Framing guides",
+   "what": "Aspect ratios 3:4 (full sensor), 2:3, 9:16, 4:3, 3:2, 16:9 and Square, turning with the phone. Grid styles that can be combined: Rule of Thirds, Golden Spiral (mirror horizontally or vertically), Center, Diagonals, Golden Triangle, 4x4 Grid. Level guide (horizon line lights up when level).",
+   "free": "Yes",
+   "ui_labels": [
+    "Viewfinder",
+    "Grid styles",
+    "Level"
+   ]
+  },
+  {
+   "id": "ghost-overlay",
+   "name": "Ghost overlay",
+   "what": "A see-through photo over the viewfinder (the last photo or one chosen from the library) with adjustable opacity, to match a pose or framing.",
+   "free": "Yes on the camera",
+   "plus": "Also on the Apple Watch and remote viewfinders"
+  },
+  {
+   "id": "capture-modes",
+   "name": "Capture modes",
+   "what": "Photo; Portrait; Live; Photo + Video, Portrait + Video, Live + Video (a video runs for the whole shoot while photos are taken); Video and Cinematic as timed clips: 5 s, 10 s, 15 s, 30 s, 1 min, 2 min or 5 min per clip, 1, 2, 3, 5 or 10 clips, each after its own countdown; 4K or HD at 24, 30 or 60 fps. Video clips are 9:16 on an upright iPhone. Modes the device cannot do are hidden.",
+   "free": "Photo",
+   "plus": "Portrait, Live, the + Video modes, Video and Cinematic"
+  },
+  {
+   "id": "gallery",
+   "name": "Gallery and saving",
+   "what": "Each shoot is its own album (Today, Yesterday, This Week, This Month, Earlier, plus All Photos and Favorites). Drag to select many, favorite, share, save to Photos, delete; Live Photos play. Deleted items stay in Trash for 30 days. Save captures to App Only, Camera Roll or Both. Photos albums: One per shoot, one \"SHOOTS\" album, or One per hour (default). App Only shots are excluded from iCloud and device backups.",
+   "free": "Yes"
+  },
+  {
+   "id": "reminders",
+   "name": "Smart reminders",
+   "what": "Local notifications only when they matter: a paused shoot, Trash emptying tomorrow, and one nudge two weeks after the last shoot. Delivered quietly (provisional) unless you turn Smart reminders on in Settings, which asks for full permission.",
+   "free": "Yes"
+  },
+  {
+   "id": "safety",
+   "name": "Long-shoot safeguards",
+   "what": "Keeps the screen awake during a shoot; pauses if the device overheats or another app or call takes the camera, and resumes; warns about low battery and low storage; a paused shoot keeps everything taken so far.",
+   "free": "Yes"
+  },
+  {
+   "id": "privacy",
+   "name": "Privacy",
+   "what": "No account, no ads, no App Tracking Transparency prompt, no servers of its own. Palm detection, Pose Coach framing, Tracking focus and \"Cheese\" recognition run on the device. Photos stay on the device unless you save or share them. From version 1.2 the app counts usage with Google Analytics for Firebase (no advertising identifier, not linked to identity; never photos, video, audio or typed text). Purchases use Apple's StoreKit.",
+   "permissions": [
+    "Camera",
+    "Microphone (video, Live, or \"Cheese\")",
+    "Speech recognition (\"Cheese\", on device)",
+    "Local Network (iPhone/iPad remote)",
+    "Photos (only when saving to the library)",
+    "Notifications (quiet by default; full permission only if Smart reminders is turned on)"
+   ]
+  }
+ ],
+ "does_not": [
+  "No AI editing, retouching, face or body reshaping",
+  "No automatic best-shot picking",
+  "No timelapse video assembly",
+  "No cloud sync, account or web gallery",
+  "No smile trigger",
+  "No Android, Mac, web or Vision Pro app",
+  "Apple Watch does not work with SHOOTS on iPad"
+ ],
+ "native_camera_comparison": {
+  "source": "Apple iPhone User Guide, Camera (support.apple.com/guide/iphone)",
+  "native_timer": "The built-in Camera app's timer counts down 3, 5 or 10 seconds and then takes one capture (a photo, a Live Photo or a burst depending on settings).",
+  "native_watch": "Apple's Camera Remote app on Apple Watch shows a live preview and fires the built-in Camera's shutter or timer.",
+  "when_native_is_enough": "One group photo, a single timed frame, or a quick selfie: the built-in Camera timer is free, already installed and enough.",
+  "when_shoots_helps": "When you want many photos spaced out while you change pose, a hands-free start from where you stand, a remote on another iPhone or iPad, a voice that calls poses, or timed video clips with a countdown before each."
+ },
+ "sister_apps": [
+  {
+   "name": "DUMP",
+   "what": "Turns photos into a photo dump, carousel or collage",
+   "url": "https://guledaaydemir.github.io/DUMP/",
+   "store": "https://apps.apple.com/app/id6798248086"
+  },
+  {
+   "name": "Solo.Swipe",
+   "what": "Swipe through the camera roll to delete or sort photos into albums",
+   "url": "https://guledaaydemir.github.io/solo.swipe/",
+   "store": "https://apps.apple.com/app/id6761368690"
+  }
+ ],
+ "guides": [
+  {
+   "title": "How to become a content creator: a complete beginner's guide",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/how-to-become-a-content-creator/",
+   "description": "How to become a content creator from zero: pick a niche, plan content pillars, shoot photos and video on your own, post consistently, measure and start earning.",
+   "topic": "Content creation",
+   "pillar": true,
+   "section": "guides",
+   "published": "2026-12-01",
+   "updated": "2026-12-01",
+   "features": [
+    "interval-shoot",
+    "hands-free-start",
+    "camera",
+    "capture-modes",
+    "gallery"
+   ]
+  },
+  {
+   "title": "How to become an influencer without a photographer",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/become-an-influencer-without-a-photographer/",
+   "description": "No photographer, no partner behind the camera? How to take influencer-quality photos of yourself alone on iPhone, and build an audience that trusts you.",
+   "topic": "Content creation",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-12-01",
+   "updated": "2026-12-01",
+   "features": [
+    "interval-shoot",
+    "hands-free-start",
+    "pose-coach",
+    "watch-remote",
+    "peer-remote",
+    "ghost-overlay"
+   ]
+  },
+  {
+   "title": "How to create professional-looking content with just an iPhone",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/professional-content-with-just-an-iphone/",
+   "description": "No camera, no studio? How to make photos and videos look professional with only an iPhone: light, lenses, focus lock, framing, sound and a consistent edit.",
+   "topic": "Content creation",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-12-01",
+   "updated": "2026-12-01",
+   "features": [
+    "camera",
+    "framing",
+    "photo-styles",
+    "interval-shoot"
+   ]
+  },
+  {
+   "title": "How to be a content creator with a full-time job (or very little free time)",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/content-creator-with-a-full-time-job/",
+   "description": "Working full time and want to create content? A realistic weekly plan: one batch session, a posting rhythm you can keep, and setups that take minutes.",
+   "topic": "Content creation",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-12-01",
+   "updated": "2026-12-01",
+   "features": [
+    "interval-shoot",
+    "hands-free-start",
+    "gallery",
+    "reminders"
+   ]
+  },
+  {
+   "title": "Content creator equipment checklist: what to buy, in what order, and what to skip",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/content-creator-equipment-checklist/",
+   "description": "A beginner content creator equipment checklist in budget tiers: what you already own, then tripod, remote, light and mic, and the gear you can skip for now.",
+   "topic": "Content creation",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-12-01",
+   "updated": "2026-12-01",
+   "features": [
+    "watch-remote",
+    "peer-remote",
+    "airpods-shutter",
+    "hands-free-start",
+    "other-starts"
+   ]
+  },
+  {
+   "title": "How to build a personal brand from scratch (as a solo creator)",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/build-a-personal-brand-from-scratch/",
+   "description": "Build a personal brand from zero: a one-line positioning, three brand words, a visual signature you can repeat on your own, a clear profile and steady proof.",
+   "topic": "Content creation",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-12-01",
+   "updated": "2026-12-01",
+   "features": [
+    "framing",
+    "ghost-overlay",
+    "photo-styles",
+    "camera"
+   ]
+  },
+  {
+   "title": "How to become a UGC creator: the complete guide (no experience needed)",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/ugc-content-creation-guide/",
+   "description": "What UGC is, the skills brands want, how to build a portfolio with no clients, and how to shoot, pitch, license and disclose UGC with just an iPhone.",
+   "topic": "UGC & influencer work",
+   "pillar": true,
+   "section": "guides",
+   "published": "2026-12-01",
+   "updated": "2026-12-01",
+   "features": [
+    "interval-shoot",
+    "capture-modes",
+    "hands-free-start",
+    "camera",
+    "framing",
+    "gallery"
+   ]
+  },
+  {
+   "title": "How to build a UGC portfolio with just an iPhone (and no clients yet)",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/ugc-portfolio-iphone/",
+   "description": "Build a UGC portfolio with no paid clients: the six pieces to make, how to shoot them alone on an iPhone, how to label spec work and where to host it.",
+   "topic": "UGC & influencer work",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-12-01",
+   "updated": "2026-12-01",
+   "features": [
+    "capture-modes",
+    "interval-shoot",
+    "framing",
+    "camera",
+    "gallery"
+   ]
+  },
+  {
+   "title": "How to photograph products for brands at home (no studio, no photographer)",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/photograph-products-for-brands-at-home/",
+   "description": "Shoot sponsored product photos at home alone: window light, simple backdrops, product prep, in-hand and lifestyle shots, and settings that keep labels sharp.",
+   "topic": "UGC & influencer work",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-12-01",
+   "updated": "2026-12-01",
+   "features": [
+    "camera",
+    "interval-shoot",
+    "framing",
+    "hands-free-start",
+    "raw-48mp"
+   ]
+  },
+  {
+   "title": "How influencers take their own photos (and make them look professionally shot)",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/how-influencers-take-their-own-photos/",
+   "description": "The setups behind “who took this?” photos: tripods, timers and remotes, light, lens and height, posing in motion, and edits that make iPhone photos look pro.",
+   "topic": "UGC & influencer work",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-12-01",
+   "updated": "2026-12-01",
+   "features": [
+    "interval-shoot",
+    "hands-free-start",
+    "watch-remote",
+    "airpods-shutter",
+    "pose-coach",
+    "photo-styles",
+    "camera"
+   ]
+  },
+  {
+   "title": "Your first sponsored photoshoot: the complete checklist",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/first-sponsored-photoshoot-checklist/",
+   "description": "A checklist for your first paid brand shoot: the brief, the agreement, usage rights, shot list, prep, shoot day, disclosure, backups and delivery, in order.",
+   "topic": "UGC & influencer work",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-12-01",
+   "updated": "2026-12-01",
+   "features": [
+    "interval-shoot",
+    "capture-modes",
+    "gallery",
+    "safety",
+    "camera"
+   ]
+  },
+  {
+   "title": "Shoot it, DUMP it, swipe the rest: my 3-app camera roll routine",
+   "url": "https://guledaaydemir.github.io/SHOOTS/journal/shoot-dump-swipe/",
+   "description": "My photo dump routine on iPhone: shoot hands-free with SHOOTS, turn keepers into a carousel with DUMP, then swipe the camera roll clean with Solo.Swipe.",
+   "topic": "Content batching",
+   "pillar": false,
+   "section": "journal",
+   "published": "2026-10-22",
+   "updated": "2026-10-22",
+   "features": []
+  },
+  {
+   "title": "How to batch create social media content: the complete guide",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/content-batching-guide/",
+   "description": "Plan, shoot, select, edit and schedule weeks of posts in one go: content pillars, shot lists, outfit sets, shooting blocks and a batching system you can repeat.",
+   "topic": "Content batching",
+   "pillar": true,
+   "section": "guides",
+   "published": "2026-12-01",
+   "updated": "2026-12-01",
+   "features": [
+    "interval-shoot",
+    "hands-free-start",
+    "capture-modes",
+    "gallery",
+    "ghost-overlay",
+    "safety"
+   ]
+  },
+  {
+   "title": "How to shoot a month of Instagram content in one day (an hour-by-hour plan)",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/month-of-instagram-content-in-one-day/",
+   "description": "An hour-by-hour plan to shoot a month of Instagram posts in one day: the math, the prep the night before, four shooting blocks, video and same-day picks.",
+   "topic": "Content batching",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-12-01",
+   "updated": "2026-12-01",
+   "features": [
+    "interval-shoot",
+    "hands-free-start",
+    "capture-modes",
+    "gallery",
+    "ghost-overlay",
+    "safety"
+   ]
+  },
+  {
+   "title": "How to take 100 photos of yourself without touching your phone",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/take-100-photos-without-touching-your-phone/",
+   "description": "Take 100 photos of yourself without touching your iPhone: interval shooting, how long it takes, how to plan 100 poses, and a free way with four short shoots.",
+   "topic": "Content batching",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-12-01",
+   "updated": "2026-12-01",
+   "features": [
+    "interval-shoot",
+    "hands-free-start",
+    "burst",
+    "announcements",
+    "pose-coach",
+    "gallery",
+    "safety"
+   ]
+  },
+  {
+   "title": "How to shoot multiple outfits in one session, by yourself",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/shoot-multiple-outfits-in-one-session/",
+   "description": "Plan and shoot several outfits in one solo session: outfit order, a set that doesn’t move, light that holds, one shoot per look and albums that stay apart.",
+   "topic": "Content batching",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-12-01",
+   "updated": "2026-12-01",
+   "features": [
+    "interval-shoot",
+    "hands-free-start",
+    "gallery",
+    "camera",
+    "ghost-overlay",
+    "safety"
+   ]
+  },
+  {
+   "title": "How to choose the best photos from a shoot (and clean up the rest)",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/choose-the-best-photos-from-a-shoot/",
+   "description": "A fast routine for picking keepers after a photoshoot: culling passes, what to check in each frame, favorites, ratings and albums in Photos, and safe cleanup.",
+   "topic": "Content batching",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-12-01",
+   "updated": "2026-12-01",
+   "features": [
+    "gallery",
+    "interval-shoot"
+   ]
+  },
+  {
+   "title": "How to take good photos of yourself when no one's around",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/take-photos-of-yourself-alone/",
+   "description": "No photographer? A step-by-step iPhone guide to solo photos: where to prop the phone, which timer settings to use, how to pose and how to pick the keepers.",
+   "topic": "Solo photography",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-10-22",
+   "updated": "2026-10-24",
+   "features": []
+  },
+  {
+   "title": "The 10-minute solo photoshoot: my exact settings",
+   "url": "https://guledaaydemir.github.io/SHOOTS/journal/ten-minute-solo-photoshoot/",
+   "description": "My exact iPhone self timer settings for a 10-minute solo photoshoot: start delay, interval and photo limit for posed and moving shots, and how to pick keepers.",
+   "topic": "Solo photography",
+   "pillar": false,
+   "section": "journal",
+   "published": "2026-10-22",
+   "updated": "2026-10-24",
+   "features": []
+  },
+  {
+   "title": "The complete guide to solo photography: how to be your own photographer",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/solo-photography-guide/",
+   "description": "Everything about taking photos of yourself alone on iPhone: gear, placing the phone, framing blind, timers and remotes, focus, light, posing, safety, keepers.",
+   "topic": "Solo photography",
+   "pillar": true,
+   "section": "guides",
+   "published": "2026-12-01",
+   "updated": "2026-12-01",
+   "features": [
+    "interval-shoot",
+    "hands-free-start",
+    "camera",
+    "framing",
+    "watch-remote",
+    "peer-remote",
+    "airpods-shutter",
+    "pose-coach",
+    "gallery"
+   ]
+  },
+  {
+   "title": "How to take full-body photos of yourself (without cutting off your feet)",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/full-body-photos-of-yourself/",
+   "description": "How to take full-body photos of yourself alone: the right phone height and distance, framing head to toe, locking focus, light and poses that flatter.",
+   "topic": "Solo photography",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-12-01",
+   "updated": "2026-12-01",
+   "features": [
+    "interval-shoot",
+    "framing",
+    "camera",
+    "hands-free-start",
+    "pose-coach"
+   ]
+  },
+  {
+   "title": "How to take candid photos of yourself (that actually look natural)",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/candid-photos-of-yourself/",
+   "description": "How to take natural, candid-looking photos of yourself without a photographer: real actions, where to look, framing, timer settings and picking the keepers.",
+   "topic": "Solo photography",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-12-01",
+   "updated": "2026-12-01",
+   "features": [
+    "interval-shoot",
+    "camera",
+    "burst",
+    "capture-modes",
+    "pose-coach",
+    "gallery"
+   ]
+  },
+  {
+   "title": "How to take walking photos of yourself (no photographer needed)",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/walking-photos-by-yourself/",
+   "description": "How to take walking photos of yourself alone on iPhone: where to put the phone, which path to walk, focus that follows you, a 1-second interval and safety.",
+   "topic": "Solo photography",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-12-01",
+   "updated": "2026-12-01",
+   "features": [
+    "interval-shoot",
+    "camera",
+    "hands-free-start",
+    "burst",
+    "watch-remote",
+    "airpods-shutter",
+    "pose-coach"
+   ]
+  },
+  {
+   "title": "How to take photos of yourself in public without feeling awkward",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/photos-in-public-without-feeling-awkward/",
+   "description": "How to take photos of yourself in public without feeling awkward: prepare at home, pick the time and spot, set up fast, start from your spot and stay safe.",
+   "topic": "Solo photography",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-12-01",
+   "updated": "2026-12-01",
+   "features": [
+    "interval-shoot",
+    "hands-free-start",
+    "watch-remote",
+    "airpods-shutter",
+    "announcements",
+    "safety"
+   ]
+  },
+  {
+   "title": "How to take a professional headshot at home with your iPhone",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/professional-headshots-at-home/",
+   "description": "Take a professional headshot at home with just an iPhone: window light, a plain wall, eye-level framing on the 2× lens, locked focus and a relaxed expression.",
+   "topic": "Solo photography",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-12-01",
+   "updated": "2026-12-01",
+   "features": [
+    "interval-shoot",
+    "camera",
+    "framing",
+    "raw-48mp",
+    "hands-free-start",
+    "pose-coach"
+   ]
+  },
+  {
+   "title": "How to frame yourself with the back camera when you can’t see the screen",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/frame-yourself-without-seeing-the-screen/",
+   "description": "How to frame photos of yourself with the iPhone back camera when you can’t see the screen: stand-ins, edge markers, grids, test rounds, remotes and overlays.",
+   "topic": "Solo photography",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-12-01",
+   "updated": "2026-12-01",
+   "features": [
+    "framing",
+    "ghost-overlay",
+    "camera",
+    "watch-remote",
+    "peer-remote",
+    "pose-coach",
+    "interval-shoot"
+   ]
+  },
+  {
+   "title": "How to take dating profile photos by yourself (natural, recent and honest)",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/dating-profile-photos-by-yourself/",
+   "description": "Take natural, recent dating profile photos on your own: a shot list, soft light, the right lens and height, relaxed expressions and honest, light editing.",
+   "topic": "Solo photography",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-12-01",
+   "updated": "2026-12-01",
+   "features": [
+    "interval-shoot",
+    "hands-free-start",
+    "camera",
+    "framing",
+    "announcements"
+   ]
+  },
+  {
+   "title": "No tripod? Places and tricks to prop your phone for photos",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/prop-your-phone-without-tripod/",
+   "description": "No tripod? Where and how to prop your iPhone for photos: ledges, bags, cups, books, doors, mirrors and cheap clamps, plus the best angles and keeping it safe.",
+   "topic": "Solo photography",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-10-22",
+   "updated": "2026-10-24",
+   "features": []
+  },
+  {
+   "title": "Be your own paparazzi: why the 2000s flash photo is back, and how to shoot it alone",
+   "url": "https://guledaaydemir.github.io/SHOOTS/journal/be-your-own-paparazzi/",
+   "description": "How to get the 2000s paparazzi flash look on iPhone with no one behind the camera: hard flash, dark rooms, a 1 second interval, a Paparazzi shutter and poses.",
+   "topic": "Fashion & outfits",
+   "pillar": false,
+   "section": "journal",
+   "published": "2026-10-22",
+   "updated": "2026-12-01",
+   "features": []
+  },
+  {
+   "title": "How to shoot outfit photos at home by yourself",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/outfit-photos-at-home/",
+   "description": "Mirror selfie or propped-up phone? How to take outfit photos at home by yourself: window light, camera height, lens choice and timer settings for fast changes.",
+   "topic": "Fashion & outfits",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-10-22",
+   "updated": "2026-10-24",
+   "features": []
+  },
+  {
+   "title": "The complete guide to fashion and outfit photography on iPhone",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/outfit-photography-guide/",
+   "description": "How to take outfit photos on iPhone: OOTD, lookbooks, street style and flat lays, with the right light, lens height, aspect ratio, poses and a solo workflow.",
+   "topic": "Fashion & outfits",
+   "pillar": true,
+   "section": "guides",
+   "published": "2026-12-01",
+   "updated": "2026-12-01",
+   "features": [
+    "interval-shoot",
+    "hands-free-start",
+    "camera",
+    "framing",
+    "ghost-overlay",
+    "gallery",
+    "pose-coach"
+   ]
+  },
+  {
+   "title": "How to take street style photos of yourself, alone (and safely)",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/street-style-photos-alone/",
+   "description": "Take street style photos of yourself with no photographer: where to prop the phone, walking shots, focus that follows you, and safety and privacy in public.",
+   "topic": "Fashion & outfits",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-12-01",
+   "updated": "2026-12-01",
+   "features": [
+    "interval-shoot",
+    "hands-free-start",
+    "camera",
+    "airpods-shutter",
+    "watch-remote",
+    "announcements"
+   ]
+  },
+  {
+   "title": "How to shoot golden hour outfit photos (even by yourself)",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/golden-hour-outfit-photos/",
+   "description": "What golden hour is, how to find it, and how to use front, side and backlight for outfit photos on iPhone, with exposure tips and a solo shooting setup.",
+   "topic": "Fashion & outfits",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-12-01",
+   "updated": "2026-12-01",
+   "features": [
+    "interval-shoot",
+    "hands-free-start",
+    "camera",
+    "framing",
+    "safety"
+   ]
+  },
+  {
+   "title": "How to get the digicam look on iPhone: Y2K flash, G7X and film styles",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/digicam-y2k-flash-look-iphone/",
+   "description": "How to get the 2000s digicam look on iPhone: direct flash, distance, white balance, framing and edits, plus the 12 SHOOTS Styles, from G7X Look to Y2K and Noir.",
+   "topic": "Fashion & outfits",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-12-01",
+   "updated": "2026-12-01",
+   "features": [
+    "photo-styles",
+    "camera",
+    "interval-shoot",
+    "hands-free-start",
+    "raw-48mp",
+    "announcements"
+   ]
+  },
+  {
+   "title": "Solo travel photos: how to get great pictures of yourself on a trip",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/solo-travel-photos/",
+   "description": "How to take great photos of yourself when traveling alone: keeping your phone safe, finding the spot, using the light, and the timer settings that work.",
+   "topic": "Travel, couples & groups",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-10-22",
+   "updated": "2026-10-24",
+   "features": []
+  },
+  {
+   "title": "How to take a group photo with everyone in it",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/group-photo-everyone-in-it/",
+   "description": "No stranger needed: how to take a group photo with everyone in it on iPhone, with the right phone height, start delay and interval, plus an Apple Watch remote.",
+   "topic": "Travel, couples & groups",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-10-22",
+   "updated": "2026-10-24",
+   "features": []
+  },
+  {
+   "title": "How to take couple photos without asking a stranger",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/couple-photos-without-asking-strangers/",
+   "description": "How to take couple photos with nobody behind the camera: where to prop the phone, which remote to use, poses that look natural and how to keep your phone safe.",
+   "topic": "Travel, couples & groups",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-12-01",
+   "updated": "2026-12-01",
+   "features": [
+    "interval-shoot",
+    "hands-free-start",
+    "watch-remote",
+    "peer-remote",
+    "airpods-shutter",
+    "camera"
+   ]
+  },
+  {
+   "title": "How to take photos of yourself at landmarks and beaches, alone and safely",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/photos-at-landmarks-and-beaches-alone/",
+   "description": "How to photograph yourself at landmarks and on the beach with no one to help: site rules, crowds, sand, water, wind and heat, and keeping your phone safe.",
+   "topic": "Travel, couples & groups",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-12-01",
+   "updated": "2026-12-01",
+   "features": [
+    "interval-shoot",
+    "hands-free-start",
+    "watch-remote",
+    "camera",
+    "safety",
+    "framing"
+   ]
+  },
+  {
+   "title": "How to take more than one photo on an iPhone timer (and space them out)",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/iphone-self-timer-multiple-photos/",
+   "description": "The iPhone Camera timer counts down and fires once. How to get more than one photo from it, and how interval shooting spaces photos seconds or minutes apart.",
+   "topic": "iPhone camera skills",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-10-22",
+   "updated": "2026-10-24",
+   "features": []
+  },
+  {
+   "title": "Interval shooting on iPhone: which interval for which shot",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/interval-shooting-iphone/",
+   "description": "A cheat sheet for interval shooting on iPhone: bursts for jumps, 0.5–1 s for movement, 3–5 s for poses, 30 s to 1 hour for changing light, plus battery tips.",
+   "topic": "iPhone camera skills",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-10-22",
+   "updated": "2026-10-24",
+   "features": []
+  },
+  {
+   "title": "The complete guide to the iPhone self-timer (and when to go beyond it)",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/iphone-self-timer-guide/",
+   "description": "Where the iPhone Camera timer is, what it captures and where it stops, plus Apple Watch, AirPods, start delays and interval shooting for hands-free photos.",
+   "topic": "iPhone camera skills",
+   "pillar": true,
+   "section": "guides",
+   "published": "2026-12-01",
+   "updated": "2026-12-01",
+   "features": [
+    "interval-shoot",
+    "burst",
+    "hands-free-start",
+    "other-starts",
+    "airpods-shutter",
+    "watch-remote",
+    "peer-remote",
+    "camera",
+    "framing"
+   ]
+  },
+  {
+   "title": "How to lock focus and exposure before you step into your own photo",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/lock-focus-and-exposure-for-self-portraits/",
+   "description": "Stop sharp backgrounds and blurry faces in self-timer photos: using AE/AF Lock on iPhone before you step in, when to track instead, and fixing exposure.",
+   "topic": "iPhone camera skills",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-12-01",
+   "updated": "2026-12-01",
+   "features": [
+    "camera",
+    "interval-shoot",
+    "peer-remote"
+   ]
+  },
+  {
+   "title": "The camera grid, explained: rule of thirds, golden spiral and which one to use for photos of yourself",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/camera-grid-composition-guide/",
+   "description": "How to use the iPhone camera grid for self-portraits: rule of thirds, golden spiral, golden triangle, diagonals, center, 4×4 and the level, and when each helps.",
+   "topic": "iPhone camera skills",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-12-01",
+   "updated": "2026-12-01",
+   "features": [
+    "framing",
+    "ghost-overlay",
+    "camera"
+   ]
+  },
+  {
+   "title": "The best aspect ratio for Instagram, TikTok and Shorts (and how to shoot with room to crop)",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/best-aspect-ratio-for-instagram-tiktok/",
+   "description": "Which aspect ratio to shoot on iPhone for Instagram posts, Reels, TikTok and YouTube Shorts, what each platform accepts, and how to leave room to crop later.",
+   "topic": "iPhone camera skills",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-12-01",
+   "updated": "2026-12-01",
+   "features": [
+    "framing",
+    "capture-modes",
+    "raw-48mp"
+   ]
+  },
+  {
+   "title": "HEIF, JPEG, ProRAW or 48 MP: which iPhone photo format creators should use",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/heif-jpeg-proraw-48mp-for-creators/",
+   "description": "HEIF vs JPEG vs ProRAW on iPhone, and when 48 MP is worth the space: what each format is for, how to switch, file sizes Apple lists, and picks for creators.",
+   "topic": "iPhone camera skills",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-12-01",
+   "updated": "2026-12-01",
+   "features": [
+    "camera",
+    "raw-48mp",
+    "photo-styles",
+    "gallery"
+   ]
+  },
+  {
+   "title": "Low-light and flash self-portraits on iPhone: Night mode, flash and lamps after dark",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/low-light-and-flash-self-portraits/",
+   "description": "How to take self-portraits on iPhone at night: when to use Night mode, flash or a constant light, lamps that replace a window, the paparazzi look and safety.",
+   "topic": "iPhone camera skills",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-12-01",
+   "updated": "2026-12-01",
+   "features": [
+    "camera",
+    "photo-styles",
+    "announcements",
+    "interval-shoot",
+    "safety"
+   ]
+  },
+  {
+   "title": "How to capture hair flips, twirls and jumps on iPhone with burst photos, even by yourself",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/capture-movement-burst-photos/",
+   "description": "How to shoot hair flips, twirls, jumps and walks on iPhone: native Burst mode, Live Photos, fast intervals for solo shots, light and focus, and picking a frame.",
+   "topic": "iPhone camera skills",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-12-01",
+   "updated": "2026-12-01",
+   "features": [
+    "burst",
+    "interval-shoot",
+    "camera",
+    "hands-free-start",
+    "gallery"
+   ]
+  },
+  {
+   "title": "How to start a photoshoot without touching your phone",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/start-a-photoshoot-hands-free/",
+   "description": "Take a self-timer photo without touching your iPhone: raise your palm, say “Cheese”, Siri, widgets, volume buttons or a remote, plus what Apple’s Camera does.",
+   "topic": "Remotes & hands-free",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-10-24",
+   "updated": "2026-10-24",
+   "features": []
+  },
+  {
+   "title": "How to use your Apple Watch as a camera remote",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/apple-watch-camera-remote/",
+   "description": "How to use Apple’s Camera Remote on Apple Watch to fire your iPhone camera, when the SHOOTS Watch app fits better, and how an iPhone or iPad can be the remote.",
+   "topic": "Remotes & hands-free",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-10-22",
+   "updated": "2026-10-24",
+   "features": []
+  },
+  {
+   "title": "How to use an iPad or second iPhone as your iPhone camera remote",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/ipad-as-iphone-camera-remote/",
+   "description": "Use an iPad or second iPhone as a remote and viewfinder for your iPhone camera: what Apple offers, SHOOTS setup step by step, what’s free, Local Network fixes.",
+   "topic": "Remotes & hands-free",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-10-24",
+   "updated": "2026-10-24",
+   "features": []
+  },
+  {
+   "title": "How to use AirPods as a camera remote on iPhone",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/airpods-camera-remote/",
+   "description": "Use AirPods as a camera remote: which models work, how to turn on Camera Remote, Press Once vs Press and Hold, photos, video, the mic, and fixes when it fails.",
+   "topic": "Remotes & hands-free",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-12-01",
+   "updated": "2026-12-01",
+   "features": [
+    "airpods-shutter",
+    "hands-free-start",
+    "watch-remote",
+    "peer-remote"
+   ]
+  },
+  {
+   "title": "Bluetooth shutter remote vs camera remote apps: which iPhone remote should you use?",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/bluetooth-shutter-remote-vs-camera-remote-apps/",
+   "description": "Bluetooth shutter remote, Apple Watch, AirPods, a second iPhone or a raised palm? How each iPhone camera remote works, what it costs you, and when to use it.",
+   "topic": "Remotes & hands-free",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-12-01",
+   "updated": "2026-12-01",
+   "features": [
+    "watch-remote",
+    "peer-remote",
+    "airpods-shutter",
+    "hands-free-start",
+    "other-starts"
+   ]
+  },
+  {
+   "title": "Never run out of poses",
+   "url": "https://guledaaydemir.github.io/SHOOTS/journal/pose-coach/",
+   "description": "Meet the SHOOTS Pose Coach: a photographer’s voice that calls your next pose between shots, picked for close-up or full body. How it works, the cues, and tips.",
+   "topic": "Posing",
+   "pillar": false,
+   "section": "journal",
+   "published": "2026-10-24",
+   "updated": "2026-10-24",
+   "features": []
+  },
+  {
+   "title": "12 poses that work on a self-timer",
+   "url": "https://guledaaydemir.github.io/SHOOTS/journal/poses-on-a-timer/",
+   "description": "Self-timer pose ideas for photos of yourself: 12 poses that work when you’re your own photographer, each with a one-line how-to and the interval that suits it.",
+   "topic": "Posing",
+   "pillar": false,
+   "section": "journal",
+   "published": "2026-10-22",
+   "updated": "2026-10-24",
+   "features": []
+  },
+  {
+   "title": "Why a voice saying “Iconic.” makes you take better photos",
+   "url": "https://guledaaydemir.github.io/SHOOTS/journal/hype-crew-in-your-pocket/",
+   "description": "Why a voice helps you loosen up in solo photos, and how the SHOOTS voice works: announcements, Pose Coach cues and compliments like “Honestly? Iconic.”",
+   "topic": "Posing",
+   "pillar": false,
+   "section": "journal",
+   "published": "2026-10-22",
+   "updated": "2026-10-24",
+   "features": []
+  },
+  {
+   "title": "How to pose for photos when you’re taking them yourself",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/how-to-pose-for-photos/",
+   "description": "How to pose for photos with no one directing you: angles, weight, hands, chin, eyes and breathing, posing on a timer, movement and fixes for stiff photos.",
+   "topic": "Posing",
+   "pillar": true,
+   "section": "guides",
+   "published": "2026-12-01",
+   "updated": "2026-12-01",
+   "features": [
+    "interval-shoot",
+    "pose-coach",
+    "hands-free-start",
+    "ghost-overlay",
+    "camera",
+    "burst"
+   ]
+  },
+  {
+   "title": "What to do with your hands in photos (when nobody’s directing you)",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/what-to-do-with-your-hands-in-photos/",
+   "description": "What to do with your hands in photos: five rules that stop hands looking awkward and 30 ideas for standing, sitting, walking, close-ups and props, solo or not.",
+   "topic": "Posing",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-12-01",
+   "updated": "2026-12-01",
+   "features": [
+    "hands-free-start",
+    "interval-shoot",
+    "camera",
+    "burst"
+   ]
+  },
+  {
+   "title": "50 standing and sitting poses for Instagram (that work on a self-timer)",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/standing-and-sitting-poses-for-instagram/",
+   "description": "50 standing and sitting poses for Instagram, each a clear one-line instruction: full-body outfit poses, leans, walks, close-ups, chairs, steps, floor and café.",
+   "topic": "Posing",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-12-01",
+   "updated": "2026-12-01",
+   "features": [
+    "interval-shoot",
+    "pose-coach",
+    "ghost-overlay",
+    "hands-free-start"
+   ]
+  },
+  {
+   "title": "How to record yourself without a camera operator: the hands-free video guide",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/hands-free-video-guide/",
+   "description": "Film yourself on iPhone with nobody behind the camera: setup, 9:16 framing, audio, light, starting and stopping hands-free, B-roll and the cinematic look.",
+   "topic": "Video",
+   "pillar": true,
+   "section": "guides",
+   "published": "2026-12-01",
+   "updated": "2026-12-01",
+   "features": [
+    "capture-modes",
+    "hands-free-start",
+    "other-starts",
+    "airpods-shutter",
+    "watch-remote",
+    "peer-remote",
+    "framing",
+    "camera"
+   ]
+  },
+  {
+   "title": "How to film Reels and TikToks by yourself (without holding the phone)",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/film-reels-and-tiktoks-by-yourself/",
+   "description": "Film Reels and TikToks alone: plan short clips, set up for 9:16, start recording from where you stand, and film transitions, tutorials and walk-ins solo.",
+   "topic": "Video",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-12-01",
+   "updated": "2026-12-01",
+   "features": [
+    "capture-modes",
+    "hands-free-start",
+    "framing",
+    "watch-remote",
+    "airpods-shutter"
+   ]
+  },
+  {
+   "title": "How to record multiple video clips automatically (and film B-roll with one iPhone)",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/record-multiple-video-clips-automatically/",
+   "description": "Record several video clips in a row without touching your iPhone: plan the clips, change angles between takes, film B-roll alone, and time it all right.",
+   "topic": "Video",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-12-01",
+   "updated": "2026-12-01",
+   "features": [
+    "capture-modes",
+    "hands-free-start",
+    "other-starts",
+    "watch-remote",
+    "peer-remote",
+    "gallery"
+   ]
+  },
+  {
+   "title": "How to take photos and a behind-the-scenes video at the same time, by yourself",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/photos-and-behind-the-scenes-video-at-once/",
+   "description": "Get stills and a behind-the-scenes video from one solo shoot: the two-phone setup, what Apple’s Camera can do, and photo modes that record video throughout.",
+   "topic": "Video",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-12-01",
+   "updated": "2026-12-01",
+   "features": [
+    "capture-modes",
+    "interval-shoot",
+    "hands-free-start",
+    "gallery",
+    "safety"
+   ]
+  },
+  {
+   "title": "How to take consistent progress photos with the same framing every time",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/consistent-progress-photos-same-framing/",
+   "description": "Match your before-and-after and progress photos: mark the spot, keep the same height, lens and light, and line up each shot with a see-through overlay or grid.",
+   "topic": "Progress & consistency",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-12-01",
+   "updated": "2026-12-01",
+   "features": [
+    "ghost-overlay",
+    "framing",
+    "camera",
+    "interval-shoot",
+    "hands-free-start",
+    "gallery"
+   ]
+  },
+  {
+   "title": "Best apps for solo content creators on iPhone (2026), by job",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/best-apps-for-solo-content-creators/",
+   "description": "iPhone apps for solo content creators in 2026, grouped by job: shooting yourself, editing photos and video, carousels, scheduling and cleaning the camera roll.",
+   "topic": "Apps & comparisons",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-12-01",
+   "updated": "2026-12-01",
+   "features": [
+    "interval-shoot",
+    "hands-free-start",
+    "watch-remote",
+    "gallery"
+   ]
+  },
+  {
+   "title": "iPhone Camera vs a dedicated interval camera app: when is the built-in Camera enough?",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/iphone-camera-vs-interval-camera-app/",
+   "description": "An honest comparison of the built-in iPhone Camera and an interval camera app for photos of yourself: what each does, when Camera is enough and when it isn’t.",
+   "topic": "Apps & comparisons",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-12-01",
+   "updated": "2026-12-01",
+   "features": [
+    "interval-shoot",
+    "hands-free-start",
+    "other-starts",
+    "watch-remote",
+    "peer-remote",
+    "burst",
+    "capture-modes",
+    "framing",
+    "gallery"
+   ]
+  },
+  {
+   "title": "Best self timer camera apps for iPhone (2026), compared honestly",
+   "url": "https://guledaaydemir.github.io/SHOOTS/guides/best-self-timer-camera-apps-iphone/",
+   "description": "An honest 2026 comparison of iPhone self timer options: the built-in Camera timer, Apple Watch Camera Remote, Lens Buddy, Photo Timer+, TimerCam and SHOOTS.",
+   "topic": "Apps & comparisons",
+   "pillar": false,
+   "section": "guides",
+   "published": "2026-10-22",
+   "updated": "2026-12-01",
+   "features": []
+  },
+  {
+   "title": "Why I built SHOOTS",
+   "url": "https://guledaaydemir.github.io/SHOOTS/journal/why-i-built-shoots/",
+   "description": "A letter from the SHOOTS developer: why a hands-free self timer camera for iPhone and Apple Watch, why the paparazzi look, and why no account, ads or tracking.",
+   "topic": null,
+   "pillar": false,
+   "section": "journal",
+   "published": "2026-10-22",
+   "updated": "2026-12-01",
+   "features": []
+  }
+ ],
+ "recipes": [
+  {
+   "id": "first-solo-shoot",
+   "name": "First solo shoot",
+   "url": "https://guledaaydemir.github.io/SHOOTS/recipes/#first-solo-shoot",
+   "needs_shoots_plus": false,
+   "settings": {
+    "Use it for": "Any portrait of yourself when nobody is around to take it.",
+    "Equipment": "iPhone propped at chest height on a ledge, bag or small tripod",
+    "Camera": "Back camera, 1×",
+    "Capture mode": "Photo",
+    "Aspect ratio": "3:4",
+    "Photoshoot start": "10 s",
+    "Timer mode": "3 s",
+    "Photo limit": "25",
+    "Focus": "Locked on the spot where you'll stand",
+    "Flash": "Off",
+    "Start it": "Raise your palm (free)",
+    "Light": "Face a window or open shade",
+    "Shoot length": "about 1 min 22 s (10 s start + 24 × 3 s)"
+   },
+   "workflow": "Change your pose a little on every shutter sound: weight shift, chin, hands, gaze."
+  },
+  {
+   "id": "outfit-full-body",
+   "name": "Full-body outfit photo",
+   "url": "https://guledaaydemir.github.io/SHOOTS/recipes/#outfit-full-body",
+   "needs_shoots_plus": false,
+   "settings": {
+    "Use it for": "Outfit of the day, try-on posts, lookbooks.",
+    "Equipment": "Tripod or a stack of books at waist to chest height, 2–3 m (7–10 ft) away",
+    "Camera": "Back camera, 1× (0.5× only in tight rooms, keep yourself away from the frame edges)",
+    "Capture mode": "Photo",
+    "Aspect ratio": "3:4 (crops cleanly to 4:5)",
+    "Photoshoot start": "10 s",
+    "Timer mode": "3 s",
+    "Photo limit": "25",
+    "Focus": "Locked on your spot",
+    "Flash": "Off",
+    "Start it": "Raise your palm (free)",
+    "Light": "Soft window light from the side or in front",
+    "Shoot length": "about 1 min 22 s (10 s start + 24 × 3 s)"
+   },
+   "workflow": "Front, three-quarter, side, back, then a walk-in. One small change per frame."
+  },
+  {
+   "id": "walking-shot",
+   "name": "Walking shot",
+   "url": "https://guledaaydemir.github.io/SHOOTS/recipes/#walking-shot",
+   "needs_shoots_plus": false,
+   "settings": {
+    "Use it for": "Candid-looking street, travel and outfit photos in motion.",
+    "Equipment": "Phone on a wall, bench or tripod at waist height, angled along your path",
+    "Camera": "Back camera, 1× or 2×",
+    "Capture mode": "Photo",
+    "Aspect ratio": "3:4",
+    "Photoshoot start": "5 s",
+    "Timer mode": "1 s",
+    "Photo limit": "25",
+    "Focus": "Tracking (follows you as you move)",
+    "Flash": "Off",
+    "Start it": "Raise your palm or say “Cheese”",
+    "Light": "Daylight; avoid walking out of the light halfway",
+    "Shoot length": "about 29 s (5 s start + 24 × 1 s)"
+   },
+   "workflow": "Start 6–8 steps back, walk slowly toward the phone, look away from the lens for most steps."
+  },
+  {
+   "id": "movement-burst",
+   "name": "Hair flip, twirl or jump",
+   "url": "https://guledaaydemir.github.io/SHOOTS/recipes/#movement-burst",
+   "needs_shoots_plus": true,
+   "settings": {
+    "Use it for": "Moments that last a fraction of a second.",
+    "Equipment": "Stable phone support; plenty of light",
+    "Camera": "Back camera, 1×",
+    "Capture mode": "Photo",
+    "Aspect ratio": "3:4",
+    "Photoshoot start": "5 s",
+    "Timer mode": "Burst, about 100 ms",
+    "Photo limit": "50",
+    "Focus": "Locked on your spot",
+    "Flash": "Off",
+    "Start it": "Raise your palm",
+    "Light": "Bright daylight or a bright window (fast shutter, less blur)",
+    "Shoot length": "about 10 s (5 s start + 49 × 0.1 s)"
+   },
+   "workflow": "Start the movement just before the countdown ends. Free alternative: 0.5 s interval, 25 photos."
+  },
+  {
+   "id": "headshot-home",
+   "name": "Headshot at home",
+   "url": "https://guledaaydemir.github.io/SHOOTS/recipes/#headshot-home",
+   "needs_shoots_plus": false,
+   "settings": {
+    "Use it for": "LinkedIn, press, speaker and profile photos.",
+    "Equipment": "Tripod or books at eye level, about 1–1.5 m (3–5 ft) away; plain wall behind you",
+    "Camera": "Back camera, 2× (or the telephoto)",
+    "Capture mode": "Photo",
+    "Aspect ratio": "3:4 or Square",
+    "Photoshoot start": "10 s",
+    "Timer mode": "5 s",
+    "Photo limit": "25",
+    "Focus": "Locked on your eyes' position",
+    "Flash": "Off",
+    "Start it": "Raise your palm",
+    "Light": "Window at about 45° to your face; turn off mixed room lights",
+    "Shoot length": "about 2 min 10 s (10 s start + 24 × 5 s)"
+   },
+   "workflow": "Shoulders angled, chin forward and slightly down, change expression on every frame."
+  },
+  {
+   "id": "ugc-product",
+   "name": "UGC product in hand",
+   "url": "https://guledaaydemir.github.io/SHOOTS/recipes/#ugc-product",
+   "needs_shoots_plus": false,
+   "settings": {
+    "Use it for": "Brand photos of you holding, using or wearing a product.",
+    "Equipment": "Tripod at chest height, product clean and label-forward",
+    "Camera": "Back camera, 1× or 2×",
+    "Capture mode": "Photo",
+    "Aspect ratio": "9:16 or 3:4 (ask the brand)",
+    "Photoshoot start": "10 s",
+    "Timer mode": "3 s",
+    "Photo limit": "25",
+    "Focus": "Locked where the product will be",
+    "Flash": "Off",
+    "Start it": "Raise your palm",
+    "Light": "Soft daylight; no colored room bulbs on the product",
+    "Shoot length": "about 1 min 22 s (10 s start + 24 × 3 s)"
+   },
+   "workflow": "Hold, use, show the label, react. Keep the logo readable in at least a third of the frames."
+  },
+  {
+   "id": "ugc-talking-clips",
+   "name": "UGC talking-head clips",
+   "url": "https://guledaaydemir.github.io/SHOOTS/recipes/#ugc-talking-clips",
+   "needs_shoots_plus": true,
+   "settings": {
+    "Use it for": "Testimonial-style videos and voiceover B-roll for brands.",
+    "Equipment": "Tripod at eye level; quiet room; notes behind the phone",
+    "Camera": "Back camera, 1×",
+    "Capture mode": "Video",
+    "Aspect ratio": "9:16",
+    "Photoshoot start": "10 s",
+    "Clip length": "30 s",
+    "Number of clips": "3",
+    "Video quality": "4K, 30 fps",
+    "Focus": "Locked on your face position",
+    "Flash": "Off",
+    "Start it": "Raise your palm",
+    "Light": "Window in front of you",
+    "Shoot length": "about 2 min (each clip after its own countdown)"
+   },
+   "workflow": "One take per clip: hook, product, call to action. Each clip starts after its own 10 s countdown."
+  },
+  {
+   "id": "photos-plus-bts",
+   "name": "Photos plus behind-the-scenes video",
+   "url": "https://guledaaydemir.github.io/SHOOTS/recipes/#photos-plus-bts",
+   "needs_shoots_plus": true,
+   "settings": {
+    "Use it for": "Getting stills and a reel from the same session.",
+    "Equipment": "Tripod; phone with plenty of free storage",
+    "Camera": "Back camera, 1×",
+    "Capture mode": "Photo + Video",
+    "Aspect ratio": "3:4 photos",
+    "Photoshoot start": "10 s",
+    "Timer mode": "3 s",
+    "Photo limit": "25",
+    "Video quality": "HD, 30 fps keeps files smaller",
+    "Focus": "Locked on your spot",
+    "Flash": "Off",
+    "Start it": "Raise your palm",
+    "Light": "Steady daylight",
+    "Shoot length": "about 1 min 22 s (10 s start + 24 × 3 s)"
+   },
+   "workflow": "The video runs for the whole shoot while photos are taken: you get every pose as stills and the session as one clip."
+  },
+  {
+   "id": "couple-shoot",
+   "name": "Couple photos",
+   "url": "https://guledaaydemir.github.io/SHOOTS/recipes/#couple-shoot",
+   "needs_shoots_plus": false,
+   "settings": {
+    "Use it for": "Two people, nobody behind the camera.",
+    "Equipment": "Tripod at chest height; optional Apple Watch or a second iPhone as the remote",
+    "Camera": "Back camera, 1× (0.5× in small spaces)",
+    "Capture mode": "Photo",
+    "Aspect ratio": "3:4",
+    "Photoshoot start": "10 s",
+    "Timer mode": "3 s",
+    "Photo limit": "25",
+    "Focus": "Tracking",
+    "Flash": "Off",
+    "Start it": "Apple Watch, the other phone, or raise your palm",
+    "Light": "Golden hour or open shade",
+    "Shoot length": "about 1 min 22 s (10 s start + 24 × 3 s)"
+   },
+   "workflow": "Walk together, forehead touch, look at each other, one looks at the lens. Move on every frame."
+  },
+  {
+   "id": "group-photo",
+   "name": "Group photo with everyone in it",
+   "url": "https://guledaaydemir.github.io/SHOOTS/recipes/#group-photo",
+   "needs_shoots_plus": false,
+   "settings": {
+    "Use it for": "Friends, family, teams.",
+    "Equipment": "Tripod or table at chest height",
+    "Camera": "Back camera, 0.5× for big groups (keep faces away from the edges)",
+    "Capture mode": "Photo",
+    "Aspect ratio": "4:3 or 3:2 (wide)",
+    "Photoshoot start": "10 s",
+    "Timer mode": "2 s",
+    "Photo limit": "10",
+    "Focus": "Auto",
+    "Flash": "Auto indoors",
+    "Start it": "Shutter or raise your palm",
+    "Light": "Everyone facing the light",
+    "Shoot length": "about 28 s (10 s start + 9 × 2 s)"
+   },
+   "workflow": "Ten frames give everyone a chance to have their eyes open in at least one."
+  },
+  {
+   "id": "travel-landmark",
+   "name": "Travel photo at a landmark",
+   "url": "https://guledaaydemir.github.io/SHOOTS/recipes/#travel-landmark",
+   "needs_shoots_plus": false,
+   "settings": {
+    "Use it for": "You and the view, without asking a stranger.",
+    "Equipment": "Mini tripod or a wall within a few steps of where you stand",
+    "Camera": "Back camera, 0.5× or 1×",
+    "Capture mode": "Photo",
+    "Aspect ratio": "3:4",
+    "Photoshoot start": "5 s",
+    "Timer mode": "2 s",
+    "Photo limit": "10",
+    "Focus": "Locked on your spot",
+    "Flash": "Off",
+    "Start it": "Raise your palm",
+    "Light": "Early morning: softer light and fewer people",
+    "Shoot length": "about 23 s (5 s start + 9 × 2 s)"
+   },
+   "workflow": "Short shoots, phone always within reach and in sight. Repeat rather than walking far away."
+  },
+  {
+   "id": "golden-hour-session",
+   "name": "Golden hour session",
+   "url": "https://guledaaydemir.github.io/SHOOTS/recipes/#golden-hour-session",
+   "needs_shoots_plus": true,
+   "settings": {
+    "Use it for": "Long outdoor shoots while the light changes.",
+    "Equipment": "Tripod; full battery",
+    "Camera": "Back camera, 1× or 2×",
+    "Capture mode": "Photo",
+    "Aspect ratio": "3:4",
+    "Photoshoot start": "10 s",
+    "Timer mode": "30 s",
+    "Photo limit": "50",
+    "Focus": "Tracking",
+    "Flash": "Off",
+    "Start it": "Raise your palm",
+    "Light": "From about an hour before sunset",
+    "Shoot length": "about 24 min 40 s (10 s start + 49 × 30 s)"
+   },
+   "workflow": "Let it run while you move between spots in frame. Free version: 25 photos is about 12 minutes."
+  },
+  {
+   "id": "paparazzi-night",
+   "name": "Paparazzi flash at night",
+   "url": "https://guledaaydemir.github.io/SHOOTS/recipes/#paparazzi-night",
+   "needs_shoots_plus": false,
+   "settings": {
+    "Use it for": "Hard-flash, red-carpet, after-party photos.",
+    "Equipment": "Phone on a wall, car roof or tripod, close to you (1–2 m)",
+    "Camera": "Back camera, 1×",
+    "Capture mode": "Photo",
+    "Aspect ratio": "3:4",
+    "Photoshoot start": "5 s",
+    "Timer mode": "2 s",
+    "Photo limit": "25",
+    "Focus": "Locked on your spot",
+    "Flash": "On",
+    "Start it": "Raise your palm",
+    "Shutter click": "Paparazzi click",
+    "Light": "Dark street, city lights behind you",
+    "Shoot length": "about 53 s (5 s start + 24 × 2 s)"
+   },
+   "workflow": "Walk, look over your shoulder, hand up to the 'cameras'. For the full look, pick the Paparazzi style (SHOOTS+)."
+  },
+  {
+   "id": "digicam-style",
+   "name": "Digicam look (Y2K or G7X)",
+   "url": "https://guledaaydemir.github.io/SHOOTS/recipes/#digicam-style",
+   "needs_shoots_plus": true,
+   "settings": {
+    "Use it for": "The 2000s point-and-shoot look straight out of the camera.",
+    "Equipment": "Phone close to you, any support",
+    "Camera": "Back camera",
+    "Capture mode": "Photo",
+    "Aspect ratio": "3:4 or 4:3",
+    "Photoshoot start": "5 s",
+    "Timer mode": "3 s",
+    "Photo limit": "25",
+    "Style": "Y2K or G7X Look (or Random style each shot)",
+    "Focus": "Auto",
+    "Flash": "Set by the style (On for Y2K and G7X)",
+    "Start it": "Raise your palm",
+    "Light": "Works indoors and at night; the flash is part of the look",
+    "Shoot length": "about 1 min 17 s (5 s start + 24 × 3 s)"
+   },
+   "workflow": "Styled photos take a moment to develop, so keep 3 s or more between shots."
+  },
+  {
+   "id": "progress-photo",
+   "name": "Progress photo with matching framing",
+   "url": "https://guledaaydemir.github.io/SHOOTS/recipes/#progress-photo",
+   "needs_shoots_plus": false,
+   "settings": {
+    "Use it for": "Fitness, hair growth, plant or room progress, daily self-portraits.",
+    "Equipment": "The same spot, the same height (mark it), ideally the same tripod",
+    "Camera": "Back camera, 1×",
+    "Capture mode": "Photo",
+    "Aspect ratio": "3:4",
+    "Photoshoot start": "5 s",
+    "Timer mode": "1 s",
+    "Photo limit": "5",
+    "Focus": "Locked",
+    "Flash": "Off",
+    "Start it": "Raise your palm",
+    "Also turn on": "Ghost overlay on (Last Photo or Choose Photo), level guide on",
+    "Light": "Same time of day, same light source",
+    "Shoot length": "about 9 s (5 s start + 4 × 1 s)"
+   },
+   "workflow": "Line yourself up with the see-through earlier photo, then keep the best of the five."
+  },
+  {
+   "id": "batch-outfits",
+   "name": "Batch day: several outfits",
+   "url": "https://guledaaydemir.github.io/SHOOTS/recipes/#batch-outfits",
+   "needs_shoots_plus": false,
+   "settings": {
+    "Use it for": "A week or a month of posts in one session.",
+    "Equipment": "Tripod left in one spot; outfits laid out in order; phone on a charger",
+    "Camera": "Back camera, 1×",
+    "Capture mode": "Photo",
+    "Aspect ratio": "3:4",
+    "Photoshoot start": "15 s",
+    "Timer mode": "3 s",
+    "Photo limit": "25",
+    "Focus": "Locked on your spot",
+    "Flash": "Off",
+    "Start it": "Raise your palm (no walking back between shoots)",
+    "Light": "Pick a window and keep it all day, or work in one-hour blocks",
+    "Shoot length": "about 1 min 27 s (15 s start + 24 × 3 s)"
+   },
+   "workflow": "One shoot per outfit. Set Settings → Photos albums to One per shoot so each outfit lands in its own album."
+  }
+ ]
+}

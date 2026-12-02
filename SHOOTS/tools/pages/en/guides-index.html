@@ -4,12 +4,13 @@
  "path": "guides/",
  "type": "page",
  "nav": "guides",
- "title": "Self Timer & Solo Photo Guides for iPhone | SHOOTS",
+ "title": "Solo Photography & Content Creator Guides | SHOOTS",
+ "updated": "2026-12-01",
  "h1": "Guides & Journal",
  "og_title": "SHOOTS Guides & Journal",
  "og_line": "How to be your own photographer.",
  "crumb": "Guides",
- "description": "How to take photos of yourself alone, use your Apple Watch as a camera remote, shoot outfit and travel photos, pick an interval, and stories from the SHOOTS Journal.",
+ "description": "Guides to being your own photographer: photos of yourself, content creation, UGC, batching, outfits, travel, posing, hands-free video and iPhone camera skills.",
  "pagetype": "CollectionPage"
 }
 -->
@@ -20,14 +21,30 @@
   <ol class="crumbs"><li><a href="/SHOOTS/">SHOOTS</a></li><li>Guides</li></ol>
   <p class="eyebrow">Guides &amp; Journal</p>
   <h1 class="poster">How to be your<br>own photographer</h1>
-  <p class="lead">Practical guides for photos of yourself, your outfits, your trips and your friends, with or without our app. Plus the SHOOTS Journal: style notes, poses and letters from Gül Eda.</p>
+  <p class="lead">Practical guides for photos and videos of yourself, content creation, UGC, outfits, trips and friends, with or without our app. Plus photo recipes and the SHOOTS Journal.</p>
+  {{guidesearch}}
+  {{topics}}
  </div>
 </header>
 
-<section class="sec tight" aria-labelledby="g-h">
+<section class="sec tight" aria-labelledby="f-h">
  <div class="wrap">
-  <div class="sec-head" style="margin-bottom:34px"><p class="eyebrow">Guides</p><h2 class="poster h2" id="g-h" style="font-size:clamp(36px,5vw,64px)">Step by step</h2></div>
-  {{posts:guides}}
+  <div class="sec-head" style="margin-bottom:34px"><p class="eyebrow">Start here</p><h2 class="poster h2" id="f-h" style="font-size:clamp(36px,5vw,64px)">The complete guides</h2></div>
+  {{featured}}
+ </div>
+</section>
+
+<section class="sec tight alt" aria-labelledby="g-h">
+ <div class="wrap">
+  <div class="sec-head" style="margin-bottom:34px"><p class="eyebrow">Every guide</p><h2 class="poster h2" id="g-h" style="font-size:clamp(36px,5vw,64px)">By topic</h2></div>
+  {{bycluster}}
+ </div>
+</section>
+
+<section class="sec tight" aria-labelledby="r-h">
+ <div class="wrap">
+  <div class="sec-head" style="margin-bottom:34px;display:flex;justify-content:space-between;align-items:flex-end;gap:18px;max-width:none;flex-wrap:wrap"><div><p class="eyebrow">Fresh</p><h2 class="poster h2" id="r-h" style="font-size:clamp(36px,5vw,64px)">Recently updated</h2></div><div><a class="btn ghost" href="/SHOOTS/recipes/">Photo recipes ›</a> <a class="btn ghost" href="/SHOOTS/facts/">Product facts ›</a></div></div>
+  {{recent:6}}
  </div>
 </section>
 

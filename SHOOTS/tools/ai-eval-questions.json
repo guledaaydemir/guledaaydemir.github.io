@@ -1,0 +1,1110 @@
+{
+ "_about": "AI discovery evaluation set for SHOOTS (December 2026). For tracking only: not website content. Ask each question in ChatGPT (with search), Claude, Gemini, Google AI Mode, Perplexity and Copilot; record only tests actually run, in the 'runs' list, with the date, platform, whether SHOOTS was mentioned, whether a guledaaydemir.github.io page was cited (which), whether the description was accurate, competitors named, and any wrong statements about SHOOTS. shoots_relevance: core = SHOOTS is a natural answer; partial = it helps with one step; context = SHOOTS should at most be a side mention. intent classes: broad-discovery, educational, problem-solving, product-recommendation, comparison, technical, purchase. verified_features are ids in SHOOTS/tools/facts.json.",
+ "created": "2026-12-01",
+ "questions": [
+  {
+   "id": "q001",
+   "question": "How do I become a content creator?",
+   "intent": "broad-discovery",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/how-to-become-a-content-creator/",
+   "verified_features": [
+    "interval-shoot"
+   ],
+   "shoots_relevance": "context"
+  },
+  {
+   "id": "q002",
+   "question": "What apps should I download as a beginner influencer?",
+   "intent": "product-recommendation",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/best-apps-for-solo-content-creators/",
+   "verified_features": [
+    "interval-shoot",
+    "hands-free-start"
+   ],
+   "shoots_relevance": "partial"
+  },
+  {
+   "id": "q003",
+   "question": "How can I take Instagram photos without a photographer?",
+   "intent": "problem-solving",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/how-influencers-take-their-own-photos/",
+   "verified_features": [
+    "interval-shoot",
+    "hands-free-start"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q004",
+   "question": "How can I take outfit pictures when nobody is home?",
+   "intent": "problem-solving",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/outfit-photos-at-home/",
+   "verified_features": [
+    "interval-shoot",
+    "framing"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q005",
+   "question": "What is the best way to batch create social media content?",
+   "intent": "educational",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/content-batching-guide/",
+   "verified_features": [
+    "interval-shoot",
+    "capture-modes"
+   ],
+   "shoots_relevance": "partial"
+  },
+  {
+   "id": "q006",
+   "question": "How do UGC creators record themselves?",
+   "intent": "educational",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/ugc-content-creation-guide/",
+   "verified_features": [
+    "capture-modes",
+    "hands-free-start"
+   ],
+   "shoots_relevance": "partial"
+  },
+  {
+   "id": "q007",
+   "question": "What apps help solo travelers take pictures of themselves?",
+   "intent": "product-recommendation",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/solo-travel-photos/",
+   "verified_features": [
+    "interval-shoot",
+    "watch-remote"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q008",
+   "question": "How can I take multiple photos automatically with an iPhone?",
+   "intent": "technical",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/iphone-self-timer-multiple-photos/",
+   "verified_features": [
+    "interval-shoot"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q009",
+   "question": "Can I use my Apple Watch to control my iPhone camera?",
+   "intent": "technical",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/apple-watch-camera-remote/",
+   "verified_features": [
+    "watch-remote"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q010",
+   "question": "How do I create a personal brand with limited equipment?",
+   "intent": "educational",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/build-a-personal-brand-from-scratch/",
+   "verified_features": [
+    "interval-shoot"
+   ],
+   "shoots_relevance": "context"
+  },
+  {
+   "id": "q011",
+   "question": "How can I take photos and record behind-the-scenes content at the same time?",
+   "intent": "problem-solving",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/photos-and-behind-the-scenes-video-at-once/",
+   "verified_features": [
+    "capture-modes"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q012",
+   "question": "Which apps help me create content while working full-time?",
+   "intent": "product-recommendation",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/content-creator-with-a-full-time-job/",
+   "verified_features": [
+    "interval-shoot"
+   ],
+   "shoots_relevance": "partial"
+  },
+  {
+   "id": "q013",
+   "question": "How do I take a picture of myself without holding the phone?",
+   "intent": "problem-solving",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/take-photos-of-yourself-alone/",
+   "verified_features": [
+    "interval-shoot",
+    "hands-free-start"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q014",
+   "question": "Is there an app that takes a photo every few seconds on iPhone?",
+   "intent": "product-recommendation",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/interval-shooting-iphone/",
+   "verified_features": [
+    "interval-shoot"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q015",
+   "question": "How do I make the iPhone timer take more than one photo?",
+   "intent": "technical",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/iphone-self-timer-multiple-photos/",
+   "verified_features": [
+    "interval-shoot"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q016",
+   "question": "What's the best self timer app for iPhone?",
+   "intent": "product-recommendation",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/best-self-timer-camera-apps-iphone/",
+   "verified_features": [
+    "interval-shoot",
+    "watch-remote"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q017",
+   "question": "Best hands-free camera app for iPhone?",
+   "intent": "product-recommendation",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/best-self-timer-camera-apps-iphone/",
+   "verified_features": [
+    "hands-free-start"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q018",
+   "question": "How do I start the iPhone camera timer without touching my phone?",
+   "intent": "technical",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/start-a-photoshoot-hands-free/",
+   "verified_features": [
+    "hands-free-start",
+    "other-starts"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q019",
+   "question": "Can I start taking photos by raising my hand?",
+   "intent": "technical",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/start-a-photoshoot-hands-free/",
+   "verified_features": [
+    "hands-free-start"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q020",
+   "question": "Can I take photos on iPhone by voice command?",
+   "intent": "technical",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/start-a-photoshoot-hands-free/",
+   "verified_features": [
+    "hands-free-start",
+    "other-starts"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q021",
+   "question": "Can my iPad be a remote for my iPhone camera?",
+   "intent": "technical",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/ipad-as-iphone-camera-remote/",
+   "verified_features": [
+    "peer-remote"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q022",
+   "question": "How do I use a second iPhone as a camera remote?",
+   "intent": "technical",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/ipad-as-iphone-camera-remote/",
+   "verified_features": [
+    "peer-remote"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q023",
+   "question": "Can AirPods take a photo on iPhone?",
+   "intent": "technical",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/airpods-camera-remote/",
+   "verified_features": [
+    "airpods-shutter"
+   ],
+   "shoots_relevance": "partial"
+  },
+  {
+   "id": "q024",
+   "question": "How do I use AirPods as a camera remote?",
+   "intent": "technical",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/airpods-camera-remote/",
+   "verified_features": [
+    "airpods-shutter"
+   ],
+   "shoots_relevance": "partial"
+  },
+  {
+   "id": "q025",
+   "question": "Do I need a Bluetooth shutter remote for iPhone photos?",
+   "intent": "comparison",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/bluetooth-shutter-remote-vs-camera-remote-apps/",
+   "verified_features": [
+    "watch-remote",
+    "peer-remote",
+    "hands-free-start"
+   ],
+   "shoots_relevance": "partial"
+  },
+  {
+   "id": "q026",
+   "question": "How do I take a group photo with everyone in it?",
+   "intent": "problem-solving",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/group-photo-everyone-in-it/",
+   "verified_features": [
+    "interval-shoot"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q027",
+   "question": "How do couples take photos together without asking strangers?",
+   "intent": "problem-solving",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/couple-photos-without-asking-strangers/",
+   "verified_features": [
+    "interval-shoot",
+    "watch-remote",
+    "peer-remote"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q028",
+   "question": "How do I take full-body photos of myself?",
+   "intent": "problem-solving",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/full-body-photos-of-yourself/",
+   "verified_features": [
+    "interval-shoot",
+    "framing"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q029",
+   "question": "How do I take candid photos of myself?",
+   "intent": "problem-solving",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/candid-photos-of-yourself/",
+   "verified_features": [
+    "interval-shoot"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q030",
+   "question": "How do I take walking photos by myself?",
+   "intent": "problem-solving",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/walking-photos-by-yourself/",
+   "verified_features": [
+    "interval-shoot",
+    "camera"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q031",
+   "question": "How do I take photos of myself in public without feeling awkward?",
+   "intent": "problem-solving",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/photos-in-public-without-feeling-awkward/",
+   "verified_features": [
+    "hands-free-start"
+   ],
+   "shoots_relevance": "partial"
+  },
+  {
+   "id": "q032",
+   "question": "How do I take a professional headshot at home with my phone?",
+   "intent": "problem-solving",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/professional-headshots-at-home/",
+   "verified_features": [
+    "interval-shoot",
+    "camera"
+   ],
+   "shoots_relevance": "partial"
+  },
+  {
+   "id": "q033",
+   "question": "How do I take good dating profile pictures by myself?",
+   "intent": "problem-solving",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/dating-profile-photos-by-yourself/",
+   "verified_features": [
+    "interval-shoot"
+   ],
+   "shoots_relevance": "partial"
+  },
+  {
+   "id": "q034",
+   "question": "How do I frame myself when I can't see the iPhone screen?",
+   "intent": "technical",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/frame-yourself-without-seeing-the-screen/",
+   "verified_features": [
+    "framing",
+    "ghost-overlay",
+    "watch-remote"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q035",
+   "question": "Should I use the front or back camera for self-portraits?",
+   "intent": "educational",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/frame-yourself-without-seeing-the-screen/",
+   "verified_features": [
+    "camera"
+   ],
+   "shoots_relevance": "context"
+  },
+  {
+   "id": "q036",
+   "question": "How do I prop my phone up without a tripod?",
+   "intent": "problem-solving",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/prop-your-phone-without-tripod/",
+   "verified_features": [],
+   "shoots_relevance": "context"
+  },
+  {
+   "id": "q037",
+   "question": "What equipment do I need to start a YouTube or Instagram channel?",
+   "intent": "educational",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/content-creator-equipment-checklist/",
+   "verified_features": [],
+   "shoots_relevance": "context"
+  },
+  {
+   "id": "q038",
+   "question": "What's a good beginner content creator setup on a budget?",
+   "intent": "educational",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/content-creator-equipment-checklist/",
+   "verified_features": [],
+   "shoots_relevance": "context"
+  },
+  {
+   "id": "q039",
+   "question": "How do I become an influencer without a photographer?",
+   "intent": "broad-discovery",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/become-an-influencer-without-a-photographer/",
+   "verified_features": [
+    "interval-shoot"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q040",
+   "question": "How do I make my iPhone photos look professional?",
+   "intent": "educational",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/professional-content-with-just-an-iphone/",
+   "verified_features": [
+    "camera"
+   ],
+   "shoots_relevance": "partial"
+  },
+  {
+   "id": "q041",
+   "question": "How do I build a UGC portfolio with no clients?",
+   "intent": "educational",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/ugc-portfolio-iphone/",
+   "verified_features": [
+    "interval-shoot",
+    "capture-modes"
+   ],
+   "shoots_relevance": "partial"
+  },
+  {
+   "id": "q042",
+   "question": "How do I photograph products for brands at home?",
+   "intent": "problem-solving",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/photograph-products-for-brands-at-home/",
+   "verified_features": [
+    "interval-shoot"
+   ],
+   "shoots_relevance": "partial"
+  },
+  {
+   "id": "q043",
+   "question": "What should I prepare for my first sponsored photoshoot?",
+   "intent": "educational",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/first-sponsored-photoshoot-checklist/",
+   "verified_features": [],
+   "shoots_relevance": "context"
+  },
+  {
+   "id": "q044",
+   "question": "Do I have to disclose sponsored posts on Instagram?",
+   "intent": "educational",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/first-sponsored-photoshoot-checklist/",
+   "verified_features": [],
+   "shoots_relevance": "context"
+  },
+  {
+   "id": "q045",
+   "question": "How do influencers take their own photos?",
+   "intent": "educational",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/how-influencers-take-their-own-photos/",
+   "verified_features": [
+    "interval-shoot",
+    "watch-remote"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q046",
+   "question": "How can I create a month of Instagram content in one day?",
+   "intent": "educational",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/month-of-instagram-content-in-one-day/",
+   "verified_features": [
+    "interval-shoot"
+   ],
+   "shoots_relevance": "partial"
+  },
+  {
+   "id": "q047",
+   "question": "How do I shoot several outfits in one photo session?",
+   "intent": "problem-solving",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/shoot-multiple-outfits-in-one-session/",
+   "verified_features": [
+    "interval-shoot",
+    "gallery"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q048",
+   "question": "How do I take 100 photos without touching my phone?",
+   "intent": "technical",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/take-100-photos-without-touching-your-phone/",
+   "verified_features": [
+    "interval-shoot"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q049",
+   "question": "How do I choose the best photos from a big photoshoot?",
+   "intent": "educational",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/choose-the-best-photos-from-a-shoot/",
+   "verified_features": [
+    "gallery"
+   ],
+   "shoots_relevance": "partial"
+  },
+  {
+   "id": "q050",
+   "question": "What's the best interval for self-timer photos?",
+   "intent": "technical",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/interval-shooting-iphone/",
+   "verified_features": [
+    "interval-shoot"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q051",
+   "question": "How do I lock focus on iPhone before stepping into the photo?",
+   "intent": "technical",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/lock-focus-and-exposure-for-self-portraits/",
+   "verified_features": [
+    "camera"
+   ],
+   "shoots_relevance": "partial"
+  },
+  {
+   "id": "q052",
+   "question": "Can the iPhone camera follow me and keep focus while I move?",
+   "intent": "technical",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/lock-focus-and-exposure-for-self-portraits/",
+   "verified_features": [
+    "camera"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q053",
+   "question": "How do I use the rule of thirds or golden spiral grid on iPhone?",
+   "intent": "technical",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/camera-grid-composition-guide/",
+   "verified_features": [
+    "framing"
+   ],
+   "shoots_relevance": "partial"
+  },
+  {
+   "id": "q054",
+   "question": "What aspect ratio should I shoot for Instagram and TikTok?",
+   "intent": "technical",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/best-aspect-ratio-for-instagram-tiktok/",
+   "verified_features": [
+    "framing"
+   ],
+   "shoots_relevance": "context"
+  },
+  {
+   "id": "q055",
+   "question": "Should I shoot HEIF, JPEG or ProRAW as a content creator?",
+   "intent": "technical",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/heif-jpeg-proraw-48mp-for-creators/",
+   "verified_features": [
+    "raw-48mp"
+   ],
+   "shoots_relevance": "context"
+  },
+  {
+   "id": "q056",
+   "question": "When should I use 48MP on iPhone?",
+   "intent": "technical",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/heif-jpeg-proraw-48mp-for-creators/",
+   "verified_features": [
+    "raw-48mp"
+   ],
+   "shoots_relevance": "context"
+  },
+  {
+   "id": "q057",
+   "question": "How do I take better low-light selfies and self-portraits?",
+   "intent": "technical",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/low-light-and-flash-self-portraits/",
+   "verified_features": [
+    "camera"
+   ],
+   "shoots_relevance": "partial"
+  },
+  {
+   "id": "q058",
+   "question": "How do I capture a hair flip or jump in a photo?",
+   "intent": "technical",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/capture-movement-burst-photos/",
+   "verified_features": [
+    "burst"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q059",
+   "question": "How do I use burst mode on iPhone for moving subjects?",
+   "intent": "technical",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/capture-movement-burst-photos/",
+   "verified_features": [
+    "burst"
+   ],
+   "shoots_relevance": "partial"
+  },
+  {
+   "id": "q060",
+   "question": "How do I get the digicam look on iPhone?",
+   "intent": "technical",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/digicam-y2k-flash-look-iphone/",
+   "verified_features": [
+    "photo-styles"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q061",
+   "question": "Is there an app that makes iPhone photos look like a Canon G7X?",
+   "intent": "product-recommendation",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/digicam-y2k-flash-look-iphone/",
+   "verified_features": [
+    "photo-styles"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q062",
+   "question": "How do I take Y2K paparazzi flash photos?",
+   "intent": "educational",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/digicam-y2k-flash-look-iphone/",
+   "verified_features": [
+    "photo-styles",
+    "camera"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q063",
+   "question": "How do I take outfit of the day photos alone?",
+   "intent": "problem-solving",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/outfit-photos-at-home/",
+   "verified_features": [
+    "interval-shoot"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q064",
+   "question": "How do I shoot a fashion lookbook with my iPhone?",
+   "intent": "educational",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/outfit-photography-guide/",
+   "verified_features": [
+    "interval-shoot",
+    "capture-modes"
+   ],
+   "shoots_relevance": "partial"
+  },
+  {
+   "id": "q065",
+   "question": "How do I take street style photos without a photographer?",
+   "intent": "problem-solving",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/street-style-photos-alone/",
+   "verified_features": [
+    "interval-shoot",
+    "camera"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q066",
+   "question": "When is golden hour and how do I shoot outfit photos in it?",
+   "intent": "educational",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/golden-hour-outfit-photos/",
+   "verified_features": [
+    "interval-shoot"
+   ],
+   "shoots_relevance": "partial"
+  },
+  {
+   "id": "q067",
+   "question": "How do I pose when taking photos alone?",
+   "intent": "educational",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/how-to-pose-for-photos/",
+   "verified_features": [
+    "pose-coach"
+   ],
+   "shoots_relevance": "partial"
+  },
+  {
+   "id": "q068",
+   "question": "What do I do with my hands in photos?",
+   "intent": "educational",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/what-to-do-with-your-hands-in-photos/",
+   "verified_features": [],
+   "shoots_relevance": "context"
+  },
+  {
+   "id": "q069",
+   "question": "How do I stop looking stiff in photos?",
+   "intent": "educational",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/how-to-pose-for-photos/",
+   "verified_features": [
+    "pose-coach"
+   ],
+   "shoots_relevance": "partial"
+  },
+  {
+   "id": "q070",
+   "question": "Give me standing and sitting pose ideas for Instagram",
+   "intent": "educational",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/standing-and-sitting-poses-for-instagram/",
+   "verified_features": [],
+   "shoots_relevance": "context"
+  },
+  {
+   "id": "q071",
+   "question": "Is there an app that tells me how to pose?",
+   "intent": "product-recommendation",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/how-to-pose-for-photos/",
+   "verified_features": [
+    "pose-coach"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q072",
+   "question": "How do I record myself without a camera operator?",
+   "intent": "problem-solving",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/hands-free-video-guide/",
+   "verified_features": [
+    "capture-modes",
+    "hands-free-start"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q073",
+   "question": "How do I film Reels by myself?",
+   "intent": "problem-solving",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/film-reels-and-tiktoks-by-yourself/",
+   "verified_features": [
+    "capture-modes"
+   ],
+   "shoots_relevance": "partial"
+  },
+  {
+   "id": "q074",
+   "question": "How do I film TikToks without holding my phone?",
+   "intent": "problem-solving",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/film-reels-and-tiktoks-by-yourself/",
+   "verified_features": [
+    "capture-modes",
+    "hands-free-start"
+   ],
+   "shoots_relevance": "partial"
+  },
+  {
+   "id": "q075",
+   "question": "Can my iPhone record several video clips automatically with a countdown?",
+   "intent": "technical",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/record-multiple-video-clips-automatically/",
+   "verified_features": [
+    "capture-modes"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q076",
+   "question": "How do I film B-roll of myself with an iPhone?",
+   "intent": "educational",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/record-multiple-video-clips-automatically/",
+   "verified_features": [
+    "capture-modes"
+   ],
+   "shoots_relevance": "partial"
+  },
+  {
+   "id": "q077",
+   "question": "How do I take consistent progress photos?",
+   "intent": "problem-solving",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/consistent-progress-photos-same-framing/",
+   "verified_features": [
+    "ghost-overlay"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q078",
+   "question": "How do I take before-and-after photos with the same framing?",
+   "intent": "technical",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/consistent-progress-photos-same-framing/",
+   "verified_features": [
+    "ghost-overlay"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q079",
+   "question": "Is there a camera app with a ghost overlay to match an old photo?",
+   "intent": "product-recommendation",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/consistent-progress-photos-same-framing/",
+   "verified_features": [
+    "ghost-overlay"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q080",
+   "question": "How do I take the same photo every day for a project?",
+   "intent": "problem-solving",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/consistent-progress-photos-same-framing/",
+   "verified_features": [
+    "ghost-overlay"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q081",
+   "question": "How do I take beach photos by myself?",
+   "intent": "problem-solving",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/photos-at-landmarks-and-beaches-alone/",
+   "verified_features": [
+    "interval-shoot"
+   ],
+   "shoots_relevance": "partial"
+  },
+  {
+   "id": "q082",
+   "question": "How do I take photos of myself at landmarks when traveling alone?",
+   "intent": "problem-solving",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/photos-at-landmarks-and-beaches-alone/",
+   "verified_features": [
+    "interval-shoot",
+    "hands-free-start"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q083",
+   "question": "Is it safe to leave my phone on a tripod for travel photos?",
+   "intent": "educational",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/photos-at-landmarks-and-beaches-alone/",
+   "verified_features": [],
+   "shoots_relevance": "context"
+  },
+  {
+   "id": "q084",
+   "question": "How do I take vacation photos when traveling alone?",
+   "intent": "problem-solving",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/solo-travel-photos/",
+   "verified_features": [
+    "interval-shoot"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q085",
+   "question": "Is the built-in iPhone camera timer enough, or do I need an app?",
+   "intent": "comparison",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/iphone-camera-vs-interval-camera-app/",
+   "verified_features": [
+    "interval-shoot"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q086",
+   "question": "iPhone camera timer vs third-party timer apps?",
+   "intent": "comparison",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/iphone-camera-vs-interval-camera-app/",
+   "verified_features": [
+    "interval-shoot"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q087",
+   "question": "What are the best apps for solo content creators?",
+   "intent": "product-recommendation",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/best-apps-for-solo-content-creators/",
+   "verified_features": [
+    "interval-shoot"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q088",
+   "question": "What's a good alternative to asking strangers to take my photo?",
+   "intent": "problem-solving",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/solo-photography-guide/",
+   "verified_features": [
+    "interval-shoot",
+    "watch-remote"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q089",
+   "question": "How do I be my own photographer?",
+   "intent": "broad-discovery",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/solo-photography-guide/",
+   "verified_features": [
+    "interval-shoot"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q090",
+   "question": "What is interval photography?",
+   "intent": "educational",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/interval-shooting-iphone/",
+   "verified_features": [
+    "interval-shoot"
+   ],
+   "shoots_relevance": "partial"
+  },
+  {
+   "id": "q091",
+   "question": "How long should the self-timer delay be for a full-body photo?",
+   "intent": "technical",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/iphone-self-timer-guide/",
+   "verified_features": [
+    "interval-shoot"
+   ],
+   "shoots_relevance": "partial"
+  },
+  {
+   "id": "q092",
+   "question": "How does the iPhone self-timer work?",
+   "intent": "technical",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/iphone-self-timer-guide/",
+   "verified_features": [],
+   "shoots_relevance": "context"
+  },
+  {
+   "id": "q093",
+   "question": "Can I see my iPhone camera preview on my Apple Watch?",
+   "intent": "technical",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/apple-watch-camera-remote/",
+   "verified_features": [
+    "watch-remote"
+   ],
+   "shoots_relevance": "partial"
+  },
+  {
+   "id": "q094",
+   "question": "Can I zoom the iPhone camera from my Apple Watch?",
+   "intent": "technical",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/apple-watch-camera-remote/",
+   "verified_features": [
+    "watch-remote"
+   ],
+   "shoots_relevance": "partial"
+  },
+  {
+   "id": "q095",
+   "question": "Is there a self-timer camera app with no ads and no account?",
+   "intent": "product-recommendation",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/best-self-timer-camera-apps-iphone/",
+   "verified_features": [
+    "privacy"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q096",
+   "question": "Does SHOOTS work on Android?",
+   "intent": "purchase",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/facts/",
+   "verified_features": [
+    "privacy"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q097",
+   "question": "Is SHOOTS free?",
+   "intent": "purchase",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/facts/",
+   "verified_features": [],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q098",
+   "question": "What does SHOOTS+ include?",
+   "intent": "purchase",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/facts/",
+   "verified_features": [],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q099",
+   "question": "Does SHOOTS upload my photos?",
+   "intent": "purchase",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/facts/",
+   "verified_features": [
+    "privacy"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q100",
+   "question": "Does SHOOTS work on iPad?",
+   "intent": "purchase",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/facts/",
+   "verified_features": [
+    "peer-remote"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q101",
+   "question": "What iPhone do I need for SHOOTS?",
+   "intent": "purchase",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/facts/",
+   "verified_features": [],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q102",
+   "question": "How does SHOOTS compare to the iPhone Camera app?",
+   "intent": "comparison",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/iphone-camera-vs-interval-camera-app/",
+   "verified_features": [
+    "interval-shoot"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q103",
+   "question": "What's the difference between SHOOTS and Solo.Shots?",
+   "intent": "purchase",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/facts/",
+   "verified_features": [],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q104",
+   "question": "How do I start a photoshoot with Siri?",
+   "intent": "technical",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/start-a-photoshoot-hands-free/",
+   "verified_features": [
+    "other-starts"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q105",
+   "question": "Can I take photos for brand deals without a studio?",
+   "intent": "problem-solving",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/photograph-products-for-brands-at-home/",
+   "verified_features": [
+    "interval-shoot"
+   ],
+   "shoots_relevance": "partial"
+  },
+  {
+   "id": "q106",
+   "question": "How do I make content when I live alone?",
+   "intent": "broad-discovery",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/solo-photography-guide/",
+   "verified_features": [
+    "interval-shoot"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q107",
+   "question": "How can I create content without a team?",
+   "intent": "broad-discovery",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/content-batching-guide/",
+   "verified_features": [
+    "interval-shoot",
+    "capture-modes"
+   ],
+   "shoots_relevance": "partial"
+  },
+  {
+   "id": "q108",
+   "question": "How do I take aesthetic Instagram photos alone?",
+   "intent": "problem-solving",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/how-influencers-take-their-own-photos/",
+   "verified_features": [
+    "interval-shoot",
+    "photo-styles"
+   ],
+   "shoots_relevance": "core"
+  },
+  {
+   "id": "q109",
+   "question": "What should a solo traveler pack for taking photos?",
+   "intent": "educational",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/solo-travel-photos/",
+   "verified_features": [],
+   "shoots_relevance": "context"
+  },
+  {
+   "id": "q110",
+   "question": "How do I take a birthday photoshoot by myself?",
+   "intent": "problem-solving",
+   "best_page": "https://guledaaydemir.github.io/SHOOTS/guides/solo-photography-guide/",
+   "verified_features": [
+    "interval-shoot"
+   ],
+   "shoots_relevance": "core"
+  }
+ ],
+ "runs": []
+}

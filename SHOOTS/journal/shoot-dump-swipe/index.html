@@ -18,7 +18,7 @@
 <meta property="og:title" content="Shoot it, DUMP it, swipe the rest">
 <meta property="og:description" content="My photo dump routine on iPhone: shoot hands-free with SHOOTS, turn keepers into a carousel with DUMP, then swipe the camera roll clean with Solo.Swipe.">
 <meta property="og:url" content="https://guledaaydemir.github.io/SHOOTS/journal/shoot-dump-swipe/">
-<meta property="og:locale" content="en_US"><meta property="og:locale:alternate" content="tr_TR"><meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale" content="en_US"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="tr_TR">
 <meta property="og:image" content="https://guledaaydemir.github.io/SHOOTS/assets/img/og/journal-shoot-dump-swipe.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
@@ -103,7 +103,19 @@
    "@id": "https://guledaaydemir.github.io/SHOOTS/journal/shoot-dump-swipe/#article",
    "headline": "Shoot it, DUMP it, swipe the rest: my 3-app camera roll routine",
    "description": "My photo dump routine on iPhone: shoot hands-free with SHOOTS, turn keepers into a carousel with DUMP, then swipe the camera roll clean with Solo.Swipe.",
-   "image": "https://guledaaydemir.github.io/SHOOTS/assets/img/og/journal-shoot-dump-swipe.jpg",
+   "image": [
+    "https://guledaaydemir.github.io/SHOOTS/assets/img/og/journal-shoot-dump-swipe.jpg",
+    {
+     "@type": "ImageObject",
+     "url": "https://guledaaydemir.github.io/SHOOTS/assets/img/shots/gallery-select-1206.webp",
+     "caption": "SHOOTS app screenshot: gallery select"
+    },
+    {
+     "@type": "ImageObject",
+     "url": "https://guledaaydemir.github.io/SHOOTS/assets/img/shots/gallery-session-1206.webp",
+     "caption": "SHOOTS app screenshot: gallery session"
+    }
+   ],
    "inLanguage": "en",
    "datePublished": "2026-10-22",
    "dateModified": "2026-10-22",
@@ -119,7 +131,11 @@
    "about": {
     "@id": "https://guledaaydemir.github.io/SHOOTS/#app"
    },
-   "wordCount": 1037
+   "wordCount": 1037,
+   "articleSection": "Content batching",
+   "isPartOf": {
+    "@id": "https://guledaaydemir.github.io/SHOOTS/guides/content-batching/#webpage"
+   }
   },
   {
    "@type": "FAQPage",
@@ -157,8 +173,9 @@
 </script>
 <script>document.documentElement.classList.add('js');setTimeout(function(){var d=document.documentElement;if(!d.classList.contains('js-ready'))d.classList.remove('js')},3000)</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:ital,wght@0,500;0,600;0,700;1,600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/SHOOTS/assets/shoots.css?v=3f7c957c">
-<script src="/SHOOTS/assets/shoots.js?v=7f2f63e1" defer></script>
+<link rel="alternate" type="application/atom+xml" title="SHOOTS Guides" href="https://guledaaydemir.github.io/SHOOTS/feed.xml">
+<link rel="stylesheet" href="/SHOOTS/assets/shoots.css?v=3ead051e">
+<script src="/SHOOTS/assets/shoots.js?v=db109d85" defer></script>
 </head>
 <body data-page="guides">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><filter id="ink" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.8" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
@@ -178,7 +195,7 @@
 <main id="main" class="article journal">
  <div class="wrap narrow">
   <header class="article-head">
-   <ol class="crumbs"><li><a href="/SHOOTS/">SHOOTS</a></li><li><a href="/SHOOTS/journal/">Journal</a></li></ol>
+   <nav aria-label="Breadcrumb"><ol class="crumbs"><li><a href="/SHOOTS/">SHOOTS</a></li><li><a href="/SHOOTS/journal/">Journal</a></li></ol></nav>
    <p class="kicker">Journal · Camera roll routine</p>
    <h1>Shoot it, DUMP it, swipe the rest: my 3-app camera roll routine</h1>
    <p class="dek">Twenty-five photos in, one carousel out, and a camera roll that doesn't make me sigh. The whole routine, from shutter to post.</p>
@@ -250,19 +267,20 @@
 <p>No. Each app works fine on its own. But they were made to hand off to each other, and if you photograph yourself a lot (outfits, trips, the occasional "I look nice today, let's document it"), the trio means your best photos actually get posted and the rest stop haunting your storage. It works the same on the road; my tips for that are in <a href="/SHOOTS/guides/solo-travel-photos/">solo travel photos</a>.</p>
 <p>And if you need a pose plan for step 1, steal one from <a href="/SHOOTS/journal/poses-on-a-timer/">12 poses that work on a self-timer</a>.</p>
 
-<h2>Questions people ask</h2>
+<h2 id="questions-people-ask">Questions people ask</h2>
 <div class="faq">
 <details><summary>Does SHOOTS send my photos to DUMP automatically?</summary><div class="a">No. SHOOTS never moves your photos anywhere on its own. Save your keepers to Photos first (each shoot gets its own album), then tap “Turn a shoot into a DUMP” in the SHOOTS gallery. DUMP opens on a new dump and you choose that album as the source.</div></details>
 <details><summary>Will Solo.Swipe delete photos inside SHOOTS?</summary><div class="a">No. Solo.Swipe works on your iPhone’s photo library, and only deletes what you swipe left and confirm; those items then wait in Recently Deleted for 30 days. Photos kept “App Only” in SHOOTS stay in the app until you delete them there, and SHOOTS keeps its own deleted photos in Trash for 30 days.</div></details>
 <details><summary>Do I need an account for any of these apps?</summary><div class="a">No. SHOOTS, DUMP and Solo.Swipe all work without creating an account.</div></details>
 </div>
 
+
   </div>
   <div class="signoff"><span class="sig">xoxo, Gül Eda</span><small>Founder, SHOOTS</small></div>
   <div class="author-box"><img src="/SHOOTS/appicon-128.webp" alt="" width="56" height="56" loading="lazy"><p><b>Gül Eda Aydemir</b> is the independent iOS developer behind SHOOTS, DUMP and Solo.Swipe. She designs, builds and answers support for every app herself. Say hi at <a href="mailto:solostaseraofficial@gmail.com">solostaseraofficial@gmail.com</a>.</p></div>
   <div style="margin-top:34px"><div class="dl-box"><div><b class="t">Your solo photographer</b><p>Prop up your iPhone, step into frame and let SHOOTS run the whole photoshoot.</p><a class="appstore " href="https://apps.apple.com/app/apple-store/id6825732746?pt=128720446&amp;ct=web-shoots-j-dump-swipe&amp;mt=8" aria-label="Download SHOOTS on the App Store" data-ct="article"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.36 12.9c.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.71-3.19-1.73-1.36-.14-2.65.8-3.34.8-.69 0-1.75-.78-2.88-.76-1.48.02-2.85.86-3.61 2.18-1.54 2.67-.39 6.62 1.11 8.79.73 1.06 1.6 2.25 2.74 2.21 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.86.69 1.18-.02 1.93-1.08 2.65-2.14.84-1.23 1.18-2.42 1.2-2.48-.03-.01-2.3-.88-2.32-3.5zM14.2 6.3c.6-.74 1.01-1.76.9-2.78-.87.04-1.93.58-2.56 1.31-.56.65-1.05 1.69-.92 2.68.97.08 1.96-.49 2.58-1.21z"/></svg><span class="t"><small>Download on the</small><b>App Store</b></span></a></div><div class="qr "><div class="code"><img src="/SHOOTS/assets/img/qr/appstore-qr-en.svg" width="78" height="78" alt="QR code that opens SHOOTS on the App Store" loading="lazy"></div><p class="cap"><b>On a computer?</b>Scan with your iPhone camera</p></div></div></div>
  </div>
- <section class="sec tight related"><div class="wrap"><h2 class="poster h2" style="font-size:clamp(34px,4.6vw,56px);margin-bottom:30px">Keep reading</h2><div class="posts"><a class="post rv" href="/SHOOTS/journal/be-your-own-paparazzi/"><div class="ph"><img src="/SHOOTS/assets/img/og/journal-be-your-own-paparazzi-600.webp" width="600" height="315" alt="" loading="lazy" decoding="async"></div><div class="tx"><span class="k">Journal · The flash look</span><h3>Be your own paparazzi: why the 2000s flash photo is back, and how to shoot it alone</h3><p>Hard flash, a background gone black, a glint off your sunglasses. The red-carpet photo never needed a red carpet. It just needed someone to fire the flash, and that someone can be your iPhone.</p><span class="by">SHOOTS Journal · 7 min read</span></div></a><a class="post rv" href="/SHOOTS/journal/pose-coach/"><div class="ph"><img src="/SHOOTS/assets/img/og/journal-pose-coach-600.webp" width="600" height="315" alt="" loading="lazy" decoding="async"></div><div class="tx"><span class="k">Journal · Pose Coach</span><h3>Never run out of poses</h3><p>Every photographer has a running script: chin down, turn, walk to me, laugh. Now your propped-up iPhone has one too.</p><span class="by">SHOOTS Journal · 5 min read</span></div></a><a class="post rv" href="/SHOOTS/journal/why-i-built-shoots/"><div class="ph"><img src="/SHOOTS/assets/img/og/journal-why-i-built-shoots-600.webp" width="600" height="315" alt="" loading="lazy" decoding="async"></div><div class="tx"><span class="k">Journal · Founder letter</span><h3>Why I built SHOOTS</h3><p>Because nobody should have to choose between being in the photo and taking it.</p><span class="by">Gül Eda, xoxo · 6 min read</span></div></a></div></div></section>
+ <section class="sec tight related"><div class="wrap"><h2 class="poster h2" style="font-size:clamp(34px,4.6vw,56px);margin-bottom:30px">Keep reading</h2><div class="posts"><a class="post rv" href="/SHOOTS/guides/content-batching-guide/"><div class="ph"><img src="/SHOOTS/assets/img/og/guides-content-batching-guide-600.webp" width="600" height="315" alt="" loading="lazy" decoding="async"></div><div class="tx"><span class="k">★ Guide · Batching</span><h3>How to batch create social media content: the complete guide</h3><p>One planning hour, one shooting day, one editing evening. Then a few weeks of not wondering what to post.</p><span class="by">SHOOTS Guides · 11 min read</span></div></a><a class="post rv" href="/SHOOTS/guides/month-of-instagram-content-in-one-day/"><div class="ph"><img src="/SHOOTS/assets/img/og/guides-month-of-instagram-content-in-one-day-600.webp" width="600" height="315" alt="" loading="lazy" decoding="async"></div><div class="tx"><span class="k">Guide · Batching</span><h3>How to shoot a month of Instagram content in one day (an hour-by-hour plan)</h3><p>Four blocks, one tripod, a rail of outfits and a list. By dinner, the month is shot.</p><span class="by">SHOOTS Guides · 6 min read</span></div></a><a class="post rv" href="/SHOOTS/guides/take-100-photos-without-touching-your-phone/"><div class="ph"><img src="/SHOOTS/assets/img/og/guides-take-100-photos-without-touching-your-phone-600.webp" width="600" height="315" alt="" loading="lazy" decoding="async"></div><div class="tx"><span class="k">Guide · Content batching</span><h3>How to take 100 photos of yourself without touching your phone</h3><p>One start, a photo every few seconds, and your hands free for posing the whole time. Here’s the math, the plan and the free workaround.</p><span class="by">SHOOTS Guides · 7 min read</span></div></a></div></div></section>
 </main>
 <footer class="site-foot">
  <div class="wrap">
@@ -272,13 +290,13 @@
    <div><h2>The app</h2><ul>
     <li><a href="/SHOOTS/features/">Features</a></li>
     <li><a href="/SHOOTS/guides/">Guides</a></li>
-    <li><a href="/SHOOTS/journal/">Journal</a></li>
+    <li><a href="/SHOOTS/journal/">Journal</a></li><li><a href="/SHOOTS/recipes/">Photo recipes</a></li><li><a href="/SHOOTS/facts/">Product facts</a></li>
     <li><a href="/SHOOTS/support/">FAQ & Support</a></li>
     <li><a href="/SHOOTS/about/">About</a></li></ul></div>
    <div><h2>Legal & help</h2><ul>
     <li><a href="/SHOOTS/privacy/">Privacy policy</a></li>
     <li><a href="/SHOOTS/terms/">Terms of use</a></li>
-    <li><a href="mailto:solostaseraofficial@gmail.com">Email support</a></li></ul></div>
+    <li><a href="mailto:solostaseraofficial@gmail.com">Email support</a></li><li><a href="/SHOOTS/editorial-policy/">Editorial policy</a></li></ul></div>
    <div class="apps"><h2>The photo trio</h2><ul>
     <li><a href="/DUMP/"><img src="/DUMP/appicon-128.webp" width="26" height="26" alt="" loading="lazy">DUMP · Turn shoots into photo dumps</a></li>
     <li><a href="/solo.swipe/"><img src="/solo.swipe/appicon-128.webp" width="26" height="26" alt="" loading="lazy">Solo.Swipe · Swipe away the rest</a></li>

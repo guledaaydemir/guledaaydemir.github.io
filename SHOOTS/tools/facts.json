@@ -1,0 +1,66 @@
+{
+ "_about": "Single source of truth for SHOOTS product facts. Every entry was checked against the app source in ~/SoloShoots (MARKETING_VERSION 1.2, build 8) and the public App Store listing. build.py publishes this as /SHOOTS/features.json, uses it for /SHOOTS/facts/ and /SHOOTS/llms-full.txt. Update 'verified' when re-checking.",
+ "verified": "2026-12-01",
+ "app": {
+  "name": "SHOOTS",
+  "store_name": "SHOOTS: Self Timer Camera",
+  "subtitle": "Hands-Free Interval Photoshoot",
+  "app_store_id": "6825732746",
+  "app_store_url": "https://apps.apple.com/app/id6825732746",
+  "website": "https://guledaaydemir.github.io/SHOOTS/",
+  "category": "Photo & Video",
+  "age_rating": "4+",
+  "price": "Free to download; optional SHOOTS+ auto-renewing subscription (monthly or annual, price shown on the App Store)",
+  "first_release": "2026-11-05",
+  "current_version": "1.2",
+  "current_version_date": "2026-11-16",
+  "platforms": ["iPhone (iOS 18.6 or later)", "iPad (iPadOS 18.6 or later)", "Apple Watch app (watchOS 10.6 or later, works with iPhone only)"],
+  "not_available_on": ["Android", "Mac (as a native app)", "web", "Apple Vision Pro"],
+  "app_languages": ["English", "Arabic", "German", "Spanish", "French", "Italian", "Japanese", "Korean", "Portuguese (Brazil)", "Russian", "Turkish"],
+  "website_languages": ["English", "Turkish", "Spanish"],
+  "developer": {"name": "Gül Eda Aydemir", "store_seller": "Gul Eda Aydemir", "store_url": "https://apps.apple.com/developer/id1889159460", "type": "Independent iOS developer, one person", "email": "solostaseraofficial@gmail.com", "instagram": "https://instagram.com/solo.stasera"},
+  "not_to_confuse_with": ["Solo.Shots (an earlier, separate app by the same developer, App Store id 6762450478)", "Unrelated apps or companies called Shoots, Shoot or Shots"],
+  "ratings_note": "No App Store ratings yet in the US storefront as of 2026-12-01. Do not claim ratings, reviews, download counts or awards."
+ },
+ "features": [
+  {"id": "interval-shoot", "name": "Hands-free interval photoshoot", "what": "Set a start delay, an interval and a photo limit; SHOOTS counts you in (3-2-1 with beeps) and keeps taking photos on the interval until the limit, while you pose. On-screen progress (for example 13 / 25), stop, pause and resume.", "values": {"start_delay_s": ["Instant", 3, 5, 10, 15, 30, 60], "interval": ["0.5 s", "1 s", "2 s", "3 s", "5 s", "10 s", "30 s", "1 min", "5 min", "1 h"], "photo_limit": [5, 10, 25, 50, 100, 200, 500, 1000, "Forever"]}, "free": "Every start delay; every interval from 0.5 s to 1 h; photo limits 5, 10 and 25", "plus": "Photo limits 50 to 1,000 and Forever", "devices": "iPhone, iPad", "ui_labels": ["Photoshoot start", "Timer mode", "Photo limit"]},
+  {"id": "burst", "name": "Burst intervals", "what": "Intervals faster than 0.5 s: about 42 ms, 100 ms and 200 ms, shot for speed rather than full processing.", "free": "No", "plus": "Yes", "ui_labels": ["BURST"]},
+  {"id": "hands-free-start", "name": "Hands-free start: raise your palm or say \"Cheese\"", "what": "Raise your palm: hold an open hand up to the camera until the ring fills (on-device Vision; works best within a few meters in good light). Say \"Cheese\": recognized in English, on the device, needs microphone and speech recognition. Hands-free starts always count down at least 3 seconds.", "free": "Yes", "defaults": "Raise your palm is on by default; Say \"Cheese\" is off until turned on", "ui_labels": ["HANDS-FREE START", "Raise your palm", "Say “Cheese”"]},
+  {"id": "other-starts", "name": "Siri, Shortcuts, widgets, Control Center, hardware buttons", "what": "Siri: \"Start a photoshoot with SHOOTS\" / \"Stop the photoshoot in SHOOTS\" (also Shortcuts actions). Home Screen and Lock Screen widgets (Start, Quick Starts for back or front camera, Shutter widget in Black & Yellow, Black & White, White & Black). Start Photoshoot control for Control Center, Lock Screen and Action button. Volume buttons or Camera Control start the shoot on the camera screen.", "free": "Yes"},
+  {"id": "airpods-shutter", "name": "AirPods as a shutter", "what": "Click an AirPods stem to start or stop a shoot. Needs iOS 26 or later and supported AirPods with Camera Remote turned on in the AirPods settings; not available in all regions.", "free": "Yes", "ui_labels": ["AirPods as a shutter"]},
+  {"id": "watch-remote", "name": "Apple Watch remote", "what": "Start, stop and resume, zoom with the Digital Crown, flip camera, change capture mode and flash, End Shoot. Works with iPhone only (Apple Watch does not pair with iPad).", "free": "Remote controls are free", "plus": "Live viewfinder on the Watch (and the ghost overlay on it)"},
+  {"id": "peer-remote", "name": "Second iPhone or iPad as a remote", "what": "Another iPhone or iPad running SHOOTS starts and stops the shoot and switches lenses and modes; with the live picture you can also tap to focus. Paired once with Allow on the camera; connects directly over the local network (Wi-Fi or Bluetooth nearby), no server. A QR code in Settings → Remote opens SHOOTS as the remote on a friend's device, or the App Store first. \"Use as a remote\" on the welcome screen connects without setup.", "free": "Remote controls are free", "plus": "Live picture on the remote device", "ui_labels": ["Another iPhone or iPad as remote", "Use this device as a remote", "Other device doesn’t have SHOOTS?"]},
+  {"id": "pose-coach", "name": "Pose Coach and compliments (\"Talk to me\")", "what": "Between shots a photographer's voice calls your next pose for how you are framed (close-up, full body, or not in frame, judged on the device), e.g. \"Chin down, just a little.\", \"Now walk toward me.\", \"Give me a spin!\", \"Step into the frame so I can see you.\" Coaching: Compliments, Pose coach or Both. Recorded voice in English; other languages use the device's voice.", "free": "No (announcements are free)", "plus": "Yes", "ui_labels": ["Talk to me", "Coaching", "Pose coach", "Compliments", "Both"]},
+  {"id": "announcements", "name": "Spoken announcements and sounds", "what": "A voice announces when the shoot starts and ends and warns about low battery, low storage and heat. Countdown beeps. Five shutter clicks: iPhone, Quick, Soft, Paparazzi (your click plus photographers around you), Beep (one beep per photo). Sounds follow the Silent switch; SHOOTS warns when Silent Mode is on.", "free": "Yes"},
+  {"id": "photo-styles", "name": "Photo Styles", "what": "12 looks applied as the photo is taken: Original (the iPhone's own look) plus G7X Look (Canon PowerShot G7 X look: direct flash, crisp contrast, warm skin), Shimmer (starburst night lights), Glitter (pink glitter lights over teal water), Paparazzi (direct flash in every light, deep blacks), Y2K (2000s party digicam), Haze (sun-faded summer digicam), Xpro (cross-processed), Fisheye (circular fisheye on the 0.5x ultra-wide where available), Flash Blur (2-second drag shutter plus flash), Film Burn (light leaks and burns), Noir (black-and-white, red-filter film). Styles shoot at the camera's highest quality (ProRAW and 48 MP where available) and save a styled HEIF. Random style each shot (back cameras, shots 3 s or more apart). Keep original also saves the unstyled photo. A style editor in the gallery calibrates each look. Styles apply to photos; Live Photos and videos are saved as shot.", "free": "Original only", "plus": "All 11 styles, Random style each shot", "ui_labels": ["Styles", "Random style each shot", "Keep original"]},
+  {"id": "camera", "name": "Camera controls", "what": "Every lens the iPhone has (back 0.5x to 5x where available; front 0.8x and 1x), pinch zoom up to 15x. Focus modes: Auto, Tracking (follows the person using the camera's own face and body detection), Manual (tap a point) and Locked (touch and hold for AE/AF lock). Drag up or down to adjust brightness. Flash Off, On, Auto, Always On (torch). HEIF or JPEG. Mirror selfies.", "free": "Yes", "ui_labels": ["Focus", "Auto", "Tracking", "Manual", "Locked", "AE/AF LOCK"]},
+  {"id": "raw-48mp", "name": "ProRAW (DNG) and 48 MP", "what": "Apple ProRAW and 48 MP on supported iPhones, including the 48 MP ultra-wide and telephoto on iPhone 17 Pro.", "free": "No", "plus": "Yes"},
+  {"id": "framing", "name": "Framing guides", "what": "Aspect ratios 3:4 (full sensor), 2:3, 9:16, 4:3, 3:2, 16:9 and Square, turning with the phone. Grid styles that can be combined: Rule of Thirds, Golden Spiral (mirror horizontally or vertically), Center, Diagonals, Golden Triangle, 4x4 Grid. Level guide (horizon line lights up when level).", "free": "Yes", "ui_labels": ["Viewfinder", "Grid styles", "Level"]},
+  {"id": "ghost-overlay", "name": "Ghost overlay", "what": "A see-through photo over the viewfinder (the last photo or one chosen from the library) with adjustable opacity, to match a pose or framing.", "free": "Yes on the camera", "plus": "Also on the Apple Watch and remote viewfinders"},
+  {"id": "capture-modes", "name": "Capture modes", "what": "Photo; Portrait; Live; Photo + Video, Portrait + Video, Live + Video (a video runs for the whole shoot while photos are taken); Video and Cinematic as timed clips: 5 s, 10 s, 15 s, 30 s, 1 min, 2 min or 5 min per clip, 1, 2, 3, 5 or 10 clips, each after its own countdown; 4K or HD at 24, 30 or 60 fps. Video clips are 9:16 on an upright iPhone. Modes the device cannot do are hidden.", "free": "Photo", "plus": "Portrait, Live, the + Video modes, Video and Cinematic"},
+  {"id": "gallery", "name": "Gallery and saving", "what": "Each shoot is its own album (Today, Yesterday, This Week, This Month, Earlier, plus All Photos and Favorites). Drag to select many, favorite, share, save to Photos, delete; Live Photos play. Deleted items stay in Trash for 30 days. Save captures to App Only, Camera Roll or Both. Photos albums: One per shoot, one \"SHOOTS\" album, or One per hour (default). App Only shots are excluded from iCloud and device backups.", "free": "Yes"},
+  {"id": "reminders", "name": "Smart reminders", "what": "Local notifications only when they matter: a paused shoot, Trash emptying tomorrow, and one nudge two weeks after the last shoot. Delivered quietly (provisional) unless you turn Smart reminders on in Settings, which asks for full permission.", "free": "Yes"},
+  {"id": "safety", "name": "Long-shoot safeguards", "what": "Keeps the screen awake during a shoot; pauses if the device overheats or another app or call takes the camera, and resumes; warns about low battery and low storage; a paused shoot keeps everything taken so far.", "free": "Yes"},
+  {"id": "privacy", "name": "Privacy", "what": "No account, no ads, no App Tracking Transparency prompt, no servers of its own. Palm detection, Pose Coach framing, Tracking focus and \"Cheese\" recognition run on the device. Photos stay on the device unless you save or share them. From version 1.2 the app counts usage with Google Analytics for Firebase (no advertising identifier, not linked to identity; never photos, video, audio or typed text). Purchases use Apple's StoreKit.", "permissions": ["Camera", "Microphone (video, Live, or \"Cheese\")", "Speech recognition (\"Cheese\", on device)", "Local Network (iPhone/iPad remote)", "Photos (only when saving to the library)", "Notifications (quiet by default; full permission only if Smart reminders is turned on)"]}
+ ],
+ "does_not": [
+  "No AI editing, retouching, face or body reshaping",
+  "No automatic best-shot picking",
+  "No timelapse video assembly",
+  "No cloud sync, account or web gallery",
+  "No smile trigger",
+  "No Android, Mac, web or Vision Pro app",
+  "Apple Watch does not work with SHOOTS on iPad"
+ ],
+ "native_camera_comparison": {
+  "source": "Apple iPhone User Guide, Camera (support.apple.com/guide/iphone)",
+  "native_timer": "The built-in Camera app's timer counts down 3, 5 or 10 seconds and then takes one capture (a photo, a Live Photo or a burst depending on settings).",
+  "native_watch": "Apple's Camera Remote app on Apple Watch shows a live preview and fires the built-in Camera's shutter or timer.",
+  "when_native_is_enough": "One group photo, a single timed frame, or a quick selfie: the built-in Camera timer is free, already installed and enough.",
+  "when_shoots_helps": "When you want many photos spaced out while you change pose, a hands-free start from where you stand, a remote on another iPhone or iPad, a voice that calls poses, or timed video clips with a countdown before each."
+ },
+ "sister_apps": [
+  {"name": "DUMP", "what": "Turns photos into a photo dump, carousel or collage", "url": "https://guledaaydemir.github.io/DUMP/", "store": "https://apps.apple.com/app/id6798248086"},
+  {"name": "Solo.Swipe", "what": "Swipe through the camera roll to delete or sort photos into albums", "url": "https://guledaaydemir.github.io/solo.swipe/", "store": "https://apps.apple.com/app/id6761368690"}
+ ]
+}
