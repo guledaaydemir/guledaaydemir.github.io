@@ -107,3 +107,45 @@
   }
   start();
 })();
+
+/* KARM card explorer: pick any Major Arcana and read it upright or reversed. The first card is rendered by build.py. */
+(function () {
+  "use strict";
+  var root = document.getElementById("xp"), raw = document.getElementById("demo-data");
+  if (!root || !raw) return;
+  var D = JSON.parse(raw.textContent);
+  var detail = root.querySelector(".xp-detail"), card = root.querySelector(".xp-card"), inner = card.querySelector(".in");
+  var img = card.querySelector("img"), txt = root.querySelector(".xp-text");
+  var picks = root.querySelectorAll(".xp-pick"), seg = root.querySelectorAll(".xp-seg button");
+  var cur = root.querySelector('.xp-pick[aria-pressed="true"]').getAttribute("data-id"), rev = false;
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function render() {
+    var c = D.cards[cur];
+    txt.querySelector(".rn").textContent = c.roman + " · " + D.major + " · " + (D.elements[c.element] || "");
+    txt.querySelector("h3").textContent = c.name;
+    txt.querySelector(".arch").textContent = c.archetype;
+    txt.querySelector(".kw").innerHTML = (rev ? c.rev : c.up).map(function (k) { return "<li>" + esc(k) + "</li>"; }).join("");
+    txt.querySelector(".xp-daily").textContent = rev ? c.daily_rev : c.daily;
+    txt.querySelector(".q").textContent = c.q;
+    card.classList.toggle("rev", rev);
+    seg.forEach(function (b) { b.setAttribute("aria-pressed", String((b.getAttribute("data-o") === "rev") === rev)); });
+  }
+  picks.forEach(function (b) {
+    b.addEventListener("click", function () {
+      var id = b.getAttribute("data-id");
+      if (id === cur) return;
+      cur = id;
+      picks.forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
+      img.src = D.img + id + "-600.webp"; img.alt = D.cards[id].name;
+      inner.classList.remove("swap"); void inner.offsetWidth; inner.classList.add("swap");
+      render();
+      if (window.innerWidth < 1000) {
+        var r = detail.getBoundingClientRect();
+        if (r.top < 70 || r.bottom > window.innerHeight) detail.scrollIntoView({ block: "nearest", behavior: "smooth" });
+      }
+    });
+  });
+  seg.forEach(function (b) {
+    b.addEventListener("click", function () { rev = b.getAttribute("data-o") === "rev"; render(); });
+  });
+})();

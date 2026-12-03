@@ -375,13 +375,43 @@ def home(lang):
 <div class="academy-grid"><ul class="points reveal">{pts}</ul>
 <div class="candles reveal" aria-hidden="true"><i></i><i></i><i></i></div></div>
 <div class="shots" tabindex="0" role="region" aria-label="{e(h['academy_kicker'])}">{ash}</div>
-<p class="center"><a class="btn ghost" href="{url('learn-tarot-card-meanings', lang) if 'learn-tarot-card-meanings' in PATHS else url('guides', lang)}">{icon('book', 22)}<span>{e(C[lang]['cats']['learn'])}</span></a></p>
+<p class="center more-cta"><a class="btn ghost" href="{url('learn-tarot-card-meanings', lang) if 'learn-tarot-card-meanings' in PATHS else url('guides', lang)}">{icon('book', 22)}<span>{e(C[lang]['cats']['learn'])}</span></a></p>
+</div></section>
+""")
+
+    # Card explorer: pick any Major Arcana and read it upright or reversed (static/demo.js makes it live).
+    dm = C[lang]["demo"]
+    ids = sorted(CARDS[lang])
+    c0 = CARDS[lang][ids[0]]
+    picks = "".join(
+        f'<li><button type="button" class="xp-pick" data-id="{i}" aria-pressed="{"true" if n == 0 else "false"}">'
+        f'{card_img(i, "", "xp-thumb")}<span class="rn" aria-hidden="true">{e(CARDS[lang][i]["roman"])}</span>'
+        f'<span class="vh">{e(CARDS[lang][i]["name"])}</span></button></li>'
+        for n, i in enumerate(ids))
+    kw0 = "".join(f"<li>{e(k)}</li>" for k in c0["up"])
+    out.append(f"""
+<section class="section" id="explore"><div class="wrap">
+{section_head(h['explore_kicker'], h['explore_h2'], e(h['explore_lead']))}
+<div class="xp reveal" id="xp" role="region" aria-label="{e(h['explore_aria'])}">
+<ul class="xp-grid">{picks}</ul>
+<div class="xp-detail">
+<div class="xp-card"><div class="in">{card_img(ids[0], c0['name'], 'xp-big', big=True)}</div></div>
+<div class="xp-text" aria-live="polite">
+<p class="rn">{e(c0['roman'])} · {e(dm['major'])} · {e(dm['elements'].get(c0['element'], ''))}</p>
+<h3>{e(c0['name'])}</h3>
+<p class="arch">{e(c0['archetype'])}</p>
+<div class="xp-seg" role="group" aria-label="{e(h['explore_orient'])}"><button type="button" data-o="up" aria-pressed="true">{e(dm['upright'])}</button><button type="button" data-o="rev" aria-pressed="false">{e(dm['reversed'])}</button></div>
+<p class="lbl">{e(dm['keywords'])}</p><ul class="kw">{kw0}</ul>
+<p class="lbl">{e(dm['today'])}</p><p class="xp-daily">{e(c0['daily'])}</p>
+<p class="lbl">{e(dm['reflect'])}</p><p class="q">{e(c0['q'])}</p>
+<a class="btn sm" href="{e(store(lang, 'explore'))}">{icon('book', 20)}<span>{e(h['explore_cta'])}</span></a>
+</div></div></div>
 </div></section>
 """)
 
     shots = "".join(f'<figure>{phone(k, lang, cap, "sm")}<figcaption>{e(cap)}</figcaption></figure>' for k, cap in h["shots"])
     out.append(f"""
-<section class="section" id="screens"><div class="wrap">
+<section class="section band" id="screens"><div class="wrap">
 {section_head(h['shots_kicker'], h['shots_h2'], e(h['shots_lead']))}
 <div class="shots" tabindex="0" role="region" aria-label="{e(h['shots_h2'])}">{shots}</div>
 </div></section>
@@ -391,29 +421,29 @@ def home(lang):
     sp_ = "".join(f"<li>{e(x)}</li>" for x in h["spreads_premium"])
     spread_link = url("choose-a-tarot-spread", lang) if "choose-a-tarot-spread" in PATHS else url("guides", lang)
     out.append(f"""
-<section class="section band" id="spreads"><div class="wrap">
+<section class="section" id="spreads"><div class="wrap">
 {section_head(h['spreads_kicker'], h['spreads_h2'], e(h['spreads_lead']))}
 <div class="spreads reveal">
 <div class="spread-col panel"><h3>{icon('sun', 24)} {e(h['spreads_free_h'])}</h3><ul class="spread-list">{sf}</ul>{phone('spreads', lang, h['spreads_h2'], 'sm')}</div>
 <div class="spread-col panel gold"><h3>{icon('crystal', 24)} {e(h['spreads_premium_h'])}</h3><ul class="spread-list two">{sp_}</ul></div>
 </div>
-<p class="center"><a class="btn ghost" href="{spread_link}">{icon('cross', 22)}<span>{e(h['spreads_link'])}</span></a></p>
+<p class="center more-cta"><a class="btn ghost" href="{spread_link}">{icon('cross', 22)}<span>{e(h['spreads_link'])}</span></a></p>
 </div></section>
 """)
 
     why = "".join(f'<div class="why-card panel reveal">{icon(ic, 34, "ico big")}<h3>{e(a)}</h3><p>{e(b)}</p></div>' for ic, a, b in h["why"])
     out.append(f"""
-<section class="section" id="why"><div class="wrap">
+<section class="section band" id="why"><div class="wrap">
 {section_head(h['why_kicker'], h['why_h2'], e(h['why_lead']))}
 <div class="why-grid">{why}</div>
-<p class="center"><a class="btn ghost" href="{url('about', lang)}">{icon('moon', 22)}<span>{e(t['nav']['about'])}</span></a></p>
+<p class="center more-cta"><a class="btn ghost" href="{url('about', lang)}">{icon('moon', 22)}<span>{e(t['nav']['about'])}</span></a></p>
 </div></section>
 """)
 
     fl = "".join(f"<li>{e(x)}</li>" for x in h["free_list"])
     pl = "".join(f"<li>{e(x)}</li>" for x in h["premium_list"])
     out.append(f"""
-<section class="section band" id="plans"><div class="wrap">
+<section class="section" id="plans"><div class="wrap">
 {section_head(h['plans_kicker'], h['plans_h2'], e(h['plans_lead']))}
 <div class="plans reveal">
 <div class="plan panel"><h3>{icon('candle', 28)} {e(h['free_h'])}</h3><ul class="ticks">{fl}</ul></div>
@@ -424,10 +454,10 @@ def home(lang):
 """)
 
     out.append(f"""
-<section class="section" id="guides"><div class="wrap">
+<section class="section band" id="guides"><div class="wrap">
 {section_head(h['guides_kicker'], h['guides_h2'], e(h['guides_lead']))}
 <div class="gcards">{''.join(guide_card(g, lang) for g in GUIDES[:6])}</div>
-<p class="center"><a class="btn ghost" href="{url('guides', lang)}">{icon('book', 22)}<span>{e(h['guides_all'])}</span></a></p>
+<p class="center more-cta"><a class="btn ghost" href="{url('guides', lang)}">{icon('book', 22)}<span>{e(h['guides_all'])}</span></a></p>
 </div></section>
 <section class="section tight"><div class="wrap narrow">
 <div class="section-head reveal"><h2>{e(h['faq_h2'])}</h2>{ORN}</div>
