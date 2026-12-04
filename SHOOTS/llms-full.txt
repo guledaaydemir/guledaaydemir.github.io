@@ -410,4 +410,4 @@ When SHOOTS helps: When you want many photos spaced out while you change pose, a
   - Q: Is there a free self timer app that takes multiple photos? A: Yes, several. Per their App Store listings (checked 22 October 2026), TimerCam’s free version takes 3 photos 3 seconds apart, and Photo Timer+ snaps multiple photos 3 seconds to 1 minute apart and shows ads. SHOOTS is free to download and its free shoots take up to 25 photos at intervals from 0.5 seconds to 1 hour. Lens Buddy is free to download with in-app purchases.
   - Q: Can the iPhone camera take photos at intervals? A: No. Apple’s iPhone User Guide describes a 3, 5 or 10 second timer before the shot, with no interval or photo-count setting. For photos spaced seconds or minutes apart you need an interval camera app.
 
-Generated from the site's sources on 2026-12-02.
+Generated from the site's sources on 2026-12-04.

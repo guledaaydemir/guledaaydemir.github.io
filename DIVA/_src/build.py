@@ -11,6 +11,9 @@ import datetime, html, importlib.util, json, os, re, subprocess, sys
 
 SRC = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.dirname(SRC)
+sys.dont_write_bytecode = True  # no __pycache__ in _daily-guides/
+sys.path.insert(0, os.path.join(os.path.dirname(SITE), "_daily-guides"))
+import xapp  # cross-app cards in guide bodies: [[app:KEY]], [[app:KEY|shot]], [[appshot:KEY|shot|caption]]
 ORIGIN = "https://guledaaydemir.github.io"
 BASE = "/DIVA/"
 A = BASE + "assets/"
@@ -104,7 +107,7 @@ def _complete(code):
         print(f"skipping {code}: {e}")
         return None
     need = ("PATHS", "UI", "HOME", "FAQ", "GUIDES", "SUPPORT", "PRIVACY")
-    if not all(hasattr(m, k) for k in need) or len(m.GUIDES) != 10:
+    if not all(hasattr(m, k) for k in need) or len(m.GUIDES) < 10:
         print(f"skipping {code}: incomplete")
         return None
     return m
@@ -265,7 +268,7 @@ def resolve(lang, text, where="guide"):
                   lambda mm: (f'<a class="inline-cd" href="{esc(store(lang, where))}"><img src="{cover(mm.group(1))}" alt="" width="76" height="76" loading="lazy">'
                               f'<span><strong>{esc(cd_title(lang, mm.group(1)))}</strong><span>{esc(cd_sub(lang, mm.group(1)))}</span></span></a>'), text)
     text = text.replace("[[cta]]", cta_box(lang, where))
-    return text
+    return xapp.expand(text, lang, source="DIVA")
 
 
 def langs_switch(lang, alts):
@@ -701,7 +704,7 @@ def guide_page(lang, g):
     u = m.UI
     url = guide_url(lang, g["id"])
     alts = alternates(None, g["id"])
-    shots = GUIDE_SHOTS.get(g["id"], [])
+    shots = g.get("shots", GUIDE_SHOTS.get(g["id"], []))
     shot_html = f'<div class="shot-row reveal">{"".join(phone_shot(lang, s) for s in shots)}</div>' if shots else ""
     body = g["body"].replace("[[cta]]", shot_html + "[[cta]]", 1) if "[[cta]]" in g["body"] else g["body"] + shot_html
     body_html = resolve(lang, body, "guide-" + g["id"])
@@ -746,6 +749,9 @@ def guide_page(lang, g):
             "inLanguage": lang, "author": {"@id": PERSON["@id"]}, "publisher": {"@id": PERSON["@id"]},
             "mainEntityOfPage": absu(url), "isPartOf": {"@id": absu(m.PATHS["guides"]) + "#blog"}, "about": {"@id": absu(BASE) + "#app"},
             "wordCount": len(strip(g["body"]).split())}
+    keys = xapp.keys_in(g["body"])  # apps shown with [[app:…]] cards
+    if keys:
+        post["mentions"] = xapp.mentions_jsonld(keys)
     ld = [post, faq_ld(g["faq"], url), crumbs_ld([(u["home_crumb"], m.PATHS["home"]), (u["guides_h1"], m.PATHS["guides"]), (g["title"], url)])]
     ogi = og(lang, "guide-" + g["id"])
     return url, shell(lang, title=g["title"], desc=g["description"], url=url, alts=alts, body=body, current="guides",
@@ -807,8 +813,8 @@ def simple_page(lang, key):
 def sitemap(entries):
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
-    for url, alts, prio in entries:
-        out.append(f"  <url><loc>{absu(url)}</loc><lastmod>{TODAY}</lastmod><priority>{prio}</priority>")
+    for url, alts, prio, *mod in entries:
+        out.append(f"  <url><loc>{absu(url)}</loc><lastmod>{mod[0] if mod else TODAY}</lastmod><priority>{prio}</priority>")
         for c, a in alts.items():
             out.append(f'    <xhtml:link rel="alternate" hreflang="{c}" href="{absu(a)}"/>')
         out.append(f'    <xhtml:link rel="alternate" hreflang="x-default" href="{absu(alts.get("en", url))}"/>')
@@ -934,13 +940,17 @@ def make_og():
 
 
 def main():
+    ids = {c: sorted(g["id"] for g in L[c].GUIDES) for c in LIVE}
+    if any(v != ids[LIVE[0]] for v in ids.values()):  # hreflang pairs guides by id: every language needs every guide
+        sys.exit("guide ids differ between languages: " + "; ".join(f"{c}: {', '.join(v)}" for c, v in ids.items()))
+    newest = max([TODAY] + [g.get("updated", g["date"]) for c in LIVE for g in L[c].GUIDES])
     entries = []
     for lang in LIVE:
         m = L[lang]
         url, page = home(lang); write(url, page); entries.append((url, alternates("home"), "1.0"))
-        url, page = guides_index(lang); write(url, page); entries.append((url, alternates("guides"), "0.8"))
+        url, page = guides_index(lang); write(url, page); entries.append((url, alternates("guides"), "0.8", newest))
         for g in m.GUIDES:
-            url, page = guide_page(lang, g); write(url, page); entries.append((url, alternates(None, g["id"]), "0.7"))
+            url, page = guide_page(lang, g); write(url, page); entries.append((url, alternates(None, g["id"]), "0.7", g.get("updated", g["date"])))
         url, page = faq_page(lang); write(url, page); entries.append((url, alternates("faq"), "0.7"))
         for key in ("support", "privacy"):
             url, page = simple_page(lang, key); write(url, page); entries.append((url, alternates(key), "0.4"))

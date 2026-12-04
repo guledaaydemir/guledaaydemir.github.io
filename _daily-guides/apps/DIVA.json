@@ -1,0 +1,257 @@
+{
+  "key": "DIVA",
+  "name": "DIVA",
+  "store_name": {
+    "en": "DIVA: Affirmations & Self Love",
+    "tr": "DIVA: Affirmations & Manifest",
+    "es": "DIVA: Afirmaciones Positivas"
+  },
+  "store_id": "6834858888",
+  "enabled": true,
+  "site": "/DIVA/",
+  "guides": {
+    "en": "/DIVA/guides/",
+    "tr": "/DIVA/tr/rehber/",
+    "es": "/DIVA/es/guias/"
+  },
+  "new_guide_languages": [
+    "en",
+    "tr",
+    "es"
+  ],
+  "icon": "/DIVA/appicon-128.webp",
+  "os": "iOS",
+  "schema_category": "LifestyleApplication",
+  "tagline": {
+    "en": "Affirmation & manifestation app for iPhone: pick an affirmation CD, a warm voice and a soundscape, press play.",
+    "tr": "iPhone için olumlama ve manifest uygulaması: bir olumlama CD'si, sıcak bir ses ve ses atmosferi seç, dinle.",
+    "es": "App de afirmaciones y manifestación para iPhone: elige un CD, una voz cálida y un paisaje sonoro, y escucha."
+  },
+  "facts": [
+    "DIVA/llms.txt",
+    "DIVA/_src/data/app.json",
+    "DIVA/_src/content/en.py"
+  ],
+  "recipe": "_daily-guides/recipes/DIVA.md",
+  "beacon": false,
+  "philosophy": {
+    "en": "DIVA began with affirmation videos that sounded robotic and looked beige: its maker wanted affirmations with 2000s supermodel glamour, like a CD you put on while getting ready for a big night. So every theme is a CD, the voices are warm and soft, and the lines are written to feel true rather than cringe. It is private by design (no account, no ads, your dreams stay on your iPhone) and honest: affirmations are a ritual for mindset and mood, and the app never promises outcomes.",
+    "tr": "DIVA, robot gibi konuşan, bej görünen olumlama videolarından doğdu: yapımcısı olumlamaların 2000'lerin süpermodel ışıltısıyla, büyük bir geceye hazırlanırken taktığın bir CD gibi hissettirmesini istedi. Bu yüzden her tema bir CD, sesler sıcak ve yumuşak, cümleler cringe değil doğru hissettirsin diye yazıldı. Tasarımı gereği gizli (hesap yok, reklam yok, hayallerin iPhone'unda kalır) ve dürüst: olumlamalar zihin ve ruh hali için bir ritüeldir, uygulama hiçbir sonuç vaat etmez."
+  },
+  "solves": [
+    "starting the day with a doom-scroll instead of something kind",
+    "a racing mind at bedtime and no calm wind-down ritual",
+    "affirmations that feel cringe or robotic when read off a list",
+    "not knowing which affirmations to say for money, confidence, love or self-worth",
+    "keeping a daily affirmation habit going",
+    "wanting affirmations read aloud by a warm voice with a soft soundscape",
+    "writing affirmations in your own words and hearing them voiced",
+    "keeping dreams and goals visible on a private vision board on iPhone",
+    "tracking progress toward a dream and marking it as already yours",
+    "listening offline, with no account and no ads"
+  ],
+  "seed_questions": {
+    "en": [
+      "affirmations to listen to before sleep",
+      "can I listen to affirmations while I fall asleep",
+      "what is a good morning affirmations routine",
+      "how to manifest with affirmations",
+      "how do I start manifesting as a beginner",
+      "money affirmations that actually feel believable",
+      "confidence affirmations to listen to before a big day",
+      "self-love affirmations audio",
+      "lucky girl syndrome affirmations",
+      "how to make a vision board on my iPhone",
+      "how to write my own affirmations",
+      "app that reads affirmations out loud",
+      "best affirmation app for iPhone with no ads",
+      "affirmation app that works offline",
+      "how long should I listen to affirmations each day",
+      "that girl morning routine ideas",
+      "glow up affirmations",
+      "how to stop scrolling in bed and wind down at night",
+      "do affirmations actually work",
+      "how to keep track of my manifestations and goals",
+      "career affirmations to listen to"
+    ],
+    "tr": [
+      "uyumadan önce dinlenecek olumlamalar",
+      "uyurken olumlama dinlemek işe yarar mı",
+      "sabah olumlamaları rutini nasıl olmalı",
+      "olumlamalarla manifest nasıl yapılır",
+      "manifest yapmaya nereden başlamalıyım",
+      "inandırıcı para olumlamaları",
+      "özgüven olumlamaları dinle",
+      "kendini sevme olumlamaları",
+      "şanslı kız sendromu olumlamaları",
+      "iPhone'da hayal panosu nasıl yapılır",
+      "kendi olumlamamı nasıl yazarım",
+      "iPhone için olumlama uygulaması önerisi",
+      "reklamsız olumlama uygulaması",
+      "internetsiz çalışan olumlama uygulaması",
+      "günde kaç dakika olumlama dinlenmeli",
+      "that girl sabah rutini",
+      "glow up olumlamaları",
+      "gece yatakta telefonu bırakıp nasıl rahatlarım",
+      "olumlamalar gerçekten işe yarar mı",
+      "hayallerimi ve hedeflerimi nasıl takip ederim"
+    ]
+  },
+  "companions": [
+    {
+      "app": "ATHA",
+      "angle": "a few minutes of free ATHA breathing to settle down, then DIVA's Bedtime Affirmations in the dim night player"
+    },
+    {
+      "app": "solora",
+      "angle": "DIVA's manifesting method ends with one small real-world action; solora turns that action into a daily Big 3 and a habit"
+    },
+    {
+      "app": "KARM",
+      "angle": "draw a reflective tarot spread in KARM, then pick a DIVA CD for the intention it brings up; both are for reflection, not prediction"
+    },
+    {
+      "app": "solo.shots",
+      "angle": "for a glow-up or fitness dream on the DIVA Wishlist, solo.shots keeps aligned progress photos while DIVA keeps the daily mindset ritual"
+    }
+  ],
+  "shots": {
+    "discover": {
+      "src": "/DIVA/assets/shots/en-discover-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "DIVA's Discover tab: Tonight's CD is The Life I Ordered (a pink convertible cover), with a Press Play button and Pick Your Energy chips for Confidence, Beauty & Glow and Dream Life",
+        "tr": "DIVA'nın Keşfet sekmesi: Bu gecenin CD'si Hayalimdeki Hayat (pembe üstü açık araba kapağı), Oynat'a Bas düğmesi ve altında Dinlemeye Devam Et listesi",
+        "es": "Pestaña Discover de DIVA: el CD de esta noche es The Life I Ordered (portada con un descapotable rosa), con el botón Press Play y los chips Confidence, Beauty & Glow y Dream Life"
+      },
+      "lang_src": {
+        "tr": "/DIVA/assets/shots/tr-discover-600.webp"
+      }
+    },
+    "detail": {
+      "src": "/DIVA/assets/shots/en-detail-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "DIVA's CD screen for The Life I Ordered: 10 min (Free), 20 min and 60 min (PRO), a Play CD button, the voice Velvet Whisper and the aura Ocean at 2AM",
+        "tr": "DIVA'da Hayalimdeki Hayat CD ekranı: 10 dk (Ücretsiz), 20 dk ve 60 dk (PRO), CD'yi oynat düğmesi, ses Velvet Whisper, aura Ocean at 2AM",
+        "es": "Pantalla del CD The Life I Ordered en DIVA: 10 min (Free), 20 min y 60 min (PRO), botón Play CD, la voz Velvet Whisper y el aura Ocean at 2AM"
+      },
+      "lang_src": {
+        "tr": "/DIVA/assets/shots/tr-detail-600.webp"
+      }
+    },
+    "player": {
+      "src": "/DIVA/assets/shots/en-player-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "DIVA's Now Playing screen: a pink CD for The Life I Ordered, Velvet Whisper · 10 min, and the affirmation on screen: \"Hey, diva. You're right where you need to be.\"",
+        "tr": "DIVA'nın Şimdi Çalıyor ekranı: Hayalimdeki Hayat CD'si, Velvet Whisper · 10 dk ve ekranda İngilizce olumlama: \"Hey, diva. You're right where you need to be.\"",
+        "es": "Pantalla Now Playing de DIVA: CD rosa de The Life I Ordered, Velvet Whisper · 10 min y la afirmación en pantalla: \"Hey, diva. You're right where you need to be.\""
+      },
+      "lang_src": {
+        "tr": "/DIVA/assets/shots/tr-player-600.webp"
+      }
+    },
+    "mycds": {
+      "src": "/DIVA/assets/shots/en-mycds-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "DIVA's My CDs tab: Daily Rituals cards for Morning (today's theme Self-love, 5 min) and Bedtime (tonight's theme Peace, 10 min), above a Favorites list of three free CDs",
+        "tr": "DIVA'nın CD'lerim sekmesi: Günlük Ritüeller'de Sabah (bugünün teması Kendini sevmek, 5 dk) ve Uyku Öncesi (bu gecenin teması Huzur, 10 dk) kartları, altında üç ücretsiz favori CD",
+        "es": "Pestaña My CDs de DIVA: tarjetas Daily Rituals de Morning (tema de hoy Self-love, 5 min) y Bedtime (tema de esta noche Peace, 10 min) sobre una lista de tres CDs gratis favoritos"
+      },
+      "lang_src": {
+        "tr": "/DIVA/assets/shots/tr-mycds-600.webp"
+      }
+    },
+    "night": {
+      "src": "/DIVA/assets/shots/en-night-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "DIVA's dim night player on a near-black screen, playing Bedtime Affirmations with the Velvet Whisper voice for 10 minutes",
+        "tr": "DIVA'nın neredeyse siyah loş gece oynatıcısı: Velvet Whisper sesiyle 10 dakikalık Uyku Öncesi Olumlamalar çalıyor",
+        "es": "El reproductor nocturno de DIVA, casi negro, reproduciendo Bedtime Affirmations con la voz Velvet Whisper durante 10 minutos"
+      },
+      "lang_src": {
+        "tr": "/DIVA/assets/shots/tr-night-600.webp"
+      }
+    },
+    "board": {
+      "src": "/DIVA/assets/shots/en-board-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "DIVA's vision board: six dream photos with progress bars, including Dream body, dream energy, Penthouse with a view, Paris, window seat, Italy summer (ticked), My own skincare line and Financial freedom",
+        "tr": "DIVA hayal panosu: ilerleme çubuklu altı hayal fotoğrafı; Hayalimdeki beden, Manzaralı bir penthouse, Paris, cam kenarı, İtalya yazı (tamamlandı), Kendi cilt bakım markam ve Finansal özgürlük",
+        "es": "Vision board de DIVA: seis fotos de sueños con barras de progreso, como Dream body, dream energy, Penthouse with a view, Paris, window seat, Italy summer (marcado), My own skincare line y Financial freedom"
+      },
+      "lang_src": {
+        "tr": "/DIVA/assets/shots/tr-board-600.webp"
+      }
+    },
+    "dream": {
+      "src": "/DIVA/assets/shots/en-dream-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "A dream in DIVA's Wishlist: Penthouse with a view (Dream Home), its affirmation \"I live in a beautiful home that feels like me...\", Visualize and Play my CD buttons, status Becoming at 72%",
+        "tr": "DIVA Dileklerim'de bir hayal: Manzaralı bir penthouse (Hayalimdeki Ev), olumlaması \"Bana benzeyen, çok güzel bir evde yaşıyorum...\", Canlandır ve CD'mi oynat düğmeleri, durum Oluşuyor",
+        "es": "Un sueño en la Wishlist de DIVA: Penthouse with a view (Dream Home), su afirmación \"I live in a beautiful home that feels like me...\", botones Visualize y Play my CD, estado Becoming al 72 %"
+      },
+      "lang_src": {
+        "tr": "/DIVA/assets/shots/tr-dream-600.webp"
+      }
+    },
+    "create": {
+      "src": "/DIVA/assets/shots/en-create-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "DIVA's Create Your Own screen: a CD named My dream apartment, Pick Your Intention chips with Confidence selected, and affirmations to add such as \"I am exactly where I need to be.\"",
+        "tr": "DIVA'nın Kendi CD'ni Yarat ekranı: Hayalimdeki ev adlı bir CD, Niyetini Seç'te Özgüven seçili ve eklenecek İngilizce olumlamaların listesi",
+        "es": "Pantalla Create Your Own de DIVA: un CD llamado My dream apartment, chips Pick Your Intention con Confidence seleccionado y afirmaciones para añadir como \"I am exactly where I need to be.\""
+      },
+      "lang_src": {
+        "tr": "/DIVA/assets/shots/tr-create-600.webp"
+      }
+    },
+    "wishlist": {
+      "src": "/DIVA/assets/shots/en-wishlist-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "DIVA's My Manifest List: 6 wishes, 4 becoming, 1 already mine, Today's Vision card Financial freedom (\"I am calm when I think about money.\") and an Add Manifestation button",
+        "tr": "DIVA'nın Manifest Listem ekranı: 6 dilek, 4 oluşuyor, 1 artık benim; Bugünün Vizyonu kartında Finansal özgürlük (\"Parayı düşünürken içim rahat.\") ve Manifestasyon Ekle düğmesi",
+        "es": "My Manifest List de DIVA: 6 wishes, 4 becoming, 1 already mine, la tarjeta Today's Vision Financial freedom (\"I am calm when I think about money.\") y el botón Add Manifestation"
+      },
+      "lang_src": {
+        "tr": "/DIVA/assets/shots/tr-wishlist-600.webp"
+      }
+    }
+  },
+  "forbidden": [
+    "(?i)\\bno analytics\\b",
+    "(?i)\\b(collects?|sends?|shares?) no data\\b",
+    "(?i)\\bno data (is |gets )?(collected|sent|shared)\\b",
+    "(?i)\\bfree trial\\b",
+    "(?i)\\bPRO\\b[^.]{0,60}(\\$|€|£|₺)\\s?\\d",
+    "(?i)\\d[.,]\\d\\d ?(/|per )(month|year)\\b"
+  ],
+  "rules": [
+    "Never promise outcomes: affirmations are a ritual for mindset and mood, not magic, therapy, or medical, financial or sleep treatment. Add a gentle 'talk to a professional' note when a topic touches mental health, sleep problems or money stress.",
+    "The voices are AI-generated speech, not real people and not imitating anyone.",
+    "The app interface is English and Turkish; narration is English only for now (Turkish voices paused). Never say DIVA speaks Turkish or Spanish. On Spanish pages the app is in English: keep CD titles and in-app labels in English with a Spanish gloss.",
+    "iPhone only, iOS 17 or later; no Android, iPad-optimised, Mac or web version.",
+    "No account, no ads, no tracking, data stays on the iPhone; DIVA does send anonymous usage statistics (Google Analytics for Firebase), so never claim it has no analytics or collects no data.",
+    "Free vs DIVA PRO exactly as in DIVA/llms.txt (free: 12 CDs at 10 minutes, Morning and Bedtime rituals at 5 and 10 minutes, Velvet Whisper and Pink Muse, Pink Aura and Ocean at 2AM, 3 custom CDs, 5 active dreams). Don't quote PRO prices in guides; say 'free to download, optional DIVA PRO'.",
+    "Use only real CD ids/titles from DIVA/_src/data/app.json and quote affirmation lines only from that file; never invent CD names, voices, soundscapes or features.",
+    "Frequency soundscapes (111-963 Hz) describe a mood, not a health effect.",
+    "Byline is always Gül Eda (the site's voice: the reader's warm, funny, glam, honest BFF who built the app). Keep that voice, but no invented personal anecdotes, experiences, testimonials, statistics or results.",
+    "Write every new guide in English, Turkish and Spanish with the same id (the build pairs languages by id for hreflang)."
+  ]
+}

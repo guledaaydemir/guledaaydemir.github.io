@@ -12,6 +12,11 @@
 #       {{home}} {{guides}} {{faq}} {{support}} {{privacy}} {{guide:<id>}} {{appstore}}
 #       [[img:<photo-slug>|<alt text>]]   [[cd:<cd_id>]]   [[cta]]
 #     ([[img]] alt text after the "|" IS translated.)
+#       [[app:<KEY>]]  [[app:<KEY>|<shot>]]  [[app:<KEY>|<shot>|<caption>]]  [[appshot:<KEY>|<shot>|<caption>]]
+#     (guide bodies only, each on its own line: a card for another app by the developer, from
+#     _daily-guides/apps/<KEY>.json, with an optional screenshot id from that file; captions ARE translated.)
+#   * A guide may set "shots": [<ids from SHOTS in build.py>] to pick its own DIVA screenshots
+#     (shown before [[cta]]); without it GUIDE_SHOTS in build.py decides.
 
 LANG = "en"
 OG_LOCALE = "en_US"

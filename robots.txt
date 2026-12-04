@@ -40,3 +40,7 @@ Sitemap: https://guledaaydemir.github.io/solo.swipe/sitemap.xml
 Sitemap: https://guledaaydemir.github.io/solo.shots/sitemap.xml
 Sitemap: https://guledaaydemir.github.io/solora/sitemap.xml
 Sitemap: https://guledaaydemir.github.io/SHOOTS/sitemap.xml
+Sitemap: https://guledaaydemir.github.io/DIVA/sitemap.xml
+Sitemap: https://guledaaydemir.github.io/MULA/sitemap.xml
+Sitemap: https://guledaaydemir.github.io/PETO/sitemap.xml
+Sitemap: https://guledaaydemir.github.io/guides/latest.xml

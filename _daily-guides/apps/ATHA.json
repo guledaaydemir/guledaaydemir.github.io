@@ -1,0 +1,236 @@
+{
+  "key": "ATHA",
+  "name": "ATHA",
+  "store_name": {
+    "en": "ATHA: Breathing Exercises",
+    "tr": "ATHA: Breathing Exercises",
+    "es": "ATHA: Breathing Exercises"
+  },
+  "store_id": "6807887691",
+  "enabled": true,
+  "site": "/ATHA/",
+  "guides": {
+    "en": "/ATHA/guides/",
+    "tr": "/ATHA/tr/rehber/"
+  },
+  "new_guide_languages": [
+    "en",
+    "tr"
+  ],
+  "icon": "/ATHA/appicon-128.webp",
+  "os": "iOS",
+  "schema_category": "HealthApplication",
+  "tagline": {
+    "en": "Free guided breathing for sleep, stress and focus on iPhone, iPad and Apple Watch. No account, no ads.",
+    "tr": "Uyku, stres ve odak için ücretsiz rehberli nefes: iPhone, iPad ve Apple Watch. Hesap yok, reklam yok.",
+    "es": "Respiración guiada gratis para dormir, el estrés y la concentración en iPhone, iPad y Apple Watch. Sin cuenta ni anuncios."
+  },
+  "facts": [
+    "ATHA/llms.txt",
+    "ATHA/llms-full.txt",
+    "ATHA/about.html"
+  ],
+  "recipe": "_daily-guides/recipes/ATHA.md",
+  "beacon": true,
+  "philosophy": {
+    "en": "ATHA means \"now\": the best practice is the one short enough that you still do it on your worst day, so one or two taps start a session and one minute counts. The Garden grows rather than scores, so missing a day is never a reason to avoid the app. It is free with nothing for sale, no account and no network requests, and it is honest that it guides breathing but does not diagnose, treat or cure anything.",
+    "tr": "ATHA \"şimdi\" demek: en iyi pratik, en kötü gününde bile yapabileceğin kadar kısa olanıdır; bu yüzden bir iki dokunuşla başlar ve bir dakika bile sayılır. Bahçe puanlamaz, büyür; bir günü kaçırmak uygulamadan kaçmak için bir neden olmaz. Ücretsizdir, satılan hiçbir şey ve hesap yoktur, ağ isteği yapmaz; nefesi yönlendirir ama hiçbir şeyi teşhis ya da tedavi etmez."
+  },
+  "solves": [
+    "can't fall asleep at night",
+    "waking at 3am and not getting back to sleep",
+    "racing thoughts at bedtime",
+    "calming down quickly when stress spikes",
+    "nerves before a presentation, interview or exam",
+    "losing focus between work blocks",
+    "wanting a breathing timer that works with eyes closed or on Apple Watch",
+    "wanting a free breathing app with no subscription, ads, account or data collection",
+    "building a small daily breathing habit that survives busy days",
+    "learning box, 4-7-8, belly or pursed-lip breathing with exact timings"
+  ],
+  "seed_questions": {
+    "en": [
+      "I can't sleep, what can I do?",
+      "I woke up at 3am and can't get back to sleep, what should I do?",
+      "How can I stop racing thoughts when I go to bed?",
+      "What breathing exercise helps you fall asleep faster?",
+      "How do I calm down fast when I feel anxious?",
+      "How do I calm my nerves before a presentation or job interview?",
+      "How do I calm down before an exam?",
+      "How do I do box breathing?",
+      "How many cycles of 4-7-8 breathing should I do?",
+      "What is coherent breathing, 6 breaths a minute?",
+      "How do I do diaphragmatic (belly) breathing?",
+      "How do I do pursed-lip breathing?",
+      "How many breaths per minute is normal?",
+      "How do I get my focus back after a stressful meeting?",
+      "What is a quick reset I can do between work tasks?",
+      "What is a 10-minute wind-down routine before bed?",
+      "Is there a free breathing app with no subscription?",
+      "What is a good breathing app for Apple Watch?",
+      "Is there a breathing timer I can follow with my eyes closed?",
+      "Which breathing app doesn't collect my data?",
+      "How do I log mindful minutes in Apple Health?",
+      "How do I build a daily mindfulness habit that sticks?"
+    ],
+    "tr": [
+      "Uyuyamıyorum, ne yapmalıyım?",
+      "Gece 3'te uyanıyorum ve tekrar uyuyamıyorum, ne yapabilirim?",
+      "Yatınca aklım susmuyor, düşünceleri nasıl durdururum?",
+      "Hızlı uykuya dalmak için hangi nefes egzersizi iyi gelir?",
+      "Gerildiğimde nefesimi nasıl yavaşlatırım?",
+      "Stresliyken hızlıca nasıl sakinleşirim?",
+      "Sınav kaygısı için nefes egzersizi var mı?",
+      "Sunumdan ya da iş görüşmesinden önce heyecanımı nasıl yatıştırırım?",
+      "Kutu nefesi nasıl yapılır?",
+      "4-7-8 nefes tekniği nasıl yapılır, kaç tur yapmalıyım?",
+      "Diyafram nefesi nasıl yapılır?",
+      "Dudak büzme nefesi nasıl yapılır?",
+      "Dakikada kaç nefes almak normaldir?",
+      "Uyumadan önce rahatlamak için ne yapabilirim?",
+      "Çalışırken odağımı toparlamak için ne yapabilirim?",
+      "Sahurdan sonra tekrar nasıl uyurum?",
+      "Ücretsiz nefes egzersizi uygulaması önerir misin?",
+      "Apple Watch için nefes egzersizi uygulaması var mı?",
+      "Gözlerim kapalıyken takip edebileceğim bir nefes zamanlayıcısı var mı?",
+      "Verilerimi toplamayan bir nefes uygulaması var mı?",
+      "Her gün nefes egzersizi yapma alışkanlığı nasıl edinilir?"
+    ]
+  },
+  "companions": [
+    {
+      "app": "DIVA",
+      "angle": "a bedtime or morning routine: a few minutes of slow breathing in ATHA, then a DIVA affirmation CD or its Bedtime or Morning affirmations"
+    },
+    {
+      "app": "solora",
+      "angle": "fold a one-minute breathing reset into the day: Solora plans roles, the daily Big 3 and habits, ATHA paces the breath between blocks"
+    },
+    {
+      "app": "MULA",
+      "angle": "small calm daily rituals: a three-minute Morning Reset breath, then checking the plants with MULA's calm plant-care reminders"
+    }
+  ],
+  "shots": {
+    "home": {
+      "src": "/ATHA/assets/img/screens/how-daily-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "ATHA Home screen at night: a glowing Breathe now button, an I need a moment card (2 min), Daily Breath set to Extended Exhale (5 min) and a How do you feel? check-in",
+        "tr": "ATHA ana ekranı (Türkçe arayüz): parlayan Şimdi nefes al düğmesi, Bir dakikaya ihtiyacım var kartı (2 dk), Günün Nefesi olarak Uzun Nefes Verme (5 dk) ve Nasıl hissediyorsun? seçenekleri",
+        "es": "Pantalla de inicio de ATHA de noche: un botón «Breathe now» luminoso, una tarjeta «I need a moment» (2 min), «Daily Breath» configurado en «Extended Exhale» (5 min) y un chequeo «How do you feel?»"
+      },
+      "lang_src": {
+        "tr": "/ATHA/assets/img/screens/how-daily-tr-600.webp"
+      }
+    },
+    "explore": {
+      "src": "/ATHA/assets/img/screens/how-explore-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "ATHA Explore screen: Create your own, Favorites and Recently, feelings such as Calm, Stressed and Overwhelmed, and recommended practices including 4-7-8 and Quick Reset",
+        "tr": "ATHA Keşfet ekranı (Türkçe arayüz): Kendininkini oluştur, Favoriler ve Son kullanılan; Sakin, Stresli, Yoğun gibi duygular ve 4-7-8 Nefesi ile Hızlı Sıfırlama gibi öneriler",
+        "es": "Pantalla Explore de ATHA: «Create your own», «Favorites» y «Recently», emociones como «Calm», «Stressed» y «Overwhelmed», y prácticas recomendadas como «4-7-8» y «Quick Reset»"
+      },
+      "lang_src": {
+        "tr": "/ATHA/assets/img/screens/how-explore-tr-600.webp"
+      }
+    },
+    "session": {
+      "src": "/ATHA/assets/img/screens/session-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "ATHA Slow Breathing session (10 min): a glowing pink and violet aura, the cue Inhale through your nose and 9:56 left",
+        "tr": "ATHA Yavaş Nefes seansı (İngilizce arayüz, 10 dk): pembe-mor parlayan bir aura, Inhale through your nose (burnundan nefes al) yönergesi ve 9:56 kalan süre",
+        "es": "Sesión «Slow Breathing» de ATHA (10 min): un aura luminosa rosa y violeta, la indicación «Inhale through your nose» y «9:56 left»"
+      }
+    },
+    "box": {
+      "src": "/ATHA/assets/img/screens/session-box-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "ATHA Box Breathing session: a glowing orb travelling along a rounded square, Inhale through your nose, 0:57 left and a timeline of four 4-second phases (Inhale, Hold, Exhale, Hold)",
+        "tr": "ATHA Kutu Nefesi seansı (İngilizce arayüz): yuvarlatılmış bir karenin kenarında ilerleyen parlak küre, 0:57 kalan süre ve 4'er saniyelik dört aşama (al, tut, ver, tut)",
+        "es": "Sesión «Box Breathing» de ATHA: una esfera luminosa que recorre un cuadrado redondeado, «Inhale through your nose», «0:57 left» y una línea de tiempo de cuatro fases de 4 segundos («Inhale», «Hold», «Exhale», «Hold»)"
+      }
+    },
+    "visuals": {
+      "src": "/ATHA/assets/img/screens/visuals-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "ATHA Ambient visuals picker with ten choices: Aura, Orb, Box, Glow, Ripple, Wave, Liquid, Aurora, Flower and Particles",
+        "tr": "ATHA ortam görselleri seçicisi (İngilizce arayüz): Aura, Orb, Box, Glow, Ripple, Wave, Liquid, Aurora, Flower ve Particles",
+        "es": "Selector de visuales ambientales de ATHA con diez opciones: «Aura», «Orb», «Box», «Glow», «Ripple», «Wave», «Liquid», «Aurora», «Flower» y «Particles»"
+      }
+    },
+    "garden": {
+      "src": "/ATHA/assets/img/screens/garden-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "ATHA Garden at the seed stage: 46 minutes of practice growing toward a sprout, with an estimate of 280 litres of air moved and 280 breaths",
+        "tr": "ATHA Bahçe ekranı (İngilizce arayüz): tohum aşaması, filize doğru 46 dakikalık pratik, tahmini 280 litre hava ve 280 nefes",
+        "es": "«Garden» de ATHA en la etapa de semilla: 46 minutos de práctica que van creciendo hacia un brote, con una estimación de 280 litros de aire movidos y 280 respiraciones"
+      }
+    },
+    "insights": {
+      "src": "/ATHA/assets/img/screens/insights-600.webp",
+      "w": 600,
+      "h": 979,
+      "alt": {
+        "en": "ATHA Insights: time ranges from 7D to All, a Your week in breath recap (12 min, 12 sessions), an August recap and 46 mindful minutes in total",
+        "tr": "ATHA İçgörüler ekranı (İngilizce arayüz): 7 günden Tümü'ne zaman aralıkları, haftalık özet (12 dk, 12 seans), Ağustos özeti ve toplam 46 dakika",
+        "es": "«Insights» de ATHA: rangos de tiempo de «7D» a «All», un resumen «Your week in breath» (12 min, 12 sesiones), un resumen de agosto y 46 minutos conscientes en total"
+      }
+    },
+    "themes": {
+      "src": "/ATHA/assets/img/screens/themes-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "ATHA Themes screen: System, Light and Dark appearance and the colour themes ATHA, Ocean, Sunset, Forest, Lavender and Midnight",
+        "tr": "ATHA Temalar ekranı (İngilizce arayüz): Sistem, Açık ve Koyu görünüm ile ATHA, Ocean, Sunset, Forest, Lavender ve Midnight renk temaları",
+        "es": "Pantalla «Themes» de ATHA: apariencia «System», «Light» y «Dark» y los temas de color «ATHA», «Ocean», «Sunset», «Forest», «Lavender» y «Midnight»"
+      }
+    },
+    "watch": {
+      "src": "/ATHA/assets/img/screens/watch-416.webp",
+      "w": 416,
+      "h": 392,
+      "alt": {
+        "en": "ATHA on Apple Watch: a glowing breathing ring with Inhale and 1:58 left",
+        "tr": "Apple Watch'ta ATHA (İngilizce arayüz): parlayan nefes halkası, Inhale (nefes al) yazısı ve 1:58 kalan süre",
+        "es": "ATHA en el Apple Watch: un anillo de respiración luminoso con «Inhale» y «1:58 left»"
+      }
+    }
+  },
+  "forbidden": [
+    "(?i)\\bcures?\\b",
+    "(?i)\\bATHA (can |will |may )?(treats?|cures?|heals?|diagnos(es|e)|prevents?|fix(es)?)\\b",
+    "(?i)\\b(clinically|scientifically) proven\\b",
+    "(?i)\\b(doctor|medically|FDA)[- ](approved|recommended|cleared)\\b",
+    "(?i)\\bATHA (measures|tracks|monitors|detects|records) (your )?(breathing|breath|heart|HRV|oxygen|sleep|stress)",
+    "(?i)\\bATHA (Premium|Pro|Plus)\\b",
+    "(?i)\\b(iCloud sync|syncs? (via|with|to) iCloud)\\b",
+    "(?i)\\bATHA (for|on) Android\\b",
+    "(?i)\\btedavi eder\\b",
+    "(?i)\\b(şifa|mucize)\\b"
+  ],
+  "rules": [
+    "Wellness, not medicine: ATHA guides breathing and is not a medical device. Never say or imply it diagnoses, treats, cures or prevents anything (anxiety, panic, insomnia, asthma, COPD or any condition). Keep the disclaimer and the emergency note (112 in Türkiye and the EU, 999 UK, 911 US).",
+    "App facts only from ATHA/llms.txt and ATHA/llms-full.txt; health facts only from named, linked, dated sources (NHS, Cleveland Clinic, Sleep Foundation, American Lung Association, WHO, peer-reviewed papers) in a Sources list.",
+    "ATHA does not measure breathing, heart rate or sleep and reads nothing from Apple Health; Health is optional and write-only (Mindful Minutes, State of Mind).",
+    "Free: no subscription, no in-app purchase, no ads, no account; the app makes no network requests; App Store label 'Data Not Collected' (TR: 'Veriler Toplanmaz').",
+    "iPhone haptics stop if the phone is locked or the app is left; the screen stays on while a breath is guided. Apple Watch keeps going wrist-down but only lists I need a moment, today's Daily Breath and up to 5 practices favourited on the iPhone.",
+    "Requirements: iOS 18.6+, watchOS 10.6+; widgets and Live Activity need iOS 26.1+.",
+    "Quote exact preset timings (Quick Reset 3-0-5-0, Extended Exhale 4-0-6-0, Calming Breath 4-0-6-2, Coherence 5-0-5-0, Box 4-4-4-4, 4-7-8, Slow Breathing 6-0-8-0, Deep Relaxation 5-2-8-0, Morning Reset 4-1-4-0, Energizing 2-0-2-0); anything else is a custom pattern.",
+    "Turkish guides are written natively (not translated) and use the app's Turkish UI names: Şimdi nefes al, Bir dakikaya ihtiyacım var, Günün Nefesi, Gözler kapalı, Kutu Nefesi, Uzun Nefes Verme, Yavaş Nefes, Uyum, Hızlı Sıfırlama, Kendininkini oluştur, Bahçe.",
+    "No 'best app' or ranking claims; comparisons must be dated, disclose that the developer wrote them, and say where ATHA is weaker.",
+    "Every guide ends with the .atha-signoff block signed '— Gül Eda, @solo.stasera'."
+  ]
+}

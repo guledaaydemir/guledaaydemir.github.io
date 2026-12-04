@@ -17,7 +17,8 @@ GUIDE = {
     "category": "care",             # app | care | seasons | light
     "shot": "soil",                 # screenshot key shown beside the headline (see list below)
     "art": "monstera",              # plant artwork for the guide card and social card (see list below)
-    "updated": "2026-11-18",
+    "published": "2026-11-18",           # optional: first publication date -> JSON-LD datePublished (default: updated)
+    "updated": "2026-11-18",             # last real edit -> visible "Updated" date, dateModified, sitemap lastmod
     "en": {
         "slug": "how-often-to-water-houseplants",  # ascii, lowercase, hyphens, no language prefix
         "title": "…",          # <title> and social title, <= 60 characters, main keyword first
@@ -57,6 +58,25 @@ Put every token below on its own line, outside `<p>`.
 
 Example: `<p>Set it up in the <a href="{{link:quick-start}}">quick-start guide</a>.</p>`
 
+## Cross-app cards
+
+A guide may show another app by the same developer (renderer `_daily-guides/xapp.py`, data in
+`_daily-guides/apps/<KEY>.json`; `python3 -I _daily-guides/xapp.py list` prints the keys and screenshot ids).
+Same rule as above: each token on its own line, outside `<p>`.
+
+| Token | Becomes |
+| --- | --- |
+| `[[app:KEY]]` | card: app icon, App Store name, one line, App Store link and a link to its guides |
+| `[[app:KEY\|shotId]]` | the same card plus one of that app's real screenshots (ids from its profile) |
+| `[[app:KEY\|shotId\|caption]]` | the same, with your own plain-text caption |
+| `[[appshot:KEY\|shotId\|caption]]` | only the screenshot, with a small icon + name line |
+
+KEY is the profile key (`PETO`, `solo.shots`, `solora`…). Captions and alt text follow the page language;
+TR/ES screenshots are used where the profile has them. The build stops on an unknown app or screenshot id,
+adds the apps to the Article JSON-LD as `mentions` and writes "(Related app: …)" into llms-full.txt.
+Use at most 1-2 cards, only where the other app really helps the reader; state only facts from that app's
+profile. MULA's own download box is still `[[cta]]`.
+
 Guide ids that exist: `quick-start`, `when-to-water`, `overwatering-signs`, `seasonal-care`, `light-guide`,
 `vacation-care`, `frost-heat-balcony`, `widgets-watch-siri`, `choose-app`. Link to 2-4 of the others where it
 helps the reader.
@@ -70,10 +90,14 @@ helps the reader.
 - `plant` — a plant page (Momo, Monstera deliciosa): photo hero, where it lives, light, this season's plan.
 - `seasons` — Seasonal care editor: spring/summer/autumn/winter, water every N days, feed every N days,
   temperature range, "Follow the seasons automatically".
-- `addplant` — Add a plant: name, species search, where it lives (Indoor/Balcony/Outdoor), light.
+- `addplant` — Add a plant, step 1 of 3: "What should we call your plant?", name, species (Phalaenopsis),
+  "Not sure what it is?" with "Looks like: Orchid" ticked. (Where it lives and light are not on this screen.)
 - `whatplant` — "Not sure what it is?" result: "Looks like: Orchid".
 - `lightmeter` — the light meter: "About 2,400 lux · an estimate", Bright, indirect, plants that would like it.
-- `weather` — Today with a weather alert line "Cold Night Ahead" for the balcony plants.
+- `weather` — the "Care tasks" list ("Care, in order.", opened with View All): Needs you (three late
+  waterings), Coming up (fertilizing Ran, "Cold Night Ahead · Tsubaki · 2°C tonight", more waterings).
+- `reminders` — Settings → Reminders ("Gentle, and only when needed."): Watering, Fertilizing, Temperature,
+  Weather alerts, Emergency care switches; Remind me at 09:00; Quiet hours 22:00–08:00.
 - `vacation` — Vacation Mode: dates, "Who is helping?", "Share the care sheet".
 - `settings` — Settings: reminders (Remind me at, Quiet hours, Sound), appearance, etc.
 - `premium` — MULA Premium screen: "A little more room to grow." Annual with 1-week free trial, Lifetime.

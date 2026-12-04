@@ -1,0 +1,276 @@
+{
+  "key": "HANE",
+  "name": "HANE",
+  "store_name": {
+    "en": "HANE: Turkish Tea House Tycoon",
+    "tr": "HANE: Kahvehane İşletme Oyunu",
+    "es": "HANE: Juego de Cafetería Turca"
+  },
+  "store_id": "6835573103",
+  "enabled": true,
+  "site": "/HANE/",
+  "guides": {
+    "en": "/HANE/guides/",
+    "tr": "/HANE/tr/rehber/",
+    "es": "/HANE/es/guias/"
+  },
+  "new_guide_languages": [
+    "en",
+    "tr",
+    "es"
+  ],
+  "icon": "/HANE/assets/img/app-icon-256.webp",
+  "os": "iOS",
+  "schema_category": "GameApplication",
+  "tagline": {
+    "en": "Offline tea-house tycoon game for iPhone and iPad: run a Turkish kıraathane. No ads, no in-app purchases.",
+    "tr": "iPhone ve iPad için internetsiz kıraathane işletme oyunu. Reklam yok, uygulama içi satın alma yok.",
+    "es": "Juego de gestión sin conexión para iPhone y iPad: dirige un kıraathane turco. Sin anuncios ni compras."
+  },
+  "facts": "HANE/_src/FACTS.md",
+  "recipe": "_daily-guides/recipes/HANE.md",
+  "beacon": false,
+  "philosophy": {
+    "en": "HANE is made to be picked up for a few minutes and put down again, with nothing tugging at your sleeve. It plays fully offline with no ads, no in-app purchases, no account and no data collected, and it has no notifications, energy timers or daily log-in rewards: nothing happens while the app is closed. A game day lasts about four minutes and then waits on a small \"Ready?\" card, a natural place to stop.",
+    "tr": "HANE birkaç dakikalığına açıp sonra rahatça bırakabileceğin bir oyun; kimse yakanı çekiştirmez. Tamamen internetsiz oynanır; reklam, uygulama içi satın alma ve hesap yok, veri toplanmaz. Bildirim, enerji sayacı ya da günlük giriş ödülü de yok: uygulama kapalıyken hiçbir şey olmaz. Bir oyun günü yaklaşık dört dakika sürer, sonra küçük bir \"Hazır mısın?\" kartında bekler; bırakmak için doğal bir an."
+  },
+  "solves": [
+    "a short screen break with a natural stopping point (a game day lasts about four minutes)",
+    "a game to play offline on a flight, ferry or metro ride",
+    "a cozy management game with no ads and no in-app purchases",
+    "a tycoon game without energy timers, wait walls, notifications or daily log-in rewards",
+    "a game that needs no account and collects no data",
+    "curiosity about Turkish tea-house (kıraathane, kahvehane) culture",
+    "the tea-house table games okey, tavla and 52'lik, and who plays them",
+    "Turkish tea and coffee customs: strong and light tea, Turkish coffee, oralet",
+    "nostalgia for the neighbourhood kahvehane and old Istanbul streets",
+    "a relaxing game in Turkish or English on iPhone and iPad"
+  ],
+  "seed_questions": {
+    "en": [
+      "What is a kıraathane?",
+      "What is the difference between a kahvehane and a kıraathane?",
+      "What is a çay ocağı in Turkey?",
+      "What does a çırak do in a Turkish tea house?",
+      "What games do people play in Turkish tea houses?",
+      "What are okey, tavla and 52'lik?",
+      "Is there a game about running a Turkish tea house?",
+      "Offline games for iPhone with no ads",
+      "Cozy management games for iPad without in-app purchases",
+      "Tycoon games without energy timers or waiting",
+      "Games to play on a plane without Wi-Fi",
+      "Offline games for a metro or ferry commute",
+      "Short games for a work break that don't take over your day",
+      "Can a short game break make you more productive?",
+      "Relaxing iPhone games with no ads and no tracking",
+      "Games that need no account and collect no data",
+      "Mobile games set in Istanbul",
+      "Café or coffee shop management games for iPhone",
+      "How is Turkish tea served in tulip glasses?",
+      "Turkish words and phrases you hear in a tea house",
+      "Games about Turkish culture for iPhone and iPad"
+    ],
+    "tr": [
+      "Kıraathane ne demek?",
+      "Kahvehane ile kıraathane arasındaki fark nedir?",
+      "Çay ocağı nedir?",
+      "Kahvede çırak ne iş yapar?",
+      "Kahvehanede hangi oyunlar oynanır?",
+      "Okey, tavla ve 52'lik nedir?",
+      "Kahvehane işletme oyunu var mı?",
+      "İnternetsiz oynanan reklamsız iPhone oyunları",
+      "Uygulama içi satın alma olmayan oyunlar",
+      "Enerji ve bekleme süresi olmayan işletme oyunları",
+      "Uçakta internetsiz oynanacak oyunlar",
+      "Metroda ve vapurda oynanacak internetsiz oyunlar",
+      "İş arasında kısa mola için oyun önerisi",
+      "Çay molası verimliliği artırır mı?",
+      "Reklamsız rahatlatıcı iPhone oyunları",
+      "Hesap istemeyen, veri toplamayan oyunlar",
+      "İstanbul'da geçen mobil oyunlar",
+      "iPad için kafe işletme oyunu",
+      "Tavşan kanı çay nasıl olur?",
+      "Kahvehanede kullanılan sözler ve deyimler",
+      "Türk kültürünü anlatan mobil oyunlar"
+    ]
+  },
+  "companions": [
+    {
+      "app": "ATHA",
+      "angle": "two kinds of short break: a four-minute HANE day as a playful screen break, an ATHA breathing exercise when you want to rest your eyes and calm down"
+    },
+    {
+      "app": "solora",
+      "angle": "the çay molası / micro-break guides: plan the day's Big 3 in Solora and use a HANE day as the reward between focus blocks"
+    },
+    {
+      "app": "DUMP",
+      "angle": "a trip to Türkiye: tea gardens, kahvehanes and simit carts turned into a photo dump carousel afterwards"
+    },
+    {
+      "app": "KARM",
+      "angle": "slow, ritual-like evenings from the same Istanbul developer: a glass of tea in the kıraathane, a candle-lit tarot spread for reflection (not prediction)"
+    }
+  ],
+  "shots": {
+    "room": {
+      "src": "/HANE/assets/img/shots/en/room-720.webp",
+      "w": 720,
+      "h": 1564,
+      "alt": {
+        "en": "The Üsküdar tea house on day 23: regulars at red-checked tables and an okey table, the çırak in a red fez next to the usta at the counter, a red carpet down the middle and a cobbled street outside.",
+        "tr": "23. günde Üsküdar'daki kıraathane: kırmızı kareli masalarda ve okey masasında müdavimler, tezgâhta ustanın yanında kırmızı fesli çırak, ortada kırmızı halı, dışarıda arnavut kaldırımı.",
+        "es": "La casa de té de Üsküdar el día 23: clientes habituales en mesas de cuadros rojos y una mesa de okey, el çırak con un fez rojo junto al usta en el mostrador, una alfombra roja en el centro y una calle empedrada afuera."
+      },
+      "lang_src": {
+        "tr": "/HANE/assets/img/shots/tr/room-720.webp"
+      }
+    },
+    "cat": {
+      "src": "/HANE/assets/img/shots/en/cat-720.webp",
+      "w": 720,
+      "h": 1564,
+      "alt": {
+        "en": "\"Tekir Is Here!\" window: a smiling striped cat above four choices: Feed It, See It Out Gently, Tell the Usta, Let It Roam.",
+        "tr": "\"Tekir Geldi!\" penceresi: gülümseyen tekir kedinin altında dört seçenek: Mama Ver, Nazikçe Dışarı Çıkar, Ustaya Söyle, Bırak Gezsin.",
+        "es": "Ventana «Tekir Is Here!»: un gato atigrado sonriente sobre cuatro opciones: «Feed It», «See It Out Gently», «Tell the Usta», «Let It Roam»."
+      },
+      "lang_src": {
+        "tr": "/HANE/assets/img/shots/tr/cat-720.webp"
+      }
+    },
+    "quarrel": {
+      "src": "/HANE/assets/img/shots/en/quarrel-720.webp",
+      "w": 720,
+      "h": 1564,
+      "alt": {
+        "en": "\"A Quarrel Is Brewing!\" window: two regulars argue over a game at Table 3; choices are calm them yourself (65% it works), call the usta, call the zabıta or look away.",
+        "tr": "\"Kavga Çıkıyor!\" penceresi: Masa 3'te iki müdavim oyun yüzünden tartışıyor; seçenekler: kendin sakinleştir (%65 tutar), ustayı çağır, zabıtayı çağır, görmezden gel.",
+        "es": "Ventana «A Quarrel Is Brewing!»: dos clientes habituales discuten por un juego en la Mesa 3; las opciones son calmarlos tú mismo (65 % de que funcione), llamar al usta, llamar a la zabıta o hacer la vista gorda."
+      },
+      "lang_src": {
+        "tr": "/HANE/assets/img/shots/tr/quarrel-720.webp"
+      }
+    },
+    "map": {
+      "src": "/HANE/assets/img/shots/en/map-720.webp",
+      "w": 720,
+      "h": 1564,
+      "alt": {
+        "en": "\"My Hanes across Türkiye\" map with locked branches such as Beşiktaş, İzmir, Ankara and Trabzon; Beşiktaş opens for 3 stars and 2,500 coins.",
+        "tr": "\"Türkiye'deki Hanelerim\" haritası: Beşiktaş, İzmir, Ankara, Trabzon gibi kilitli şubeler; Beşiktaş ★3 ve 2.500 jetonla açılıyor.",
+        "es": "Mapa «My Hanes across Türkiye» con sucursales bloqueadas como Beşiktaş, İzmir, Ankara y Trabzon; Beşiktaş se abre con 3 estrellas y 2.500 monedas."
+      },
+      "lang_src": {
+        "tr": "/HANE/assets/img/shots/tr/map-720.webp"
+      }
+    },
+    "ribbon": {
+      "src": "/HANE/assets/img/shots/en/ribbon-720.webp",
+      "w": 720,
+      "h": 1564,
+      "alt": {
+        "en": "A new branch opening in Beşiktaş: a red ribbon with a bow across the tea-house doors, golden scissors, the usta and the çırak cheering, and a \"Cut the ribbon\" button.",
+        "tr": "Beşiktaş şubesinin açılışı: kapının önünde fiyonklu kırmızı kurdele, altın makas, alkışlayan usta ve çırak, \"Kurdeleyi kes\" düğmesi.",
+        "es": "Una nueva sucursal que se abre en Beşiktaş: un listón rojo con un moño en las puertas de la casa de té, unas tijeras doradas, el usta y el çırak celebrando y un botón «Cut the ribbon»."
+      },
+      "lang_src": {
+        "tr": "/HANE/assets/img/shots/tr/ribbon-720.webp"
+      }
+    },
+    "dream": {
+      "src": "/HANE/assets/img/shots/en/dream-720.webp",
+      "w": 720,
+      "h": 1564,
+      "alt": {
+        "en": "\"The Çırak's Dream\" page: the çırak holds his piggy bank and dreams of a red car; a road from the kumbara to the car with flags from 1% to 75%, 1,284 coins saved and 8,716 still to save.",
+        "tr": "\"Çırağın Hayali\" sayfası: kumbarasını tutan çırak kırmızı bir araba hayal ediyor; kumbaradan arabaya %1'den %75'e bayraklı yol, 1.284 jeton birikmiş, 8.716 jeton kalan.",
+        "es": "Página «The Çırak's Dream»: el çırak sostiene su alcancía y sueña con un coche rojo; un camino desde la kumbara hasta el coche con banderas del 1 % al 75 %, 1.284 monedas ahorradas y 8.716 por ahorrar."
+      },
+      "lang_src": {
+        "tr": "/HANE/assets/img/shots/tr/dream-720.webp"
+      }
+    },
+    "staff": {
+      "src": "/HANE/assets/img/shots/en/staff-720.webp",
+      "w": 720,
+      "h": 1564,
+      "alt": {
+        "en": "Staff screen: the çırak at level 5 with walking speed, cleaning and tray upgrades, Hasan Usta with the double çaydanlık set, and one of three waiters hired.",
+        "tr": "Kadro ekranı: 5. seviyede çırak (yürüme hızı, temizlik ve tepsi geliştirmeleri), çift çaydanlıklı Hasan Usta ve üç garsondan biri işe alınmış.",
+        "es": "Pantalla «Staff»: el çırak en el nivel 5 con mejoras de velocidad al caminar, limpieza y bandeja, Hasan Usta con el juego de çaydanlık doble y uno de tres camareros contratado."
+      },
+      "lang_src": {
+        "tr": "/HANE/assets/img/shots/tr/staff-720.webp"
+      }
+    },
+    "upgrades": {
+      "src": "/HANE/assets/img/shots/en/upgrades-720.webp",
+      "w": 720,
+      "h": 1564,
+      "alt": {
+        "en": "Upgrades screen with Venue, Equipment, Staff and Menu tabs: a chair for 358 coins, table and okey table already owned, a 52-card table for 320 coins.",
+        "tr": "Geliştirmeler ekranı (Mekân, Ekipman, Ekip, Menü sekmeleri): 358 jetona sandalye, masa ve okey masası alınmış, 320 jetona 52'lik masa.",
+        "es": "Pantalla «Upgrades» con las pestañas «Venue», «Equipment», «Staff» y «Menu»: una silla por 358 monedas, la mesa y la mesa de okey que ya tienes, una mesa de 52 cartas por 320 monedas."
+      },
+      "lang_src": {
+        "tr": "/HANE/assets/img/shots/tr/upgrades-720.webp"
+      }
+    },
+    "games": {
+      "src": "/HANE/assets/img/shots/en/games-720.webp",
+      "w": 720,
+      "h": 1564,
+      "alt": {
+        "en": "Table games screen: an okey table for four players, a 52-card table for 320 coins and a tavla table for two; you carry the set from the shelf to the table.",
+        "tr": "Masa oyunları ekranı (İngilizce arayüz): dört kişilik okey masası, 320 jetonluk 52'lik masa ve iki kişilik tavla masası; takımı raftan masaya sen taşırsın.",
+        "es": "Pantalla de juegos de mesa: una mesa de okey para cuatro jugadores, una mesa de 52 cartas por 320 monedas y una mesa de tavla para dos; tú llevas el juego del estante a la mesa."
+      }
+    },
+    "lshaped": {
+      "src": "/HANE/assets/img/shots/en/lshaped-720.webp",
+      "w": 720,
+      "h": 1564,
+      "alt": {
+        "en": "The Beşiktaş branch: a smaller L-shaped floor with two tables, the usta and the çırak at the counter, and its reputation stars still empty.",
+        "tr": "Beşiktaş şubesi (İngilizce arayüz): iki masalı, L biçiminde daha küçük bir salon, tezgâhta usta ve çırak; itibar yıldızları henüz boş.",
+        "es": "La sucursal de Beşiktaş: un local más pequeño en forma de L con dos mesas, el usta y el çırak en el mostrador, y sus estrellas de reputación todavía vacías."
+      }
+    },
+    "welcome": {
+      "src": "/HANE/assets/img/shots/en/welcome-720.webp",
+      "w": 720,
+      "h": 1564,
+      "alt": {
+        "en": "Title screen: the moustached usta and the çırak in a red fez welcome you with open arms in front of the tea house under the HANE sign, with a Play button.",
+        "tr": "Açılış ekranı: HANE tabelasının altında, kıraathanenin önünde bıyıklı usta ve kırmızı fesli çırak kollarını açmış karşılıyor; \"Oyna\" düğmesi.",
+        "es": "Pantalla de título: el usta de bigote y el çırak con fez rojo te dan la bienvenida con los brazos abiertos frente a la casa de té, bajo el letrero de HANE, con un botón «Play»."
+      },
+      "lang_src": {
+        "tr": "/HANE/assets/img/shots/tr/welcome-720.webp"
+      }
+    }
+  },
+  "forbidden": [
+    "(\\$|€|£|₺)\\s?\\d",
+    "(?i)\\b\\d+([.,]\\d+)?\\s?(usd|eur|tl|lira)\\b",
+    "(?i)\\b\\d[\\d.,]*\\s*(k\\s)?(downloads|players|reviews|ratings|indirme|oyuncu|yorum|descargas|jugadores|reseñas)\\b",
+    "(?i)\\b\\d[.,]\\d\\s*(stars?|yıldız|estrellas)\\b",
+    "(?i)\\b(award[- ]winning|editors?'? choice|ödül kazanan|ödüllü oyun|premiad[oa])\\b",
+    "(?i)\\bthe best (offline |cozy |tycoon |management |idle )?(game|app)\\b",
+    "(?i)\\b(release date|released (on|in) 20\\d\\d|çıkış tarihi|fecha de lanzamiento)\\b",
+    "(?i)\\bfree[- ]to[- ]play\\b"
+  ],
+  "rules": [
+    "Facts only from HANE/_src/FACTS.md; never state a price, release date, ratings, download counts or awards, and never call HANE free or free-to-play (its price is not in the facts).",
+    "Say it the way the facts do: plays fully offline; no ads; no in-app purchases; no account; collects no data (no analytics, no tracking); the save stays on the device.",
+    "HANE is for iPhone and iPad only. The game's own text is Turkish and English (switch in Ayarlar / Settings); never imply it is in Spanish, and say so honestly in ES guides where it matters.",
+    "No notifications, energy or wait timers, or daily log-in rewards; nothing happens while the app is closed. A game day lasts about four minutes, then waits on a \"Ready?\" card.",
+    "You serve the okey, 52'lik and tavla players and hand out the sets; you do not play okey or tavla yourself in HANE. Single player only.",
+    "Numbers (menu prices in jeton, branch costs and stars, wage 15 jeton, car 10,000 jeton, 8 branches, waiters up to three) exactly as in FACTS.md; in-game money is jeton (coins), never real money.",
+    "Turkish words stay Turkish in every language (çırak, usta, kıraathane, kahvehane, kumbara, çaydanlık, tavşan kanı, okey, tavla, 52'lik, zabıta), explained once in EN/ES.",
+    "Each language is written natively (TR in the site's warm 'sen' voice), same facts, same h2 sections and same FAQ count in en, tr and es.",
+    "Research claims (history, productivity, breaks) only from sources opened and confirmed; hedge mixed evidence; no medical or personalised financial advice (the kumbara guides are about the game).",
+    "Never call HANE 'the best'; comparisons are honest, dated and say the developer made HANE."
+  ]
+}

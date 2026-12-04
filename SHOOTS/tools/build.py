@@ -12,12 +12,17 @@ Each source is an HTML fragment that starts with a JSON front-matter comment:
 OG images (needs Pillow and macOS's SF fonts) and rewrites SHOOTS/sitemap.xml.
 Shortcodes in bodies: {{shot:name|caption}}, {{pair:a,b|caption}}, {{watch:name|caption}},
 {{store:01-hero|caption}}, {{appcard:dump|soloswipe|shoots}}, {{cta}}, {{faq}}, {{posts:guides|journal|all}}.
+Cross-app cards (any app with a profile in _daily-guides/apps/): [[app:KEY]], [[app:KEY|shot]],
+[[app:KEY|shot|caption]], [[appshot:KEY|shot|caption]] — rendered by _daily-guides/xapp.py.
 """
 import glob, html, json, math, os, re, sys
 from datetime import date
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))   # …/SHOOTS
 SRC = os.path.join(ROOT, "tools", "pages")
+sys.dont_write_bytecode = True   # no __pycache__ in _daily-guides/
+sys.path.insert(0, os.path.join(os.path.dirname(ROOT), "_daily-guides"))
+import xapp
 BASE = "/SHOOTS/"
 SITE = "https://guledaaydemir.github.io"
 APP_ID = "6825732746"
@@ -620,7 +625,7 @@ def head(page, pages, by_path):
     title = html.escape(page["title"])
     desc = html.escape(page["description"], quote=True)
     og_alt = html.escape(page.get("og_alt", page["og_title"] + " — SHOOTS"), quote=True)
-    locales = "".join(f'<meta property="og:locale:alternate" content="{T[l]["locale"]}">' for l in alts if l != lang)
+    locales = "".join(f'<meta property="og:locale:alternate" content="{T[l]["locale"]}">' for l in sorted(alts) if l != lang)
     graph = [
       {"@type": "WebSite", "@id": SITE + BASE + "#website", "name": "SHOOTS", "url": SITE + BASE, "inLanguage": ["en", "tr", "es"], "publisher": {"@id": SITE + "/#person"}},
       person(),
@@ -655,6 +660,8 @@ def head(page, pages, by_path):
             art["isPartOf"] = {"@id": SITE + BASE + CLUSTERS[cl]["path"] + "#webpage"}
         if page.get("sources"):
             art["citation"] = [s["url"] for s in page["sources"]]
+        if page.get("xapp"):
+            art["mentions"] = xapp.mentions_jsonld(page["xapp"])
         shots = re.findall(r"\{\{(?:shot|pair):([^|}]+)", page["body"])
         names = [n.strip() for grp in shots for n in grp.split(",")]
         if page.get("cover"):
@@ -1222,6 +1229,8 @@ def main():
     og_images(pages, force="--force-og" in sys.argv)
     for p in pages:
         body = shortcodes(p["body"], p["lang"], p, pages)
+        p["xapp"] = xapp.keys_in(body)   # [[app:KEY]] cards → "mentions" in the Article JSON-LD
+        body = xapp.expand(body, p["lang"], source="SHOOTS")
         main_html = article(p, pages, body) if p["type"] == "article" else body
         out = tag_store_links(head(p, pages, by_path) + header(p, by_path) + main_html + footer(p), p["path"], p.get("cluster"))
         dest = os.path.join(ROOT, p["path"], "index.html")

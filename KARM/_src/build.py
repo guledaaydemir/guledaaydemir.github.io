@@ -5,19 +5,23 @@
     python3 -I KARM/_src/build.py      # pages, social cards, sitemap.xml, llms.txt, llms-full.txt, css/js
 
 Copy lives in _src/content/{en,tr,es}.py, guides in _src/guides/*.py (see guides/FORMAT.md), app facts in
-_src/FACTS.md, demo card texts in _src/content/cards.json. Never hand-edit the generated HTML.
+_src/FACTS.md, demo card texts in _src/content/cards.json. Never hand-edit the generated HTML. Cross-app cards
+([[app:KEY]] tokens) come from _daily-guides/xapp.py and the profiles in _daily-guides/apps/.
 
 The site is NOT linked from the main guledaaydemir.github.io pages yet (no entry in the root sitemap/llms.txt).
 Note: the public repo guledaaydemir/KARM currently serves /KARM/privacypolicy.html as a GitHub Pages project site,
 which takes precedence over this folder. Disable Pages on that repo (or delete it) when this site goes live;
 /KARM/privacypolicy.html is generated here too, so the App Store privacy URL keeps working.
 """
-import glob, hashlib, html, json, os, re, runpy, shutil
+import glob, hashlib, html, json, os, re, runpy, shutil, sys
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 SRC = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.dirname(SRC)
+sys.dont_write_bytecode = True   # no __pycache__ left in _daily-guides
+sys.path.insert(0, os.path.join(os.path.dirname(SITE), "_daily-guides"))
+import xapp  # cross-app cards: [[app:KEY]], [[app:KEY|shot]], [[appshot:KEY|shot|caption]]
 ORIGIN = "https://guledaaydemir.github.io"
 BASE = "/KARM/"
 A = BASE + "assets/"
@@ -541,6 +545,7 @@ def render_body(body, lang, gid="x"):
     body = TIP.sub(tip, body)
     body = CHECK.sub(check, body)
     body = body.replace("[[cta]]", cta_box(lang, "guide"))
+    body = xapp.expand(body, lang, source="KARM")
     body = links(body, lang)
     body = re.sub(r"<p>\s*(<figure|<div class=\"(?:tip|checklist)|<aside)", r"\1", body)
     body = re.sub(r"(</figure>|</aside>|</ul></div>|</p></div></div>)\s*</p>", r"\1", body)
@@ -581,6 +586,9 @@ def guide_page(g, lang):
            "wordCount": words, "about": [gl["kicker"], {"@id": ORIGIN + BASE + "#app"}], "abstract": gl["answer"]}
     if gl["sources"]:
         art["citation"] = [{"@type": "CreativeWork", "name": n, "url": u} for n, u in gl["sources"]]
+    keys = xapp.keys_in(gl["body"])
+    if keys:
+        art["mentions"] = xapp.mentions_jsonld(keys)
     ld = {"@context": "https://schema.org", "@graph": [PERSON, art, faq_ld(gl["faq"], lang), crumbs_ld(items)]}
     out = [head(lang, g["id"], gl["title"], gl["description"], A + f"og/{g['id']}-{lang}.jpg", gl["h1"], ld, "article"), header(lang, g["id"])]
     take = "".join(f"<li>{e(x)}</li>" for x in gl["takeaways"])
@@ -791,12 +799,14 @@ def og_all():
 # ---------------------------------------------------------------- sitemap, llms.txt, static files
 def sitemap():
     rows = []
+    newest = max([TODAY] + [g.get("updated", TODAY) for g in GUIDES])   # a new guide's date, not the site's TODAY
     for page in PATHS:
+        mod = next((g.get("updated", TODAY) for g in GUIDES if g["id"] == page), newest if page == "guides" else TODAY)
         for l in LANGS:
             alts = "".join(f'<xhtml:link rel="alternate" hreflang="{x}" href="{url(page, x, True)}"/>' for x in LANGS)
             alts += f'<xhtml:link rel="alternate" hreflang="x-default" href="{url(page, "en", True)}"/>'
             prio = "1.0" if page == "home" else "0.8" if page in GUIDE_IDS or page in ("about", "guides") else "0.5"
-            rows.append(f"<url><loc>{url(page, l, True)}</loc><lastmod>{TODAY}</lastmod><priority>{prio}</priority>{alts}</url>")
+            rows.append(f"<url><loc>{url(page, l, True)}</loc><lastmod>{mod}</lastmod><priority>{prio}</priority>{alts}</url>")
     xml = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
            + "\n".join(rows) + "\n</urlset>\n")
     open(os.path.join(SITE, "sitemap.xml"), "w", encoding="utf-8").write(xml)
@@ -808,6 +818,7 @@ def md(s):
     s = re.sub(r"\[\[tip\|(.*?)\]\]", r"> Tip: \1", s, flags=re.S)
     s = re.sub(r"\[\[checklist\|(.*?)\]\]", lambda m: "\n".join("- [ ] " + x.strip() for x in m.group(1).split(";;") if x.strip()), s, flags=re.S)
     s = s.replace("[[cta]]", "")
+    s = xapp.TOKEN_RE.sub(app_md, s)
     s = re.sub(r"<h2[^>]*>(.*?)</h2>", r"\n## \1\n", s)
     s = re.sub(r"<h3[^>]*>(.*?)</h3>", r"\n### \1\n", s)
     s = re.sub(r"<li>(.*?)</li>", r"- \1\n", s, flags=re.S)
@@ -820,6 +831,14 @@ def md(s):
     s = re.sub(r"<[^>]+>", "", s)
     s = html.unescape(s)
     return re.sub(r"\n{3,}", "\n\n", s).strip()
+
+
+def app_md(m):  # [[app:...]] / [[appshot:...]] tokens as plain text for llms-full.txt
+    kind, key, shot, cap = m.groups()
+    a = xapp.mentions_jsonld([key])[0]
+    if kind == "appshot":
+        return f"(Screenshot of {a['name']} — {(cap or '').strip() or xapp.app(key)['shots'][shot.strip()]['alt']['en']})\n"
+    return f"(App: {a['name']} — {xapp.app(key)['tagline']['en']} {a['sameAs']})\n"
 
 
 INTRO = ("> KARM (App Store name: \"KARM: Tarot Spreads\") is an immersive 3D tarot app for iPhone by independent developer "
@@ -907,6 +926,10 @@ def check():
             for k in SHOT.findall(gl["body"]):
                 if not os.path.exists(os.path.join(SITE, shot_src(k[0], l).replace(BASE, "", 1))):
                     raise SystemExit(f"guide {g['id']} {l}: unknown screenshot {k[0]!r}")
+            try:
+                xapp.expand(gl["body"], l, source="KARM")
+            except (KeyError, ValueError) as err:
+                raise SystemExit(f"guide {g['id']} {l}: {err}")
             for k in CARD.findall(gl["body"]):
                 if not os.path.exists(os.path.join(SITE, "assets", "img", "cards", k[0] + "-600.webp")):
                     raise SystemExit(f"guide {g['id']} {l}: unknown card {k[0]!r} (600px version needed)")

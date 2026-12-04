@@ -1,0 +1,297 @@
+{
+  "key": "KARM",
+  "name": "KARM",
+  "store_name": {
+    "en": "KARM: Tarot Spreads",
+    "tr": "KARM: Tarot Spreads",
+    "es": "KARM: Tarot Spreads"
+  },
+  "store_id": "6839622757",
+  "enabled": true,
+  "site": "/KARM/",
+  "guides": {
+    "en": "/KARM/guides/",
+    "tr": "/KARM/tr/rehber/",
+    "es": "/KARM/es/guias/"
+  },
+  "new_guide_languages": [
+    "en",
+    "tr",
+    "es"
+  ],
+  "icon": "/KARM/assets/img/icon-256.webp",
+  "os": "iOS",
+  "schema_category": "EntertainmentApplication",
+  "tagline": {
+    "en": "Tarot spreads in a candle-lit 3D chamber on iPhone, plus a Tarot Academy. For reflection, not prediction.",
+    "tr": "iPhone'da mum ışığında 3B bir odada tarot açılımları ve Tarot Akademisi. Kehanet değil, iç gözlem için.",
+    "es": "Tiradas de tarot en una cámara 3D a la luz de las velas, con Academia de Tarot. Para reflexionar, no predecir."
+  },
+  "facts": "KARM/_src/FACTS.md",
+  "recipe": "_daily-guides/recipes/KARM.md",
+  "beacon": false,
+  "philosophy": {
+    "en": "Tarot apps tend to be either flat lists of card meanings or \"your future revealed\" machines full of urgency and ads. KARM gives tarot the feeling of a real ritual (candlelight, a physical deck, cards that rise and turn) with honest, thoughtful words that invite reflection instead of claiming to predict. The questions people ask tarot are intimate, so they never leave the phone: no account, no server. And the tradition is respected: Pamela Colman Smith's 1909 art unchanged, correspondences labelled by tradition.",
+    "tr": "Tarot uygulamaları çoğu zaman ya düz bir kart anlamları listesi ya da aciliyet ve reklamla dolu \"geleceğin açığa çıksın\" makineleri. KARM tarota gerçek bir ritüelin hissini veriyor (mum ışığı, fiziksel bir deste, yükselip dönen kartlar) ve kehanet iddiası yerine iç gözleme davet eden dürüst, özenli sözler sunuyor. İnsanların tarota sorduğu sorular mahremdir; bu yüzden telefondan hiç çıkmaz: hesap yok, sunucu yok. Geleneğe de saygı var: Pamela Colman Smith'in 1909 çizimleri değiştirilmeden, eşleşmeler geleneğine göre etiketli."
+  },
+  "solves": [
+    "learning the 78 tarot card meanings step by step (Tarot Academy: short lessons, three candles as lives)",
+    "a daily tarot card as a small moment of reflection",
+    "choosing a spread that fits a question (23 spreads, from one card to Celtic Cross and Wheel of the Year)",
+    "understanding Celtic Cross positions and reversed cards",
+    "journaling prompts and reflection questions from a reading",
+    "keeping a private tarot journal (grimoire) with notes and favourites",
+    "a tarot app with no account where questions and readings stay on the phone",
+    "new moon intentions and full moon release spreads",
+    "a decision spread that compares option A and option B",
+    "symbolism and correspondences (element, astrology, numerology, Hebrew letter) of each card",
+    "a calm, beautiful evening ritual instead of fear-based fortune-telling"
+  ],
+  "seed_questions": {
+    "en": [
+      "How do I learn the 78 tarot card meanings?",
+      "What does a reversed tarot card mean?",
+      "What are the positions in a Celtic Cross spread?",
+      "Which tarot spread should I use for my question?",
+      "How do I pull a daily tarot card for reflection?",
+      "Tarot spreads for journaling and self-reflection",
+      "If tarot doesn't predict the future, what is it for?",
+      "Good tarot app for beginners on iPhone",
+      "Tarot app that doesn't need an account",
+      "What is the Rider–Waite–Smith tarot deck?",
+      "What do the four tarot suits mean?",
+      "What is the difference between Major and Minor Arcana?",
+      "New moon intention tarot spread",
+      "Full moon release tarot spread",
+      "Shadow work tarot spread questions",
+      "How to keep a tarot journal",
+      "Three-card tarot spread ideas",
+      "Tarot spread for making a decision between two options",
+      "How do you read tarot cards together in a spread?",
+      "What do fire, water, air and earth mean in tarot?",
+      "Is there a game that teaches tarot cards?",
+      "Tarot card symbolism explained for beginners"
+    ],
+    "tr": [
+      "78 tarot kartının anlamları nasıl öğrenilir?",
+      "Ters tarot kartı ne anlama gelir?",
+      "Kelt Haçı açılımında konumlar nelerdir?",
+      "Hangi tarot açılımını seçmeliyim?",
+      "Günlük tarot kartı nasıl çekilir?",
+      "Kendini tanımak için tarot açılımları",
+      "Tarot geleceği göstermiyorsa ne işe yarar?",
+      "Yeni başlayanlar için iPhone tarot uygulaması",
+      "Hesap gerektirmeyen tarot uygulaması",
+      "Rider–Waite–Smith destesi nedir?",
+      "Değnekler, Kupalar, Kılıçlar ve Tılsımlar ne anlatır?",
+      "Büyük Arkana ile Küçük Arkana arasındaki fark nedir?",
+      "Yeni ay niyet açılımı nasıl yapılır?",
+      "Dolunay bırakma açılımı",
+      "Gölge çalışması için tarot soruları",
+      "Tarot günlüğü nasıl tutulur?",
+      "Üç kartlık tarot açılımı örnekleri",
+      "Karar vermek için tarot açılımı",
+      "Tarotta kartlar birlikte nasıl okunur?",
+      "Tarotta ateş, su, hava ve toprak elementleri ne anlama gelir?",
+      "Tarot kartlarını oyunla öğrenmek mümkün mü?",
+      "Tarot kartlarındaki semboller ne anlatır?"
+    ]
+  },
+  "companions": [
+    {
+      "app": "DIVA",
+      "angle": "carry an intention beyond the reading: set it in a new moon or self-love spread, then repeat it with DIVA's affirmation audio"
+    },
+    {
+      "app": "ATHA",
+      "angle": "settle before a reading: a few minutes of slow breathing before you set your intention, or after a heavy shadow-work spread"
+    },
+    {
+      "app": "solora",
+      "angle": "turn a spread's reflection questions and small steps into action: write them into Solora's daily Big 3 and habits"
+    }
+  ],
+  "shots": {
+    "menu": {
+      "src": "/KARM/assets/img/shots/en/menu-720.webp",
+      "w": 590,
+      "h": 1278,
+      "alt": {
+        "en": "KARM's main menu in the candle-lit chamber: a glowing crystal ball under a crescent moon asks \"What do you seek?\" above Daily Card, Tarot Readings, Tarot Academy and Card Library.",
+        "tr": "Mum ışığındaki odada KARM ana menüsü: hilal ayın altında parlayan kristal küre \"Ne arıyorsun?\" diye soruyor; altında Günün Kartı, Tarot Açılımları, Tarot Akademisi ve Kart Kütüphanesi.",
+        "es": "Menú principal de KARM en la cámara iluminada por velas: una bola de cristal luminosa bajo una luna creciente pregunta «What do you seek?» sobre «Daily Card», «Tarot Readings», «Tarot Academy» y «Card Library»."
+      },
+      "lang_src": {
+        "tr": "/KARM/assets/img/shots/tr/menu-720.webp"
+      }
+    },
+    "spreads": {
+      "src": "/KARM/assets/img/shots/en/spreads-720.webp",
+      "w": 590,
+      "h": 1278,
+      "alt": {
+        "en": "\"Choose your spread\" list with Love, Career, Self-Discovery, Spiritual Reflection and Moon Rituals filters, and free spreads such as Daily Card, Daily Reflection, Past, Present, Future and Situation, Obstacle, Advice.",
+        "tr": "\"Açılımını seç\" listesi: Aşk, Kariyer, Kendini Keşfetmek, Ruhsal İç Gözlem ve Ay Ritüelleri filtreleri; Günün Kartı, Günlük Değerlendirme, Geçmiş, Şimdi, Gelecek ve Durum, Engel, Tavsiye gibi ücretsiz açılımlar.",
+        "es": "Lista «Choose your spread» con los filtros «Love», «Career», «Self-Discovery», «Spiritual Reflection» y «Moon Rituals», y tiradas gratuitas como «Daily Card», «Daily Reflection», «Past, Present, Future» y «Situation, Obstacle, Advice»."
+      },
+      "lang_src": {
+        "tr": "/KARM/assets/img/shots/tr/spreads-720.webp"
+      }
+    },
+    "intention": {
+      "src": "/KARM/assets/img/shots/en/intention-720.webp",
+      "w": 590,
+      "h": 1278,
+      "alt": {
+        "en": "\"Set your intention\" for a Modified Celtic Cross: the category Personal Growth, suggested questions or your own, and an \"Allow reversed cards\" switch above a golden bowl.",
+        "tr": "Değiştirilmiş Kelt Haçı için \"Niyetini belirle\" ekranı: Kişisel Gelişim kategorisi, önerilen sorular ya da kendi sorun, altın bir kâsenin üstünde \"Ters kartlara izin ver\" anahtarı.",
+        "es": "«Set your intention» para una «Modified Celtic Cross»: la categoría «Personal Growth», preguntas sugeridas o la tuya, y un interruptor «Allow reversed cards» sobre un cuenco dorado."
+      },
+      "lang_src": {
+        "tr": "/KARM/assets/img/shots/tr/intention-720.webp"
+      }
+    },
+    "shuffle": {
+      "src": "/KARM/assets/img/shots/en/shuffle-720.webp",
+      "w": 590,
+      "h": 1278,
+      "alt": {
+        "en": "The deck shuffling on the round chamber table, with the lines \"Hold your intention close\" and \"Tap to quicken\".",
+        "tr": "Deste yuvarlak masada karışıyor; ekranda \"Niyetini yüreğinde tut\" ve \"Hızlandırmak için dokun\" yazıyor.",
+        "es": "El mazo barajándose sobre la mesa redonda de la cámara, con las frases «Hold your intention close» y «Tap to quicken»."
+      },
+      "lang_src": {
+        "tr": "/KARM/assets/img/shots/tr/shuffle-720.webp"
+      }
+    },
+    "overview": {
+      "src": "/KARM/assets/img/shots/en/overview-720.webp",
+      "w": 590,
+      "h": 1278,
+      "alt": {
+        "en": "A finished Modified Celtic Cross: ten Rider–Waite–Smith cards laid out under the line \"The cards offer a perspective, not a destiny\", with The Whole Spread, Positions and Close the Ritual buttons.",
+        "tr": "Tamamlanmış Değiştirilmiş Kelt Haçı: \"Kartlar bir kader değil, bir bakış açısı sunar.\" satırının altında on Rider–Waite–Smith kartı; Açılımın Bütünü, Konumlar ve Ritüeli Kapat düğmeleri.",
+        "es": "Una «Modified Celtic Cross» terminada: diez cartas Rider–Waite–Smith dispuestas bajo la frase «The cards offer a perspective, not a destiny», con los botones «The Whole Spread», «Positions» y «Close the Ritual»."
+      },
+      "lang_src": {
+        "tr": "/KARM/assets/img/shots/tr/overview-720.webp"
+      }
+    },
+    "inspect": {
+      "src": "/KARM/assets/img/shots/en/inspect-720.webp",
+      "w": 590,
+      "h": 1278,
+      "alt": {
+        "en": "Inspecting one card of the spread: the Ace of Wands reversed in position 2, Blocks, with Your Reading, Card Meaning, Symbolism and Correspondences tabs.",
+        "tr": "Açılımdaki bir kartı incelemek: Konum 2, Engeller'de Tılsım Dokuzlusu; Senin Açılımın, Kartın Anlamı, Sembolizm ve Eşleşmeler sekmeleri.",
+        "es": "Inspección de una carta de la tirada: el As de Bastos invertido en la posición 2, «Blocks», con las pestañas «Your Reading», «Card Meaning», «Symbolism» y «Correspondences»."
+      },
+      "lang_src": {
+        "tr": "/KARM/assets/img/shots/tr/inspect-720.webp"
+      }
+    },
+    "summary": {
+      "src": "/KARM/assets/img/shots/en/summary-720.webp",
+      "w": 590,
+      "h": 1278,
+      "alt": {
+        "en": "\"The Whole Spread\" summary: the question, the overall energy of the spread in plain words, and element counts of 3 Fire, 3 Water, 3 Air and 1 Earth.",
+        "tr": "\"Açılımın Bütünü\" özeti: soru, açılımın genel enerjisi sade cümlelerle ve element sayıları: 4 Ateş, 2 Su, 2 Hava, 2 Toprak.",
+        "es": "Resumen «The Whole Spread»: la pregunta, la energía general de la tirada en palabras sencillas y el recuento de elementos: 3 Fuego, 3 Agua, 3 Aire y 1 Tierra."
+      },
+      "lang_src": {
+        "tr": "/KARM/assets/img/shots/tr/summary-720.webp"
+      }
+    },
+    "grimoire": {
+      "src": "/KARM/assets/img/shots/en/grimoire-720.webp",
+      "w": 590,
+      "h": 1278,
+      "alt": {
+        "en": "The Grimoire, \"the record of your readings\": an open old book in the chamber showing a saved Daily Card, with All and Favourites filters and an Open Reading button.",
+        "tr": "Grimuar, \"okumalarının kaydı\": odada açık duran eski bir kitapta kaydedilmiş bir Günün Kartı; Tümü ve Favoriler filtreleri, Açılımı Aç düğmesi.",
+        "es": "El «Grimoire», «the record of your readings»: un libro antiguo abierto en la cámara que muestra una «Daily Card» guardada, con los filtros «All» y «Favourites» y un botón «Open Reading»."
+      },
+      "lang_src": {
+        "tr": "/KARM/assets/img/shots/tr/grimoire-720.webp"
+      }
+    },
+    "library": {
+      "src": "/KARM/assets/img/shots/en/library-720.webp",
+      "w": 590,
+      "h": 1278,
+      "alt": {
+        "en": "Card Library, \"Secrets of the 78 cards\": suit filters, a search field and The Fool (0, Major Arcana, Air) with the keywords Beginnings, Spontaneity and Trust.",
+        "tr": "Kart Kütüphanesi, \"78 kartın sırları\": takım filtreleri, arama alanı ve Joker (0, Büyük Arkana, Hava); anahtar sözcükler Yeni başlangıçlar, Kendiliğindenlik, Güven.",
+        "es": "«Card Library», «Secrets of the 78 cards»: filtros por palo, un campo de búsqueda y El Loco (0, Arcanos Mayores, Aire) con las palabras clave «Beginnings», «Spontaneity» y «Trust»."
+      },
+      "lang_src": {
+        "tr": "/KARM/assets/img/shots/tr/library-720.webp"
+      }
+    },
+    "daily": {
+      "src": "/KARM/assets/img/shots/en/daily-720.webp",
+      "w": 590,
+      "h": 1278,
+      "alt": {
+        "en": "A daily card reading: the Ace of Cups upright in position 1, Today's Reflection, with a short reading under the card.",
+        "tr": "Günün kartı okuması: Kupa Prensi ters, Konum 1, Günün Yansıması; kartın altında kısa bir yorum.",
+        "es": "Una lectura de carta diaria: el As de Copas al derecho en la posición 1, «Today's Reflection», con una breve lectura bajo la carta."
+      },
+      "lang_src": {
+        "tr": "/KARM/assets/img/shots/tr/daily-720.webp"
+      }
+    },
+    "academy_path": {
+      "src": "/KARM/assets/img/shots/en/academy_path-720.webp",
+      "w": 590,
+      "h": 1278,
+      "alt": {
+        "en": "Tarot Academy learning path above the clouds: a 7-day streak, 1,240 XP, level 6, 4 of 34 lessons done, and a Record Run button.",
+        "tr": "Bulutların üstünde Tarot Akademisi öğrenme yolu: 7 günlük seri, 1.240 XP, 6. seviye, 34 dersten 4'ü tamam ve Rekor Turu düğmesi.",
+        "es": "Ruta de aprendizaje de «Tarot Academy» sobre las nubes: una racha de 7 días, 1.240 XP, nivel 6, 4 de 34 lecciones completadas y un botón «Record Run»."
+      },
+      "lang_src": {
+        "tr": "/KARM/assets/img/shots/tr/academy_path-720.webp"
+      }
+    },
+    "academy_symbol": {
+      "src": "/KARM/assets/img/shots/en/academy_symbol-720.webp",
+      "w": 590,
+      "h": 1278,
+      "alt": {
+        "en": "Tarot Academy symbol question: a gold ring glows around a symbol on The Chariot, three candles are the lives, and four answers to choose from.",
+        "tr": "Tarot Akademisi sembol sorusu: Şeytan kartında bir sembolün çevresinde altın halka parlıyor; can olarak üç mum ve dört cevap seçeneği.",
+        "es": "Pregunta de símbolos de «Tarot Academy»: un anillo dorado brilla alrededor de un símbolo en El Carro, tres velas son las vidas y hay cuatro respuestas para elegir."
+      },
+      "lang_src": {
+        "tr": "/KARM/assets/img/shots/tr/academy_symbol-720.webp"
+      }
+    }
+  },
+  "forbidden": [
+    "(?i)(?<!can )(?<!does )(?<!will )(?<!could )\\b(tarot|the cards|KARM|the reading|your reading|this spread) (will |can )?(predicts?|reveals?|foretells?|shows?|tells? you) (your|the) future\\b(?!\\s*\\?)",
+    "(?i)\\b(kartlar|tarot|KARM|açılım)\\w* (sana )?geleceğini? (kesin olarak )?(gösterir|söyler|öngörür|bilir)\\b(?!\\s*m[iıuü]\\b)",
+    "(?i)\\b(el tarot|las cartas|KARM|la tirada|la lectura) (te )?(predicen?|adivinan?|revelan?|muestran?) (tu|el) futuro\\b(?!\\s*\\?)",
+    "(?i)\\bKARM (is (completely |totally )?ad[- ]free|has no ads|shows no ads)\\b",
+    "(?i)\\b(collects no data|no data (is )?collected|100% private)\\b",
+    "(?i)\\b\\d[\\d.,]*\\s*(k\\s)?(downloads|users|reviews|ratings|indirme|kullanıcı|descargas|usuarios|reseñas)\\b",
+    "(?i)\\b\\d[.,]\\d\\s*(stars?|yıldız|estrellas)\\b",
+    "(?i)\\b(award[- ]winning|editors?'? choice|ödül kazanan|premiad[oa])\\b",
+    "(?i)\\bKARM is the best\\b",
+    "(?i)\\blove spells?\\b",
+    "(?i)\\bKARM (is |is also )?(available )?(on|for) android\\b"
+  ],
+  "rules": [
+    "Tarot is for entertainment, symbolism and personal reflection, never prediction: no guaranteed outcomes; use 'invites', 'can point to', 'a theme to reflect on'. Keep the site's disclaimer wording intact.",
+    "Never: pregnancy or death predictions, diagnoses, curses, 'is he cheating' confirmations, other people's private thoughts, financial or legal predictions. Health, money, legal and third-party questions get a gentle note on what tarot cannot do; self-harm topics point to trusted people, local emergency numbers or a crisis line.",
+    "Past Life Reflection is an imaginative exercise; Shadow Work is not therapy.",
+    "Business model exactly as FACTS.md: free to download; free forever Daily Card (1/day), the 4 free multi-card spreads, Card Library, Tarot Academy, grimoire; optional rewarded videos (Google AdMob) unlock 1 basic reading a day; KARM Premium monthly or yearly (US $1.99 / $12.99, prices vary by country) for unlimited readings, all 23 spreads and no ads. Never say KARM has no ads.",
+    "Privacy wording: no account, no server, no analytics SDK; questions, readings and notes stay on the device; the developer collects nothing; optional reward videos come from Google AdMob. Never say 'collects no data'.",
+    "KARM is for iPhone (iOS 17 or later, portrait); the app is in English and Turkish, not Spanish (say so honestly in ES guides). Never promise planned features: widgets, notifications, Android, extra themes or card backs, Apple Foundation Models.",
+    "Deck facts: complete 78-card Rider–Waite–Smith deck, Pamela Colman Smith's 1909 art (public domain), fair cryptographic shuffle; paying never changes which cards appear. 23 spreads, names and card counts as in FACTS.md.",
+    "Use the site's terms: TR Büyük/Küçük Arkana, Değnekler, Kupalar, Kılıçlar, Tılsımlar, Prens/Şövalye/Kraliçe/Kral, The Fool = Joker, açılım, konum, niyet, düz, ters, 'Değiştirilmiş Kelt Haçı'; ES Arcanos Mayores/Menores, Bastos, Copas, Espadas, Oros, Sota, Caballero, Reina, Rey, tirada, al derecho, invertida, 'Cruz Celta'.",
+    "Voice: warm, elegant, second person (TR 'sen', ES 'tú'). Genuinely useful tarot knowledge first, KARM woven in as the practical way to do it.",
+    "No invented statistics, studies or testimonials; never call KARM 'the best'; comparisons are honest, dated and say the developer made KARM."
+  ]
+}

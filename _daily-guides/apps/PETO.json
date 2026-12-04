@@ -1,0 +1,301 @@
+{
+  "key": "PETO",
+  "name": "PETO",
+  "store_name": {
+    "en": "PETO: Pet Care Reminder & Log",
+    "tr": "PETO: Pet Care Reminder & Log",
+    "es": "PETO: Cuidado de Mascotas"
+  },
+  "store_id": "6836239120",
+  "enabled": true,
+  "site": "/PETO/",
+  "guides": {
+    "en": "/PETO/guides/",
+    "tr": "/PETO/tr/rehber/",
+    "es": "/PETO/es/guias/"
+  },
+  "new_guide_languages": [
+    "en",
+    "tr",
+    "es"
+  ],
+  "icon": "/PETO/assets/img/app-icon-256.webp",
+  "os": "iOS",
+  "schema_category": "LifestyleApplication",
+  "tagline": {
+    "en": "Pet-care reminders and one-tap logging for feeding, walks, play and vet visits, in a cosy pixel style.",
+    "tr": "Mama, yürüyüş, oyun ve veteriner için hatırlatıcılar ve tek dokunuşla kayıt; sıcak bir piksel tarzında.",
+    "es": "Recordatorios y registro con un toque para comidas, paseos, juego y veterinario, con estilo pixel retro."
+  },
+  "facts": "PETO/_src/FACTS.md",
+  "recipe": "_daily-guides/recipes/PETO.md",
+  "beacon": false,
+  "philosophy": {
+    "en": "Pet care at home is many small, repeating jobs that are easy to forget, or to do twice when several people share them (\"Did anyone feed the cat?\"). PETO turns that routine into something calm and a little playful, like a cosy pixel game: open it, see who needs what, tap once, done. Gentle reminders instead of guilt, no streak pressure, no ads and no account.",
+    "tr": "Evde evcil hayvan bakımı, unutması kolay ya da evde birkaç kişi paylaşınca iki kez yapılan küçük, tekrarlayan işlerden oluşur (\"Kediyi besleyen oldu mu?\"). PETO bu rutini sakin ve biraz oyunlu bir şeye, sıcak bir piksel oyununa dönüştürür: aç, kimin neye ihtiyacı olduğunu gör, bir kez dokun, bitti. Suçluluk yerine nazik hatırlatmalar; seri baskısı, reklam ve hesap yok."
+  },
+  "solves": [
+    "forgetting to feed the dog or cat on time",
+    "a pet getting fed twice because nobody knows who already did it",
+    "sharing feeding, walks and play across a household",
+    "remembering vaccine and preventive boosters and vet appointments",
+    "keeping an eye on a cat's litter box, water and toilet habits",
+    "remembering when the fish or turtle tank was last cleaned",
+    "giving a pet sitter clear written care instructions",
+    "keeping a pet's weight log and a report to show the vet",
+    "tracking dog walks on Apple Watch",
+    "stopping reminders gently after a pet dies, without losing its history",
+    "keeping routines for several pets of different species in one place"
+  ],
+  "seed_questions": {
+    "en": [
+      "how do I remember to feed my dog",
+      "app to remind me to feed my cat",
+      "how do we stop feeding the dog twice in our family",
+      "how can my family see who fed the cat",
+      "how to set up a daily routine for a new puppy",
+      "feeding schedule app for multiple pets",
+      "how often should I clean my cat's litter box",
+      "how do I know if my cat is drinking enough water",
+      "how to keep track of my cat's pee and poop",
+      "how often should I clean my fish tank",
+      "how to keep track of my dog's vaccines and boosters",
+      "reminder app for giving my pet medication",
+      "how to track my cat's weight",
+      "what should I write in instructions for a pet sitter",
+      "how to track dog walks on Apple Watch",
+      "pet care app with no ads and no account",
+      "cute pixel pet care app for iPhone",
+      "how to share pet care with a roommate",
+      "how do I remember when my rabbit was last fed",
+      "what to do with my pet's reminders after it died",
+      "pet care reminder app that works on iPhone and Apple Watch"
+    ],
+    "tr": [
+      "köpeğimi beslemeyi unutuyorum ne yapmalıyım",
+      "kedi mama saati hatırlatıcı uygulama",
+      "evde kediyi kimin beslediğini nasıl takip ederiz",
+      "kedi iki kere besleniyor nasıl önlerim",
+      "yavru köpek için günlük bakım rutini nasıl olmalı",
+      "birden fazla evcil hayvanın mama saatlerini nasıl takip ederim",
+      "kedi kumu kaç günde bir temizlenir",
+      "kedim yeterince su içiyor mu nasıl anlarım",
+      "kedimin çişini ve kakasını nasıl takip ederim",
+      "akvaryum ne sıklıkla temizlenir",
+      "köpek aşı takvimi hatırlatma uygulaması",
+      "kedime ilaç vermeyi unutuyorum",
+      "kedimin kilosunu nasıl takip ederim",
+      "tatile giderken kedime bakacak kişiye ne yazmalıyım",
+      "köpek yürüyüşünü Apple Watch ile takip etme",
+      "reklamsız evcil hayvan bakım uygulaması",
+      "evcil hayvan bakımını aileyle paylaşma uygulaması",
+      "tavşan bakımı için günlük rutin",
+      "sevimli piksel evcil hayvan bakım uygulaması",
+      "evcil hayvanım öldü uygulamadaki hatırlatıcıları ne yapmalıyım",
+      "Türkçe evcil hayvan bakım uygulaması iPhone"
+    ]
+  },
+  "companions": [
+    {
+      "app": "MULA",
+      "angle": "homes with pets and plants: PETO handles feeding, walks and vet visits, MULA asks how the soil feels before you water, so both daily care lists stay calm"
+    },
+    {
+      "app": "solo.shots",
+      "angle": "aligned progress photos of a growing puppy or kitten turned into a timelapse, next to the care and weight log PETO keeps"
+    },
+    {
+      "app": "DUMP",
+      "angle": "turn a year of pet photos and the PETO Wrapped story cards into an Instagram photo dump or carousel"
+    },
+    {
+      "app": "SHOOTS",
+      "angle": "hands-free self-timer photos of you with your pet, without holding the phone"
+    },
+    {
+      "app": "solora",
+      "angle": "put pet care next to the rest of life: a Pet Parent role in Solora for the bigger jobs (vet visit to book, sitter to arrange, supplies to restock) while PETO handles the daily feeding and walk reminders"
+    }
+  ],
+  "shots": {
+    "home": {
+      "src": "/PETO/assets/img/shots/en/home-720.webp",
+      "w": 720,
+      "h": 1565,
+      "alt": {
+        "en": "PETO Home screen: “1 pet needs attention”, pet cards for Milo the cat (“Getting hungry”), Buddy the dog and Poppy the rabbit (“All good”), and Quick Actions.",
+        "tr": "PETO Ana Sayfa: “1 evcil hayvanın ilgiye ihtiyacı var”, kedi Milo (“Acıkıyor”), köpek Buddy ve tavşan Poppy (“Her şey yolunda”) kartları ve Hızlı İşlemler.",
+        "es": "Pantalla Inicio de PETO: «1 mascota necesita atención», tarjetas de Bubbles el pez («Le entra hambre»), Buddy, Milo y Poppy («Todo bien»)."
+      },
+      "lang_src": {
+        "tr": "/PETO/assets/img/shots/tr/home-720.webp",
+        "es": "/PETO/assets/img/shots/es/home-720.webp"
+      }
+    },
+    "pet": {
+      "src": "/PETO/assets/img/shots/en/pet-720.webp",
+      "w": 720,
+      "h": 1565,
+      "alt": {
+        "en": "Buddy’s pet page in PETO: Golden Retriever pixel avatar, FEED, WALK, PLAY and CUDDLE buttons, and a Care Plan with feeding, walk, playtime and attention reminders switched on.",
+        "tr": "PETO’da Buddy’nin sayfası: Golden Retriever piksel avatarı, BESLE, YÜRÜYÜŞ, OYNA ve SEV düğmeleri; beslenme, yürüyüş, oyun zamanı ve ilgi hatırlatıcıları açık Bakım Planı.",
+        "es": "Página de Buddy en PETO: avatar pixel de Golden Retriever, botones DAR DE COMER, PASEO, JUGAR y MIMAR, y un Plan de cuidados con comida, paseo, juego y atención activados."
+      },
+      "lang_src": {
+        "tr": "/PETO/assets/img/shots/tr/pet-720.webp",
+        "es": "/PETO/assets/img/shots/es/pet-720.webp"
+      }
+    },
+    "routine": {
+      "src": "/PETO/assets/img/shots/en/routine-720.webp",
+      "w": 720,
+      "h": 1565,
+      "alt": {
+        "en": "PETO routine editor for Buddy’s feeding: two times (7:30 AM and 6:30 PM), Repeat (Every day, Weekdays, Custom), Remind me (At time, 10 or 30 min before) and an optional default portion.",
+        "tr": "PETO rutin düzenleyicisi, Buddy’nin beslenmesi: iki saat (7:30 ve 18:30), Tekrar (Her gün, Hafta içi, Özel), Bana hatırlat (Saatinde, 10 dk önce, 30 dk önce) ve isteğe bağlı porsiyon.",
+        "es": "Editor de rutina de PETO para la comida de Buddy: dos horas (7:30 y 18:30), Repetir (Todos los días, Entre semana, Personalizado), Recuérdamelo (A la hora, 10 o 30 min antes) y ración opcional."
+      },
+      "lang_src": {
+        "tr": "/PETO/assets/img/shots/tr/routine-720.webp",
+        "es": "/PETO/assets/img/shots/es/routine-720.webp"
+      }
+    },
+    "log": {
+      "src": "/PETO/assets/img/shots/en/log-720.webp",
+      "w": 720,
+      "h": 1565,
+      "alt": {
+        "en": "Buddy’s “Today’s log” in PETO: fed in the morning, a 28-minute walk with a park visit, 18 minutes of play, fed again in the evening and attention still open, plus Health record and Care card buttons.",
+        "tr": "PETO’da Buddy’nin günlük kaydı (ekran İngilizce): sabah maması, parkta 28 dakikalık yürüyüş, 18 dakika oyun, akşam maması ve henüz yapılmamış ilgi; altında Sağlık dosyası ve Bakım kartı düğmeleri.",
+        "es": "Registro de hoy de Buddy en PETO (pantalla en inglés): comida por la mañana, paseo de 28 minutos con parque, 18 minutos de juego, comida por la tarde y atención pendiente, con botones de salud y ficha de cuidados."
+      }
+    },
+    "calendar": {
+      "src": "/PETO/assets/img/shots/en/calendar-720.webp",
+      "w": 720,
+      "h": 1565,
+      "alt": {
+        "en": "PETO Calendar for November 2026: coloured care dots on each day, a red vet cross on the 20th, pet filters and today’s list of feedings with ticks.",
+        "tr": "PETO Takvim, Kasım 2026: her günde renkli bakım noktaları, 20’sinde kırmızı veteriner işareti, evcil hayvan filtreleri ve bugünün tikli besleme listesi.",
+        "es": "Calendario de PETO, noviembre de 2026: puntos de colores por cada cuidado, una cruz roja de veterinario, filtros por mascota y la lista de hoy con las comidas marcadas."
+      },
+      "lang_src": {
+        "tr": "/PETO/assets/img/shots/tr/calendar-720.webp",
+        "es": "/PETO/assets/img/shots/es/calendar-720.webp"
+      }
+    },
+    "stats": {
+      "src": "/PETO/assets/img/shots/en/stats-720.webp",
+      "w": 720,
+      "h": 1565,
+      "alt": {
+        "en": "PETO Weekly insights: 12 meals and 3 walks completed, 2 park visits, 4 play sessions (49 min) and 80% of scheduled meals logged, with a “Your 2026 Wrapped” banner.",
+        "tr": "PETO Haftalık Özet: tamamlanan öğünler ve yürüyüşler, park ziyaretleri, oyun seansları, kaydedilen planlı öğünler çubuğu ve “Senin 2026 Wrapped’in” kartı.",
+        "es": "Resumen semanal de PETO: comidas y paseos completados, visitas al parque, ratos de juego, barra de comidas programadas registradas y la tarjeta «Tu Wrapped de 2026»."
+      },
+      "lang_src": {
+        "tr": "/PETO/assets/img/shots/tr/stats-720.webp",
+        "es": "/PETO/assets/img/shots/es/stats-720.webp"
+      }
+    },
+    "health": {
+      "src": "/PETO/assets/img/shots/en/health-720.webp",
+      "w": 720,
+      "h": 1565,
+      "alt": {
+        "en": "Buddy’s health record in PETO: Vet report (PDF), Vaccines with booster reminders, a Weight log and the Premium Medication routine.",
+        "tr": "PETO’da Buddy’nin sağlık dosyası (ekran İngilizce): veteriner raporu (PDF), rapel hatırlatmalı aşılar, kilo kaydı ve Premium ilaç rutini.",
+        "es": "Historial de salud de Buddy en PETO (pantalla en inglés): informe veterinario (PDF), vacunas con recordatorio de refuerzo, registro de peso y rutina de medicación Premium."
+      }
+    },
+    "catcare": {
+      "src": "/PETO/assets/img/shots/en/catcare-720.webp",
+      "w": 720,
+      "h": 1565,
+      "alt": {
+        "en": "Milo the cat’s “Litter & water” card in PETO: Litter, Water and Toilet buttons, today’s pee and poop count, a 7-day average of 182 mL of water and “Litter cleaned 17 hours ago”.",
+        "tr": "PETO’da kedi Milo’nun “Kum ve su” kartı: Kum, Su ve Tuvalet düğmeleri, bugünkü çiş ve kaka sayısı, 7 günlük ortalama 182 ml su ve “Kum temizlendi: 17 saat önce”.",
+        "es": "Tarjeta «Arena y agua» de Milo en PETO: botones Arena, Agua y Necesidades, pis y caca de hoy, media de 7 días de 182 ml de agua y «Arena limpiada hace 17 horas»."
+      },
+      "lang_src": {
+        "tr": "/PETO/assets/img/shots/tr/catcare-720.webp",
+        "es": "/PETO/assets/img/shots/es/catcare-720.webp"
+      }
+    },
+    "aquarium": {
+      "src": "/PETO/assets/img/shots/en/aquarium-720.webp",
+      "w": 720,
+      "h": 1565,
+      "alt": {
+        "en": "Bubbles the fish’s “Aquarium” card in PETO: a Tank button, when the tank was last cleaned, how much water was changed, filter cleaned, every 7 days, the next date and “Change interval”.",
+        "tr": "PETO’da balık Bubbles’ın “Akvaryum” kartı: son temizlik, değiştirilen su oranı, filtre temizliği, 7 günde bir, sıradaki tarih ve “Aralığı değiştir”.",
+        "es": "Tarjeta «Acuario» de Bubbles en PETO: última limpieza, porcentaje de agua cambiada, filtro limpiado, cada 7 días, la próxima fecha y «Cambiar intervalo»."
+      },
+      "lang_src": {
+        "tr": "/PETO/assets/img/shots/tr/aquarium-720.webp",
+        "es": "/PETO/assets/img/shots/es/aquarium-720.webp"
+      }
+    },
+    "petvoice": {
+      "src": "/PETO/assets/img/shots/en/petvoice-720.webp",
+      "w": 720,
+      "h": 1565,
+      "alt": {
+        "en": "PETO “Pet voices” settings: “Reminders in my pet’s voice” switched on, with a Record button and “Default sound” for Buddy, Milo and Poppy.",
+        "tr": "PETO “Dostunun sesi” ayarı: “Hatırlatmalar dostunun sesiyle” açık; Buddy, Milo ve Poppy için “Ses kaydet” düğmesi ve “Varsayılan ses”.",
+        "es": "Ajustes «Pet voices» de PETO (pantalla en inglés): recordatorios con la voz de tu mascota activados, con botón para grabar y sonido predeterminado para Buddy, Milo y Poppy."
+      },
+      "lang_src": {
+        "tr": "/PETO/assets/img/shots/tr/petvoice-720.webp"
+      }
+    },
+    "wrapped": {
+      "src": "/PETO/assets/img/shots/en/wrapped-720.webp",
+      "w": 720,
+      "h": 1565,
+      "alt": {
+        "en": "A PETO Wrapped 2026 story card: “In 2026 you took 7 walks with Buddy”, 4 park visits and 3 h 37 min walking, with Share card and Share all buttons.",
+        "tr": "PETO Wrapped 2026 hikâye kartı (ekran İngilizce): “2026’da Buddy ile 7 yürüyüş yaptın”, 4 park ziyareti ve 3 sa 37 dk yürüyüş; kartı paylaşma düğmeleri.",
+        "es": "Tarjeta de historia PETO Wrapped 2026 (pantalla en inglés): «En 2026 diste 7 paseos con Buddy», 4 visitas al parque y 3 h 37 min caminando, con botones para compartir."
+      }
+    },
+    "memorialpage": {
+      "src": "/PETO/assets/img/shots/en/memorialpage-720.webp",
+      "w": 720,
+      "h": 1565,
+      "alt": {
+        "en": "PETO memorial page “In memory”: Buddy’s pixel portrait, his dates, “3 years of love”, Memories together (days cared for, meals shared, walks, play sessions, favourite park) and Share memorial.",
+        "tr": "PETO anı sayfası “Anısına”: Buddy’nin piksel portresi, tarihleri, “3 yıllık sevgi”, Birlikte anılar (bakım günleri, paylaşılan öğünler, yürüyüşler, oyunlar, en sevdiği park) ve “Anma sayfasını paylaş”.",
+        "es": "Página conmemorativa de PETO (pantalla en inglés): retrato pixel de Buddy, sus fechas, «3 years of love», recuerdos juntos (días de cuidados, comidas, paseos, juegos, parque favorito) y botón para compartir."
+      },
+      "lang_src": {
+        "tr": "/PETO/assets/img/shots/tr/memorialpage-720.webp"
+      }
+    }
+  },
+  "forbidden": [
+    "(?i)\\bno analytics\\b",
+    "(?i)\\banalitik (?:yok|toplamaz)\\b",
+    "(?i)\\bsin anal[ií]tica\\b",
+    "(?i)\\bfree trial\\b",
+    "(?i)ücretsiz deneme",
+    "(?i)prueba gratuita",
+    "[$€£₺]\\s?\\d",
+    "(?i)\\b\\d+(?:[.,]\\d+)?\\s?(?:TL|USD|EUR)\\b",
+    "(?i)\\b\\d+(?:[.,]\\d+)?\\s?mg\\s?/\\s?kg\\b",
+    "(?i)\\bPETO is the best\\b",
+    "(?i)\\b\\d(?:[.,]\\d)?[- ]star (?:rating|app)\\b"
+  ],
+  "rules": [
+    "Facts about PETO come only from PETO/_src/FACTS.md: never invent features, prices, trial lengths, release dates, ratings, download counts or awards.",
+    "Never write \"no analytics\": PETO sends anonymous usage statistics (Google Analytics for Firebase) that can be turned off in Settings → Data → \"Share anonymous usage stats\". Safe to say: no ads, no PETO account, no tracking across other apps or websites, no server of its own, pet data saved on the device.",
+    "No medical or dosing advice. Status labels come from the schedule, not from health. Keep pet-care claims practical and hedged, say \"ask your vet\" for health decisions, and cite only sources you opened (WSAVA, AAHA, AVMA, RSPCA, PDSA, ASPCA, Cornell Feline Health Center, Apple Support). No invented statistics.",
+    "Aquarium: PETO gives no water-chemistry advice; the cleaning interval is the owner's (ask the vet or aquarium shop).",
+    "Be clear about Free vs Premium: Medication routine, vet PDF report, creating Family sharing (joining is free), saving a photo avatar, Honey/Berry/Blossom themes, alternate icons, trends, history export and keeping an outfit are Premium. Memorial mode, cat care, aquarium care and pet voices are free.",
+    "Platforms: say PETO is built for iPhone, iPad and Mac, with an Apple Watch app; do not claim the Mac version is on the store.",
+    "Write about pet loss gently: memorial mode stops reminders quietly and keeps every log, photo and health record; it can be undone.",
+    "Never call PETO \"the best\". Do not claim where the developer lives or works.",
+    "Turkish: warm, natural, \"sen\" form, the app's Turkish labels (Ana Sayfa, Bakım Planı, Besle, Bana hatırlat, Aile paylaşımı…). Spanish: neutral, \"tú\", the app's Spain-Spanish labels. The app itself is in 13 languages including Turkish and Spanish.",
+    "Sample household in screenshots: Buddy (dog, Golden Retriever), Milo (cat), Poppy (rabbit), Bubbles (fish)."
+  ]
+}

@@ -10,12 +10,14 @@ _src/FACTS.md. Never hand-edit the generated HTML.
 Set APP_ID below to the App Store id as soon as Apple gives one: every store link, the Smart App Banner and
 the structured data are built from that one value. While it is empty, store buttons show "coming soon".
 """
-import glob, hashlib, html, json, os, re, runpy, shutil
+import glob, hashlib, html, json, os, re, runpy, shutil, sys
 
 from PIL import Image, ImageDraw, ImageFont
 
 SRC = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.dirname(SRC)
+sys.path.insert(0, os.path.join(os.path.dirname(SITE), "_daily-guides"))
+import xapp  # cross-app cards: [[app:KEY]], [[app:KEY|shot|caption]], [[appshot:KEY|shot|caption]]
 ORIGIN = "https://guledaaydemir.github.io"
 BASE = "/PETO/"
 A = BASE + "assets/"
@@ -545,6 +547,10 @@ def render_body(body, lang, gid="x"):
     body = TIP.sub(tip, body)
     body = CHECK.sub(check, body)
     body = body.replace("[[cta]]", cta_box(lang, "guide"))
+    try:
+        body = xapp.expand(body, lang, source="PETO")
+    except (KeyError, ValueError) as err:
+        raise SystemExit(f"guide {gid} {lang}: {err}")
     body = links(body, lang)
     body = re.sub(r"<p>\s*(<figure|<div class=\"(?:tip|checklist)|<aside)", r"\1", body)
     body = re.sub(r"(</figure>|</aside>|</ul></div>|</p></div></div>)\s*</p>", r"\1", body)
@@ -559,9 +565,15 @@ def slugify(s):
     return re.sub(r"[^a-z0-9]+", "-", s).strip("-")[:60]
 
 
+MORE = 8  # "More guides" entries per guide page
+
+
 def aside(lang, current):
     t = C[lang]["article"]
-    more = "".join(f'<li><a href="{url(g["id"], lang)}">{ic(g["icon"], 24)}<span>{e(g[lang]["h1"])}</span></a></li>' for g in GUIDES if g["id"] != current)
+    cat = next(g["category"] for g in GUIDES if g["id"] == current)
+    others = sorted((g for g in GUIDES if g["id"] != current), key=lambda g: (g.get("published", g.get("updated", TODAY)), g["order"]), reverse=True)
+    others = sorted(others, key=lambda g: g["category"] != cat)[:MORE]  # same category first, then newest
+    more = "".join(f'<li><a href="{url(g["id"], lang)}">{ic(g["icon"], 24)}<span>{e(g[lang]["h1"])}</span></a></li>' for g in others)
     return (f'<aside class="aside"><div class="panel"><h2 class="h4">{e(t["more"])}</h2><ul class="more">{more}</ul></div>'
             f'<div class="panel center">{sp("pet_dog_golden", "", 96, "bob")}<h2 class="h4">{e(t["demo_h"])}</h2><p>{e(t["demo_p"])}</p><a class="btn sm" href="{url("demo", lang)}">{e(t["demo_btn"])}</a></div></aside>')
 
@@ -571,16 +583,19 @@ def guide_page(g, lang):
     items = [(t["nav"]["home"], url("home", lang, True)), (t["nav"]["guides"], url("guides", lang, True)), (gl["h1"], url(g["id"], lang, True))]
     words = len(strip(gl["body"]).split())
     upd = g.get("updated", TODAY)
+    body = render_body(gl["body"], lang, g["id"])  # first: stops the build on a bad [[app:…]] token
     art = {"@type": "Article", "headline": gl["h1"], "alternativeHeadline": gl["title"], "description": gl["description"], "inLanguage": lang,
            "image": ORIGIN + A + f"og/{g['id']}-{lang}.jpg", "author": {"@id": PERSON["@id"]}, "publisher": {"@id": PERSON["@id"]},
-           "datePublished": upd, "dateModified": upd, "mainEntityOfPage": url(g["id"], lang, True),
+           "datePublished": g.get("published", upd), "dateModified": upd, "mainEntityOfPage": url(g["id"], lang, True),
            "wordCount": words, "about": [gl["kicker"], {"@id": ORIGIN + BASE + "#app"}], "abstract": gl["answer"]}
     if gl["sources"]:
         art["citation"] = [{"@type": "CreativeWork", "name": n, "url": u} for n, u in gl["sources"]]
+    keys = xapp.keys_in(gl["body"])  # other apps shown with cross-app cards
+    if keys:
+        art["mentions"] = xapp.mentions_jsonld(keys)
     ld = {"@context": "https://schema.org", "@graph": [PERSON, art, faq_ld(gl["faq"], lang), crumbs_ld(items)]}
     out = [head(lang, g["id"], gl["title"], gl["description"], A + f"og/{g['id']}-{lang}.jpg", gl["h1"], ld, "article"), header(lang, g["id"])]
     take = "".join(f"<li>{e(x)}</li>" for x in gl["takeaways"])
-    body = render_body(gl["body"], lang, g["id"])
     toc = "".join(f'<li><a href="#{i}">{hh}</a></li>' for i, hh in re.findall(r'<h2 id="([^"]+)">(.*?)</h2>', body))
     src = ""
     if gl["sources"]:
@@ -794,12 +809,13 @@ def og_all():
 # ---------------------------------------------------------------- sitemap, llms.txt, static files
 def sitemap():
     rows = []
+    lastmod = {g["id"]: g.get("updated", TODAY) for g in GUIDES}  # guides: their own date; other pages: TODAY
     for page in PATHS:
         for l in LANGS:
             alts = "".join(f'<xhtml:link rel="alternate" hreflang="{x}" href="{url(page, x, True)}"/>' for x in LANGS)
             alts += f'<xhtml:link rel="alternate" hreflang="x-default" href="{url(page, "en", True)}"/>'
             prio = "1.0" if page == "home" else "0.8" if page in GUIDE_IDS or page in ("about", "guides") else "0.5"
-            rows.append(f"<url><loc>{url(page, l, True)}</loc><lastmod>{TODAY}</lastmod><priority>{prio}</priority>{alts}</url>")
+            rows.append(f"<url><loc>{url(page, l, True)}</loc><lastmod>{lastmod.get(page, TODAY)}</lastmod><priority>{prio}</priority>{alts}</url>")
     xml = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
            + "\n".join(rows) + "\n</urlset>\n")
     open(os.path.join(SITE, "sitemap.xml"), "w", encoding="utf-8").write(xml)
@@ -807,6 +823,7 @@ def sitemap():
 
 def md(s):
     """Very small HTML -> Markdown for llms-full.txt."""
+    s = xapp.TOKEN_RE.sub(lambda m: "(Related app: {name}, {sameAs})".format(**xapp.mentions_jsonld([m.group(2)])[0]), s)
     s = re.sub(r"\[\[shot:[a-z_]+\|(.*?)\]\]", r"(Screenshot: \1)", s)
     s = re.sub(r"\[\[tip\|(.*?)\]\]", r"> Tip: \1", s, flags=re.S)
     s = re.sub(r"\[\[checklist\|(.*?)\]\]", lambda m: "\n".join("- [ ] " + x.strip() for x in m.group(1).split(";;") if x.strip()), s, flags=re.S)

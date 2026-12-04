@@ -18,7 +18,8 @@ GUIDE = {
     "shot": "routine",              # screenshot key shown beside the headline (see list below)
     "sprites": ["pet_dog_golden", "pet_cat_gray"],   # 1-3 pixel pets for the hero and social card
     "icon": "bowl",                 # pixel icon for the guide card (see list below)
-    "updated": "2026-11-17",
+    "published": "2026-11-17",           # optional: first publication date -> JSON-LD datePublished (default: updated)
+    "updated": "2026-11-17",             # last real edit -> visible "Updated" date, dateModified, sitemap lastmod
     "en": {
         "slug": "daily-pet-care-routine",   # ascii, lowercase, hyphens, no language prefix
         "title": "…",          # <title> and social title, <= 60 characters, main keyword first
@@ -55,6 +56,25 @@ Put every token below on its own line, outside `<p>`.
 | `{{link:ID}}` | URL of that page in the same language. ID = a guide id, or `home`, `about`, `faq`, `support`, `privacy`, `guides`, `demo` |
 
 Example: `<p>Set it up in the <a href="{{link:quick-start}}">quick-start guide</a>.</p>`
+
+## Cross-app cards
+
+A guide may show another app by the same developer (renderer `_daily-guides/xapp.py`, data in
+`_daily-guides/apps/<KEY>.json`; `python3 -I _daily-guides/xapp.py list` prints the keys and screenshot ids).
+Same rule as above: each token on its own line, outside `<p>`.
+
+| Token | Becomes |
+| --- | --- |
+| `[[app:KEY]]` | card: app icon, App Store name, one line, App Store link and a link to its guides |
+| `[[app:KEY\|shotId]]` | the same card plus one of that app's real screenshots (ids from its profile) |
+| `[[app:KEY\|shotId\|caption]]` | the same, with your own plain-text caption |
+| `[[appshot:KEY\|shotId\|caption]]` | only the screenshot, with a small icon + name line |
+
+KEY is the profile key (`MULA`, `solo.shots`, `solora`…). Captions and alt text follow the page language;
+TR/ES screenshots are used where the profile has them. The build stops on an unknown app or screenshot id,
+adds the apps to the Article JSON-LD as `mentions` and writes "(Related app: …)" into llms-full.txt.
+Use at most 1-2 cards, only where the other app really helps the reader; state only facts from that app's
+profile. PETO's own download box is still `[[cta]]`.
 
 Guide ids that exist: `quick-start`, `daily-routine`, `family-sharing`, `health-record`, `sitter-card`,
 `apple-watch-walks`, `choose-app`, and (new, 2026-11-18) `cat-litter-water`, `aquarium-cleaning`,

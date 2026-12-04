@@ -1,0 +1,271 @@
+{
+  "key": "solora",
+  "name": "Solora",
+  "store_name": {
+    "en": "Solora: AI Life Planner 2027",
+    "tr": "Solora: AI Life Planner 2027",
+    "es": "Solora: Agenda 2027 con IA"
+  },
+  "store_id": "6778808618",
+  "enabled": true,
+  "site": "/solora/",
+  "guides": {
+    "en": "/solora/guides/",
+    "tr": "/solora/tr/rehber/"
+  },
+  "new_guide_languages": [
+    "en",
+    "tr"
+  ],
+  "icon": "/solora/appicon-128.webp",
+  "os": "iOS",
+  "schema_category": "LifestyleApplication",
+  "tagline": {
+    "en": "A free iPhone planner that sorts tasks and habits by the roles you live, with a daily Big 3 and on-device AI.",
+    "tr": "Görev ve alışkanlıklarını rollerine göre düzenleyen, her gün en önemli 3 işi seçtiren ücretsiz planlayıcı.",
+    "es": "Planificador por roles para iPhone: tareas, hábitos y proyectos por rol, con tus 3 prioridades del día."
+  },
+  "facts": [
+    "solora/llms.txt",
+    "solora/index.html",
+    "solora/support.html",
+    "solora/privacypolicy.html"
+  ],
+  "recipe": "_daily-guides/recipes/solora.md",
+  "beacon": true,
+  "philosophy": {
+    "en": "A long to-do list makes everything look equally urgent and quietly hides which part of your life is being neglected. Solora organizes tasks, habits and projects by the roles you actually live, asks for only three things a day, and looks back once a week at which role got squeezed. It is built to keep working on low-energy days, with no account, no server and an assistant that runs on the device.",
+    "tr": "Uzun bir yapılacaklar listesi her şeyi eşit derecede acil gösterir ve hayatının hangi alanını ihmal ettiğini sessizce saklar. Solora görevlerini, alışkanlıklarını ve projelerini gerçekten taşıdığın rollere göre düzenler, günde yalnızca üç iş ister ve haftada bir hangi rolün sıkıştığına bakar. Enerjinin düşük olduğu günlerde de işlesin diye tasarlandı: hesap yok, sunucu yok, asistan cihazında çalışır."
+  },
+  "solves": [
+    "a to-do list so long that nothing gets done",
+    "balancing work, family and time for yourself",
+    "not knowing what to do first today",
+    "habits that collapse after one missed day",
+    "planning a day when energy is low",
+    "noticing which role or part of life is being neglected",
+    "keeping a side project moving next to a full-time job",
+    "a weekly review that actually happens",
+    "breaking a big goal or trip into small steps",
+    "wanting a planner without an account or data collection",
+    "procrastinating on important tasks"
+  ],
+  "seed_questions": {
+    "en": [
+      "how do I organize my life",
+      "how to balance work family and myself",
+      "my to-do list is too long and I feel overwhelmed",
+      "how to prioritize when everything feels urgent",
+      "what is the Big 3 method",
+      "how to plan my day when I have no energy",
+      "habit tracker that doesn't reset my streak",
+      "how to stay consistent with habits on bad days",
+      "how to do a weekly review",
+      "how should working parents plan their week",
+      "how to work on a side project with a full-time job",
+      "AI planner app for iPhone that works on device",
+      "planner app with no account",
+      "simple alternative to Notion for life planning",
+      "how to stop procrastinating on important tasks",
+      "how to start the day with a morning routine and end it with a shutdown",
+      "which part of my life am I neglecting",
+      "free alternative to Structured or Sunsama on iPhone",
+      "how to keep habits while traveling",
+      "how to plan content as a creator without burning out",
+      "how to get back on track after a bad week",
+      "how to set goals for the new year and actually keep them"
+    ],
+    "tr": [
+      "hayatımı nasıl düzene sokarım",
+      "iş, aile ve kendime nasıl zaman ayırırım",
+      "yapılacaklar listem çok uzun nereden başlamalıyım",
+      "her şey acil gibi geliyor nasıl önceliklendiririm",
+      "erteleme alışkanlığı nasıl yenilir",
+      "günün en önemli 3 işi nasıl seçilir",
+      "enerjim düşükken günümü nasıl planlarım",
+      "seriyi bozmayan alışkanlık takip uygulaması",
+      "alışkanlıklarımı nasıl sürdürebilirim",
+      "haftalık plan nasıl yapılır",
+      "çalışan anne olarak haftamı nasıl planlarım",
+      "hesap açmadan kullanılan planlayıcı uygulama",
+      "yapay zekalı planlama uygulaması iPhone",
+      "sabah rutini nasıl oluşturulur",
+      "iş bitince günü nasıl kapatırım",
+      "hayatımın hangi alanını ihmal ediyorum",
+      "Notion'dan daha basit bir hayat planlayıcı var mı",
+      "tam zamanlı işle yan projeye nasıl zaman ayırırım",
+      "motivasyonum yok günümü nasıl planlarım",
+      "kötü bir haftadan sonra nasıl toparlanırım",
+      "yeni yıl hedefleri nasıl tutulur"
+    ]
+  },
+  "companions": [
+    {
+      "app": "ATHA",
+      "angle": "close the day in two steps: Solora's Evening Shutdown decides what happens to every open task, then a few minutes of free breathing in ATHA before sleep; on low-energy days ATHA's short sessions fit as Solora's easier habit version"
+    },
+    {
+      "app": "solo.swipe",
+      "angle": "the Life Organizer role in practice: a weekly 5-minute camera-roll session in Solo.Swipe as a Solora task or habit, part of a Sunday reset with the inbox and downloads"
+    },
+    {
+      "app": "solo.shots",
+      "angle": "a weekly fitness, pregnancy or beard photo as a habit under the right role in Solora, with Solo.Shots keeping every frame aligned and reminding you on the same rhythm"
+    },
+    {
+      "app": "PETO",
+      "angle": "Solora has a Pet Parent role template for the bigger picture (vet visit planned, sitter booked), while PETO handles the daily feeding, walk and medication reminders"
+    },
+    {
+      "app": "DUMP",
+      "angle": "for creators: plan a weekly posting target and batch day under a Creator role in Solora, then build the carousel or photo dump from the shoot in DUMP"
+    }
+  ],
+  "shots": {
+    "today-big3": {
+      "src": "/solora/img/screens/today-big3-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "Solora Today screen for Thursday, October 15: 4 of 9 done, role filters All, Professional and Creator, and a Big 3 card at 1 of 3 done (Finish Q4 strategy deck, Film 3 reels for launch week, Plan weekend picnic with the kids), with Habits below.",
+        "tr": "Solora Bugün ekranı (İngilizce arayüz), 15 Ekim Perşembe: 9 işten 4'ü bitmiş, Tümü, Professional ve Creator rol filtreleri; üçte biri tamamlanmış Big 3 kartında Professional, Creator ve Parent rollerinden üç görev, altında alışkanlıklar.",
+        "es": "Pantalla «Today» de Solora del jueves 15 de octubre: 4 de 9 completadas, filtros de rol «All», «Professional» y «Creator», y una tarjeta «Big 3» con 1 de 3 completadas («Finish Q4 strategy deck», «Film 3 reels for launch week», «Plan weekend picnic with the kids»), con «Habits» debajo."
+      }
+    },
+    "roles": {
+      "src": "/solora/img/screens/roles-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "Solora Roles screen: Professional 2 of 2 this week, Creator 2 of 2, Parent 1 of 1 and Life Organizer 1 of 2, each with a progress ring.",
+        "tr": "Solora Roller ekranı (İngilizce arayüz): bu hafta Professional 2/2, Creator 2/2, Parent 1/1 ve Life Organizer 1/2; her rolde bir ilerleme halkası.",
+        "es": "Pantalla «Roles» de Solora: «Professional» 2 de 2 esta semana, «Creator» 2 de 2, «Parent» 1 de 1 y «Life Organizer» 1 de 2, cada uno con un anillo de progreso."
+      }
+    },
+    "onboarding-roles": {
+      "src": "/solora/img/screens/onboarding-roles-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "Solora setup screen “What are your roles in life?”: role chips under Work & Career, Study & Academic, Content & Creativity, Family & Relationship and Home & Life Management, with Professional, Creator, Parent and Life Organizer selected.",
+        "tr": "Solora kurulum ekranı “What are your roles in life?” (İngilizce arayüz): İş ve Kariyer, Eğitim, İçerik ve Yaratıcılık, Aile ve İlişki, Ev ve Yaşam Yönetimi başlıkları altında roller; Professional, Creator, Parent ve Life Organizer seçili.",
+        "es": "Pantalla de configuración de Solora «What are your roles in life?»: chips de roles bajo «Work & Career», «Study & Academic», «Content & Creativity», «Family & Relationship» y «Home & Life Management», con «Professional», «Creator», «Parent» y «Life Organizer» seleccionados."
+      }
+    },
+    "setup-ready": {
+      "src": "/solora/img/screens/setup-ready-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "Solora “Your Solora setup is ready” screen: a daily focus of 3 main goals per day, habits listed under the Creator, Professional, Parent and Life Organizer roles, reminder style Normal and a Start using Solora button.",
+        "tr": "Solora'nın “Your Solora setup is ready” ekranı (İngilizce arayüz): günde 3 ana hedefli günlük odak, Creator, Professional, Parent ve Life Organizer rollerinin altında alışkanlıklar, Normal hatırlatma stili ve Start using Solora düğmesi.",
+        "es": "Pantalla «Your Solora setup is ready» de Solora: un enfoque diario de 3 metas principales por día, hábitos listados bajo los roles «Creator», «Professional», «Parent» y «Life Organizer», estilo de recordatorio «Normal» y un botón «Start using Solora»."
+      }
+    },
+    "tasks-by-role": {
+      "src": "/solora/img/screens/tasks-by-role-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "Solora Tasks screen grouped by role: under Professional, the tasks Prep team sync notes and Finish Q4 strategy deck (done) and the habits Deep Work Session and Read (done, evening), then Creator tasks.",
+        "tr": "Rollere göre gruplanmış Solora Görevler ekranı (İngilizce arayüz): Professional altında iki görev (biri tamamlanmış) ve Deep Work Session ile Read alışkanlıkları, ardından Creator görevleri.",
+        "es": "Pantalla «Tasks» de Solora agrupada por rol: bajo «Professional», las tareas «Prep team sync notes» y «Finish Q4 strategy deck» (hecha) y los hábitos «Deep Work Session» y «Read» (hecho, por la tarde), y luego las tareas de «Creator»."
+      }
+    },
+    "new-task": {
+      "src": "/solora/img/screens/new-task-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "Solora New task screen: “Pay utility bills” in the Life Organizer role, High priority selected, an Add to Big 3 switch and a Set a deadline switch.",
+        "tr": "Solora Yeni görev ekranı (İngilizce arayüz): Life Organizer rolünde “Pay utility bills” (faturaları öde) görevi, yüksek öncelik seçili, Big 3'e ekle ve son tarih belirle anahtarları.",
+        "es": "Pantalla «New task» de Solora: «Pay utility bills» en el rol «Life Organizer», prioridad «High» seleccionada, un interruptor «Add to Big 3» y un interruptor «Set a deadline»."
+      }
+    },
+    "assistant": {
+      "src": "/solora/img/screens/assistant-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "Solora assistant chat: asked “What should I do first?”, it lists three tasks in order; told “I'm low on energy”, it suggests just two lighter tasks; “5 free AI messages left today” shows above the Ask Solora field.",
+        "tr": "Solora asistan sohbeti (İngilizce arayüz): “Önce ne yapmalıyım?” sorusuna üç görevi sırayla listeliyor; “Enerjim düşük” denince yalnızca iki hafif görev öneriyor; altta bugün kalan 5 ücretsiz yapay zekâ mesajı yazıyor.",
+        "es": "Chat del asistente de Solora: al preguntar «What should I do first?», enumera tres tareas en orden; al decir «I'm low on energy», sugiere solo dos tareas más ligeras; «5 free AI messages left today» aparece sobre el campo «Ask Solora»."
+      }
+    },
+    "weekly-review": {
+      "src": "/solora/img/screens/weekly-review-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "Solora Weekly review: productivity score 69% (“Strong week”), 6 completed, 50% consistency, 3/4 roles on track, a Habits Completed chart and a Role Balance list.",
+        "tr": "Solora Haftalık değerlendirme (İngilizce arayüz): yüzde 69 verimlilik puanı (“Strong week”), 6 tamamlanan iş, yüzde 50 tutarlılık, 4 rolden 3'ü hedefte, alışkanlık grafiği ve Rol dengesi listesi.",
+        "es": "«Weekly review» de Solora: puntuación de productividad del 69 % («Strong week»), 6 completadas, 50 % de constancia, 3/4 de roles al día, un gráfico «Habits Completed» y una lista «Role Balance»."
+      }
+    },
+    "insights": {
+      "src": "/solora/img/screens/insights-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "Solora Insights: 3/7 tasks finished, 50 minutes of all-time focus, best streak 1, and a Life Balance donut split evenly across the Life Organizer, Professional and Creator roles.",
+        "tr": "Solora İçgörüler ekranı (İngilizce arayüz): 7 görevden 3'ü bitmiş, toplam 50 dakika odak, en iyi seri 1 ve Life Organizer, Professional ve Creator rollerine eşit bölünmüş yaşam dengesi grafiği.",
+        "es": "«Insights» de Solora: 3/7 tareas terminadas, 50 minutos de enfoque en total, mejor racha 1 y una dona «Life Balance» repartida por igual entre los roles «Life Organizer», «Professional» y «Creator»."
+      }
+    },
+    "habit-detail": {
+      "src": "/solora/img/screens/habit-detail-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "Solora habit detail for “Quality Time Together” in the Parent role: Evening, Timer, Flexible and Normal tags, Complete, Undo today's check-in and Skip Today buttons, Start routine, streak and completion stats, and the October 2026 history.",
+        "tr": "Parent rolündeki “Quality Time Together” alışkanlığının ayrıntısı (İngilizce arayüz): akşam, zamanlayıcı ve esnek seri etiketleri, Tamamla, bugünkü işareti geri al ve Bugün atla düğmeleri, seri ve tamamlama istatistikleri, Ekim 2026 geçmişi.",
+        "es": "Detalle del hábito «Quality Time Together» de Solora en el rol «Parent»: etiquetas «Evening», «Timer», «Flexible» y «Normal», botones «Complete», «Undo today's check-in» y «Skip Today», «Start routine», estadísticas de racha y cumplimiento, y el historial de octubre de 2026."
+      }
+    },
+    "habit-timer": {
+      "src": "/solora/img/screens/habit-timer-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "Solora habit timer for “Read”: 00:08 elapsed and 19:52 left of a 20-minute target, the line “Small steps count”, and Pause, Complete and Reset buttons.",
+        "tr": "“Read” (okuma) alışkanlığı için Solora zamanlayıcısı (İngilizce arayüz): 20 dakikalık hedefin 00:08'i geçmiş, 19:52 kalmış, “Small steps count” yazısı ve Duraklat, Tamamla, Sıfırla düğmeleri.",
+        "es": "Temporizador del hábito «Read» de Solora: 00:08 transcurridos y 19:52 restantes de una meta de 20 minutos, la frase «Small steps count» y los botones «Pause», «Complete» y «Reset»."
+      }
+    },
+    "habit-completed": {
+      "src": "/solora/img/screens/habit-completed-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "Solora “Habit Completed” message for Quality Time Together: “You showed up today. That counts.” with Done and View Habit buttons.",
+        "tr": "Quality Time Together için Solora'nın “Habit Completed” mesajı (İngilizce arayüz): “You showed up today. That counts.” (Bugün geldin, bu sayılır.) ve Done ile View Habit düğmeleri.",
+        "es": "Mensaje «Habit Completed» de Solora para «Quality Time Together»: «You showed up today. That counts.» con los botones «Done» y «View Habit»."
+      }
+    }
+  },
+  "forbidden": [
+    "(?i)\\bSolora (?:now |also )?(?:syncs|(?:has|offers|supports|includes) (?:iCloud |cloud )?sync|backs up to iCloud|has an? (?:web|android|apple watch|mac) app|works on (?:android|the web|apple watch)|exports? your|lets you share (?:lists|tasks))",
+    "(?i)\\b(?:your |its )?(?:tasks|plans|habits|roles|data) (?:now |also |automatically )?syncs? (?:across|between) (?:all )?(?:your )?(?:devices|iPhone and iPad) (?:with|in) Solora\\b",
+    "(?i)Solora[^.!?\\n]{0,60}(?:ChatGPT|OpenAI|GPT-?\\d|cloud AI|sends? your (?:data|tasks|plans))",
+    "(?i)\\b(?:the )?(?:assistant|AI) (?:works|runs) on (?:every|any|all|older) (?:iPhones?|devices?)\\b",
+    "(?i)\\bSolora is (?:the best|the #1|number one)\\b",
+    "(?i)Solora[^.!?\\n]{0,60}\\b(?:free trial|\\d+[- ]day trial)\\b",
+    "(?i)Solora[^.!?\\n]{0,60}\\b\\d[\\d,.]*\\s?\\+?\\s?(?:users|downloads|ratings|reviews)\\b",
+    "(?i)\\b(?:cures?|treats?|diagnos(?:e|es|is)|fixes) (?:your )?(?:ADHD|depression|burnout|anxiety)\\b",
+    "(?i)Solora (?:cihazlar arasında )?(?:senkronize eder|eşitler|eşitleniyor)",
+    "(?i)(?:habits?|project steps?)[^.!?\\n]{0,30}count (?:toward|towards) (?:a |the |each )?role'?s? (?:weekly )?target"
+  ],
+  "rules": [
+    "Facts only from solora/llms.txt (version 3.2, 2026-11-02) and the home, support and privacy pages. Site name: Solora: AI Life Planner; the App Store currently lists it as \"Solora: AI Daily Planner\" (same app) — say so once near the App Store link. Not related to other apps called Solora (e.g. a sunset-forecast app).",
+    "Requirements: iPhone and iPad, iOS/iPadOS 18.6 or later. The AI assistant needs iOS 26 on an Apple Intelligence-capable device (e.g. iPhone 15 Pro, iPhone 16 or later, iPads with M1 or later) with Apple Intelligence on; everything else works without it. Never imply the AI works on every iPhone.",
+    "Free plan: 4 roles, 15 active tasks, 20 habits, 5 projects, 5 assistant chats a day, 3 AI project breakdowns a month; Big 3, habit stats, Insights, Archive and themes are free. Premium: monthly, yearly or one-time Lifetime. Don't quote prices in guides (link the App Store); only a dated comparison may show the US prices from llms.txt with their check date.",
+    "Roles: a role's weekly progress counts completed tasks only (habits and project steps don't count toward it). 23 role templates plus custom roles (including Pet Parent, Founder, Developer, Student…). Big 3 can be 1, 3 or 5 items; unfinished ones carry over; overdue tasks get a Late tag.",
+    "Say plainly when Solora is the wrong tool: no sync between devices, no web app, no data export, no shared or team lists, no Apple Watch, no Android, no hour-by-hour timeline; recommend the better tool honestly.",
+    "Privacy (true, may be stated): no account, no server, no analytics or advertising SDKs, App Store label \"Data Not Collected\"; AI and voice transcription run on the device; calendar access is optional.",
+    "New in 3.2: repeating tasks (daily, weekly, monthly, yearly or every few days/weeks/months, with a reminder on the day or 1, 3 or 7 days before), task templates, iPhone Duo support.",
+    "Low-energy, burnout, ADHD or procrastination topics: practical planning advice only, add 'this isn't medical advice' and point to a professional where relevant; no diagnoses or treatment claims.",
+    "First person as the developer ('I make Solora, so weigh my take accordingly'). Comparisons: disclose that, use competitor facts from their App Store pages or websites checked today with the date; mark unknowns.",
+    "End every guide with the .signoff block (gul-eda-128.webp, '— Gül Eda, @solo.stasera'). Personal photos in solora/img/photos/ may be reused only with the alt text already used for them on existing pages; screenshots are English UI (say 'İngilizce arayüz' in Turkish captions).",
+    "Turkish copy uses 'sen'. Turkish UI terms: Big 3 / Bugünün Odağı, Güne Başlangıç (Morning Kickoff), Akşam kapanışı (Evening Shutdown), Haftalık değerlendirme (Weekly Review), Rol dengesi, Gecikmiş (Late), Devredildi (Carried over). Apple Intelligence supports Turkish since iOS 26.1; Siri phrases for 'Quick add to Solora' are English only."
+  ]
+}

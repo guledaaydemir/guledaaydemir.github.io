@@ -51,6 +51,25 @@ Tokens the build replaces:
 
 Example: `<p>Read <a href="{{link:kiraathane}}">what a kıraathane is</a>.</p>`
 
+## Cross-app cards
+
+Other apps by the same developer can appear as cards (icon, App Store name, one line, App Store + guides
+links, optional real screenshot). Data: `_daily-guides/apps/<KEY>.json`; renderer: `_daily-guides/xapp.py`
+(`python3 -I _daily-guides/xapp.py list` prints every app and its screenshot ids). Put each token on its own
+line between paragraphs:
+
+| Token | Becomes |
+| --- | --- |
+| `[[app:KEY]]` | card: icon, name, one line, App Store + guides links |
+| `[[app:KEY\|shotId]]` | the card plus that app's real screenshot (caption = the screenshot's alt text) |
+| `[[app:KEY\|shotId\|caption]]` | the same with your own caption (plain text, no `\|` or `]`) |
+| `[[appshot:KEY\|shotId\|caption]]` | only the screenshot, with a small icon + name line |
+
+KEY = a profile name in `_daily-guides/apps/` (exact folder name: ATHA, DUMP, solora, solo.swipe …).
+Links and screenshots follow the page language (TR store link and Turkish screenshot where the profile has one).
+A guide that uses these tokens gets `"mentions"` (one MobileApplication per app) in its Article JSON-LD.
+An unknown app or screenshot id stops the build. For HANE's own screenshots keep using `[[shot:KEY|caption]]`.
+
 ## Image keys
 
 Illustrations (painted, from the game): `welcome` (usta and çırak greeting with open arms), `dream`

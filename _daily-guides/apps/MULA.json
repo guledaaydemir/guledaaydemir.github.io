@@ -1,0 +1,254 @@
+{
+  "key": "MULA",
+  "name": "MULA",
+  "store_name": {
+    "en": "MULA: Plant Watering Reminder",
+    "tr": "MULA: Plant Care & Watering"
+  },
+  "store_id": "6836519863",
+  "enabled": true,
+  "site": "/MULA/",
+  "guides": {
+    "en": "/MULA/guides/",
+    "tr": "/MULA/tr/rehber/",
+    "es": "/MULA/es/guias/"
+  },
+  "new_guide_languages": [
+    "en",
+    "tr",
+    "es"
+  ],
+  "icon": "/MULA/assets/img/app-icon-256.webp",
+  "os": "iOS",
+  "schema_category": "LifestyleApplication",
+  "tagline": {
+    "en": "Calm plant-care reminders that ask how the soil feels before you water, with a plan for every season.",
+    "tr": "Sulamadan önce toprağın nasıl olduğunu soran, mevsimlere göre plan yapan sakin bir bitki bakım uygulaması.",
+    "es": "Recordatorios tranquilos que preguntan cómo está la tierra antes de regar, con un plan para cada estación."
+  },
+  "facts": "MULA/_src/FACTS.md",
+  "recipe": "_daily-guides/recipes/MULA.md",
+  "beacon": false,
+  "philosophy": {
+    "en": "MULA comes from Mūlādhāra, the root chakra: mūla means root. A plant shows its leaves but lives through its roots, so MULA never orders a watering; it asks you to touch the soil first and lets the answer decide. Most plant apps say water on a fixed day, which is how many houseplants get overwatered; MULA asks instead, follows the seasons and stays quiet: no ads, no noise, only the next small thing your garden needs.",
+    "tr": "MULA adını kök çakra Mūlādhāra’dan alır: mūla “kök” demektir. Bitki yapraklarını gösterir ama kökleriyle yaşar; bu yüzden MULA asla sulama emri vermez, önce toprağa dokunmanı ister ve kararı cevaba bırakır. Çoğu bitki uygulaması sabit bir günde sulatır, pek çok saksı bitkisi de böyle fazla sulanır; MULA ise sorar, mevsimleri izler ve sessiz kalır: reklam yok, gürültü yok, yalnızca bahçenin ihtiyaç duyduğu bir sonraki küçük şey."
+  },
+  "solves": [
+    "forgetting to water houseplants",
+    "overwatering by watering on a fixed day",
+    "not knowing whether a plant needs water today",
+    "changing watering and feeding with the seasons",
+    "remembering when to fertilize and when to pause",
+    "keeping plants alive while away, with a care sheet for a plant sitter",
+    "protecting balcony and outdoor plants from frost and heat",
+    "judging how much light a spot by the window gets",
+    "finding out roughly what kind of plant you have",
+    "sharing plant care with a partner or flatmate",
+    "keeping a photo journal of a plant as it grows"
+  ],
+  "seed_questions": {
+    "en": [
+      "how do I remember to water my plants",
+      "app that reminds me to water plants",
+      "how do I know if my plant needs water",
+      "how often should I water my monstera",
+      "how often should I water a snake plant",
+      "how to tell if I'm overwatering my plant",
+      "should I water houseplants less in winter",
+      "when should I stop fertilizing houseplants",
+      "how to keep my plants alive while on vacation",
+      "what to write for someone watering my plants",
+      "how to protect balcony plants from frost",
+      "is my window bright enough for my plant",
+      "how to measure light for houseplants with my phone",
+      "how to find out what kind of houseplant I have",
+      "how to take care of an orchid indoors",
+      "watering schedule for houseplants by season",
+      "how to share plant watering with my roommate",
+      "plant watering reminder on Apple Watch",
+      "plant care app with no ads and no account",
+      "calm minimalist plant care app for iPhone",
+      "my houseplants keep dying, what am I doing wrong"
+    ],
+    "tr": [
+      "çiçekleri sulamayı unutuyorum ne yapmalıyım",
+      "bitki sulama hatırlatıcı uygulama",
+      "bitkinin suya ihtiyacı olduğunu nasıl anlarım",
+      "saksı toprağı kuru mu nasıl kontrol edilir",
+      "monstera ne sıklıkla sulanır",
+      "paşa kılıcı ne sıklıkla sulanır",
+      "fazla sulanan bitki nasıl anlaşılır",
+      "kışın saksı çiçekleri ne sıklıkla sulanmalı",
+      "bitkiye ne zaman gübre verilir",
+      "tatile giderken çiçekler nasıl sulanır",
+      "çiçeklerimi sulayacak kişiye ne yazmalıyım",
+      "balkon bitkileri dondan nasıl korunur",
+      "evdeki ışık bitkiye yeterli mi nasıl anlarım",
+      "telefonla ışık ölçümü bitki için",
+      "fotoğraftan bitki türü nasıl bulunur",
+      "orkide bakımı evde nasıl yapılır",
+      "mevsimlere göre saksı bitkisi bakımı",
+      "bitki sulamayı ev arkadaşımla nasıl paylaşırım",
+      "reklamsız bitki bakım uygulaması",
+      "sakin ve sade bitki bakım uygulaması iPhone",
+      "saksı bitkilerim neden sürekli ölüyor"
+    ]
+  },
+  "companions": [
+    {
+      "app": "PETO",
+      "angle": "homes with plants and pets: MULA asks how the soil feels before you water, PETO reminds you about feeding, walks and vet visits; good for guides on pet-friendly homes"
+    },
+    {
+      "app": "solo.shots",
+      "angle": "MULA's Settings points to Solo.Shots for a timelapse of your plant: aligned progress photos of the same plant from the same angle, next to MULA's photo journal"
+    },
+    {
+      "app": "ATHA",
+      "angle": "a slow, grounding morning: a few minutes of free breathing exercises in ATHA, then MULA's quiet soil checks"
+    },
+    {
+      "app": "solora",
+      "angle": "plan the week by roles in Solora (home, self-care) with plant care as one of the day's Big 3, while MULA times the actual soil checks"
+    }
+  ],
+  "shots": {
+    "today": {
+      "src": "/MULA/assets/img/shots/en/today-720.webp",
+      "w": 720,
+      "h": 1566,
+      "alt": {
+        "en": "MULA Today screen: a monstera photo, “Today · Autumn”, “Care for Your Plants”, an Emergency Care card (“Momo has waited 7 days for water.”) and Upcoming Tasks for watering.",
+        "tr": "MULA’nın Today ekranı (uygulama İngilizce): monstera fotoğrafı, “Care for Your Plants”, Emergency Care kartı (Momo 7 gündür su bekliyor) ve yaklaşan sulama görevleri.",
+        "es": "Pantalla Today de MULA (app en inglés): foto de una monstera, «Care for Your Plants», tarjeta Emergency Care (Momo lleva 7 días esperando agua) y próximas tareas de riego."
+      }
+    },
+    "soil": {
+      "src": "/MULA/assets/img/shots/en/soil-720.webp",
+      "w": 720,
+      "h": 1566,
+      "alt": {
+        "en": "MULA soil check: “How does Momo’s soil feel?” with Dry (Time for a drink), A little moist (Check again in 2 days), Wet (Skip this round), Not sure, and “I watered Momo”.",
+        "tr": "MULA toprak kontrolü: “How does Momo’s soil feel?” (Momo’nun toprağı nasıl?) sorusu; Dry, A little moist, Wet ve Not sure seçenekleri ile “I watered Momo” düğmesi.",
+        "es": "Revisión de la tierra en MULA: «How does Momo’s soil feel?» (¿cómo está la tierra de Momo?) con Dry, A little moist, Wet y Not sure, y el botón «I watered Momo»."
+      }
+    },
+    "garden": {
+      "src": "/MULA/assets/img/shots/en/garden-720.webp",
+      "w": 720,
+      "h": 1566,
+      "alt": {
+        "en": "MULA My Garden: “6 plants · 3 need care”, All / Indoor / Outdoor filters and plant cards for Momo, Mame, Nori, Tsubaki and more, some shown as cut-paper portraits.",
+        "tr": "MULA My Garden ekranı: “6 plants · 3 need care”, All / Indoor / Outdoor filtreleri; Momo, Mame, Nori, Tsubaki ve diğer bitkilerin fotoğraflı ya da kâğıt kesim portreli kartları.",
+        "es": "Pantalla My Garden de MULA: «6 plants · 3 need care», filtros All / Indoor / Outdoor y tarjetas de Momo, Mame, Nori, Tsubaki y más, algunas con retrato de papel recortado."
+      }
+    },
+    "plant": {
+      "src": "/MULA/assets/img/shots/en/plant-720.webp",
+      "w": 720,
+      "h": 1566,
+      "alt": {
+        "en": "Momo’s plant page in MULA: Monstera deliciosa, Indoor; watering 8 days late, next feed Mar 1, bright indirect light; a “This season · Autumn” tip, an empty photo Journal and Log care.",
+        "tr": "MULA’da Momo’nun bitki sayfası: Monstera deliciosa, iç mekân; sulama 8 gün gecikmiş, sonraki gübre 1 Mart, parlak dolaylı ışık; sonbahar ipucu, fotoğraf günlüğü ve “Log care” düğmesi.",
+        "es": "Página de Momo en MULA: Monstera deliciosa, interior; riego con 8 días de retraso, próximo abono el 1 de marzo, luz brillante indirecta; consejo de otoño, diario de fotos y «Log care»."
+      }
+    },
+    "seasons": {
+      "src": "/MULA/assets/img/shots/en/seasons-720.webp",
+      "w": 720,
+      "h": 1566,
+      "alt": {
+        "en": "MULA seasonal care, “Momo’s year”: Spring to Winter tabs; in autumn check the soil every 10 days, feeding paused, happy between 15 and 30°C; “Follow the seasons automatically” on.",
+        "tr": "MULA mevsimsel bakım ekranı (“Momo’s year”): ilkbahardan kışa sekmeler; sonbaharda toprağı 10 günde bir kontrol, gübreye ara, 15–30°C aralığı ve açık “Follow the seasons automatically”.",
+        "es": "Cuidado por estaciones en MULA («Momo’s year»): pestañas de primavera a invierno; en otoño revisar la tierra cada 10 días, abono en pausa, entre 15 y 30 °C y «Follow the seasons automatically»."
+      }
+    },
+    "addplant": {
+      "src": "/MULA/assets/img/shots/en/addplant-720.webp",
+      "w": 720,
+      "h": 1566,
+      "alt": {
+        "en": "Adding a plant in MULA: “What should we call your plant?” with a name field, species Phalaenopsis, and the “Not sure what it is?” photo check suggesting “Looks like: Orchid”.",
+        "tr": "MULA’da bitki ekleme: “What should we call your plant?” (bitkine ne ad verelim?), tür olarak Phalaenopsis ve fotoğraftan bakan “Not sure what it is?” önerisi: “Looks like: Orchid” (orkideye benziyor).",
+        "es": "Añadir una planta en MULA: «What should we call your plant?», especie Phalaenopsis y la sugerencia por foto «Not sure what it is?»: «Looks like: Orchid» (parece una orquídea)."
+      }
+    },
+    "lightmeter": {
+      "src": "/MULA/assets/img/shots/en/lightmeter-720.webp",
+      "w": 720,
+      "h": 1566,
+      "alt": {
+        "en": "MULA light meter pointed at a monstera: “This spot: Bright, indirect”, an estimate of about 2,400 lux on a Low / Bright / Direct scale, and the plants that are happy in this spot.",
+        "tr": "MULA ışık ölçer: kamerada bir monstera, “Bright, indirect” (parlak, dolaylı), yaklaşık 2.400 lüks tahmini, Low / Bright / Direct ölçeği ve bu noktada mutlu olan bitkiler.",
+        "es": "Medidor de luz de MULA apuntando a una monstera: «Bright, indirect» (luz brillante indirecta), unos 2400 lux estimados, escala Low / Bright / Direct y las plantas a gusto en ese lugar."
+      }
+    },
+    "weather": {
+      "src": "/MULA/assets/img/shots/en/weather-720.webp",
+      "w": 720,
+      "h": 1566,
+      "alt": {
+        "en": "MULA Care tasks (“Care, in order.”): three late waterings under Needs you; under Coming up, fertilizing Ran, “Cold Night Ahead · Tsubaki · 2°C tonight” and more waterings.",
+        "tr": "MULA bakım görevleri listesi: gecikmiş üç sulama, ardından Ran’ın gübresi, “Cold Night Ahead · Tsubaki · 2°C tonight” (bu gece soğuk) uyarısı ve yaklaşan sulamalar.",
+        "es": "Lista de tareas de MULA: tres riegos atrasados y, después, abono para Ran, el aviso «Cold Night Ahead · Tsubaki · 2°C tonight» (noche fría) y próximos riegos."
+      }
+    },
+    "vacation": {
+      "src": "/MULA/assets/img/shots/en/vacation-720.webp",
+      "w": 720,
+      "h": 1566,
+      "alt": {
+        "en": "MULA Vacation Mode, “Going away?”: Leaving 19 Nov 2026, Back home 26 Nov 2026, “Someone is helping” selected, a Who is helping? field, Share the care sheet and Start away mode.",
+        "tr": "MULA Vacation Mode (“Going away?”): gidiş 19 Kasım, dönüş 26 Kasım 2026, “Someone is helping” (biri yardım ediyor) seçili, yardım edenin adı, “Share the care sheet” ve “Start away mode”.",
+        "es": "Vacation Mode de MULA («Going away?»): salida el 19 y vuelta el 26 de noviembre de 2026, «Someone is helping» elegido, nombre de quien ayuda, «Share the care sheet» y «Start away mode»."
+      }
+    },
+    "reminders": {
+      "src": "/MULA/assets/img/shots/en/reminders-720.webp",
+      "w": 720,
+      "h": 1566,
+      "alt": {
+        "en": "MULA reminder settings, “Gentle, and only when needed.”: Watering, Fertilizing, Temperature, Weather alerts and Emergency care switches; Remind me at 09:00; Quiet hours 22:00–08:00.",
+        "tr": "MULA hatırlatma ayarları (“Gentle, and only when needed.”): sulama, gübre, sıcaklık, hava uyarıları ve acil bakım anahtarları; hatırlatma saati 09:00, sessiz saatler 22:00–08:00.",
+        "es": "Ajustes de recordatorios de MULA («Gentle, and only when needed.»): riego, abono, temperatura, avisos del tiempo y cuidado urgente; aviso a las 09:00 y horas de silencio de 22:00 a 08:00."
+      }
+    },
+    "poster": {
+      "src": "/MULA/assets/img/shots/en/poster-720.webp",
+      "w": 720,
+      "h": 1566,
+      "alt": {
+        "en": "A MULA plant poster for Momo: the monstera photo above, a cut-paper geometric portrait below, “No. 11 — with you since April 2026”.",
+        "tr": "MULA bitki posteri: üstte Momo’nun monstera fotoğrafı, altta kâğıt kesim geometrik portresi ve “No. 11 — with you since April 2026”.",
+        "es": "Póster de planta de MULA: arriba la foto de la monstera Momo, abajo su retrato geométrico de papel recortado y «No. 11 — with you since April 2026»."
+      }
+    }
+  },
+  "forbidden": [
+    "(?i)\\bno analytics\\b",
+    "(?i)\\bno analytics SDK\\b",
+    "(?i)\\banalitik (?:yok|toplamaz)\\b",
+    "(?i)\\bsin anal[ií]tica\\b",
+    "(?i)\\bno cloud (?:sync|copy|backup)\\b",
+    "(?i)\\bonly (?:network|internet) (?:request|connection) is (?:the )?weather\\b",
+    "[$€£₺]\\s?\\d",
+    "(?i)\\b\\d+(?:[.,]\\d+)?\\s?(?:TL|USD|EUR)\\b",
+    "(?i)\\b(?:[2-6]|8|9|1[0-9]|2[0-9]|30|two|three|fourteen|thirty)[- ](?:day|week|month)s? (?:free )?trial\\b",
+    "(?i)\\bmonthly (?:plan|subscription|Premium)\\b",
+    "(?i)\\bMULA is the best\\b",
+    "(?i)\\b\\d(?:[.,]\\d)?[- ]star (?:rating|app)\\b"
+  ],
+  "rules": [
+    "Facts about MULA come only from MULA/_src/FACTS.md: never invent features, prices, numbers, release dates, ratings, download counts or awards. The only trial is the 1-week free trial of Premium Annual.",
+    "Never say \"no analytics\", \"no analytics SDK\" or that weather is its only network request: MULA sends anonymous usage statistics (Google Analytics for Firebase), opt-out in Settings › Your garden › \"Share anonymous usage\". Safe to say: no ads, no account, no tracking, no MULA server.",
+    "Never say \"no cloud sync\" or that the garden lives on one iPhone only: iCloud backup and Sync with iCloud are free and on by default; sharing a garden is Premium for the person who invites (joining is free).",
+    "The app's interface is English only. In TR and ES quote the English label exactly and add a short translation the first time; never claim the app is in Turkish or Spanish.",
+    "MULA never orders a watering: \"Dry\" logs a watering, \"A little moist\" asks again in 2 days, \"Wet\" skips the round, \"Not sure\" shows how to check.",
+    "Free vs Premium: free = up to 10 plants and 5 photos per plant, all reminders and soil checks, viewing seasonal plans, temperature check, small and Lock Screen widgets, Apple Watch list, Siri. Premium (Annual with a 1-week free trial, or Lifetime) adds unlimited plants, plan editing, full journal and posters, Vacation mode and care sheets, light meter, weather alerts, widget/Watch answer buttons and inviting to a shared garden.",
+    "Built-in seasonal plans are starting points, not botanical rules. Not professional horticultural advice; MULA cannot diagnose pests or diseases; photo identification names plant kinds, not exact species. No pesticide or chemical dosing advice. Cite only sources you opened (RHS, university extension services, Missouri Botanical Garden, ASPCA for pet-toxic plants, Apple Support).",
+    "The light meter is an estimate, Premium, and needs a back camera (not on Mac).",
+    "Keep the iPhone as the main framing; mention iPad, Apple silicon Mac and Apple Watch where devices come up. No Android or web version.",
+    "Tone: calm, warm, unhurried, a little poetic but practical. No exclamation marks, no guilt, no hype. Never call MULA \"the best\".",
+    "Sample garden in screenshots: Momo (Monstera), Tsubaki (Camellia), Nori (Ficus), Ajisai (Hydrangea), Ran (Phalaenopsis orchid), Mame (Pilea)."
+  ]
+}

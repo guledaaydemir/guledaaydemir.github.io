@@ -1,0 +1,211 @@
+{
+  "key": "solo.swipe",
+  "name": "Solo.Swipe",
+  "store_name": {
+    "en": "Solo.Swipe: Photo Cleaner",
+    "tr": "Solo.Swipe: Photo Cleaner",
+    "es": "Solo.Swipe: Limpiar Fotos"
+  },
+  "store_id": "6761368690",
+  "enabled": true,
+  "site": "/solo.swipe/",
+  "guides": {
+    "en": "/solo.swipe/guides/",
+    "tr": "/solo.swipe/tr/#rehberler"
+  },
+  "new_guide_languages": [
+    "en",
+    "tr"
+  ],
+  "icon": "/solo.swipe/appicon-128.webp",
+  "os": "iOS",
+  "schema_category": "MultimediaApplication",
+  "tagline": {
+    "en": "Swipe through your iPhone photos one at a time to delete, keep or file them, in short daily sessions.",
+    "tr": "iPhone fotoğraflarını tek tek kaydır: sil, sakla ya da albüme at. Galerini kısa günlük oturumlarla temizle.",
+    "es": "Desliza para limpiar el carrete del iPhone en sesiones cortas: izquierda borra, derecha conserva."
+  },
+  "facts": [
+    "solo.swipe/llms.txt",
+    "solo.swipe/about.html",
+    "solo.swipe/features/index.html",
+    "solo.swipe/pricing/index.html",
+    "solo.swipe/privacy_policy.html",
+    "solo.swipe/_ai-facts.md"
+  ],
+  "recipe": "_daily-guides/recipes/solo.swipe.md",
+  "beacon": true,
+  "philosophy": {
+    "en": "Every other space on a phone has a maintenance tool, but the camera roll has none: Apple's Photos app has no review mode, only a grid built for picking a few photos to share. Solo.Swipe shows one photo at a time, full screen, and asks for one decision, so a cluttered library becomes short daily sessions instead of a weekend purge. Nothing is deleted until you confirm, and photos are analysed on the device, never uploaded.",
+    "tr": "Telefondaki her alanın bir bakım aracı var, galerinin yok: Apple'ın Fotoğraflar uygulamasında bir gözden geçirme modu yok, yalnızca birkaç fotoğraf seçip paylaşmak için yapılmış bir ızgara var. Solo.Swipe fotoğrafları tam ekran, tek tek gösterir ve her seferinde tek bir karar ister; böylece dağınık galeri bir hafta sonu seferberliği yerine kısa günlük oturumlara dönüşür. Sen onaylamadan hiçbir şey silinmez, fotoğraflar cihazda incelenir ve hiçbir yere yüklenmez."
+  },
+  "solves": [
+    "iPhone storage full and not knowing what to delete first",
+    "a camera roll with thousands of photos that never gets sorted",
+    "finding the biggest videos and screen recordings",
+    "clearing screenshots, selfies and bursts in bulk",
+    "finding likely blurry photos and blink shots to review",
+    "removing exact duplicate photos",
+    "filing keepers into albums while cleaning",
+    "deleting empty albums without deleting photos",
+    "sorting trip or kid photos soon after they are taken",
+    "culling unused takes after a content shoot",
+    "making photo cleanup a short daily habit with a streak"
+  ],
+  "seed_questions": {
+    "en": [
+      "my iPhone storage is full what should I delete first",
+      "how do I delete thousands of photos on my iPhone quickly",
+      "is there a Tinder style app to delete photos on iPhone",
+      "how to clean up my camera roll without losing important photos",
+      "how to find blurry photos on iPhone",
+      "how do I find and delete duplicate photos on iPhone",
+      "why is my iPhone still full after deleting photos",
+      "how to find the biggest videos on my iPhone",
+      "how to delete all screenshots on iPhone at once",
+      "how to organize iPhone photos into albums fast",
+      "how to delete photos where someone blinked",
+      "iCloud storage full what should I do",
+      "not enough storage to update iOS what can I delete",
+      "how to sort vacation photos after a trip",
+      "how do I delete empty albums on iPhone without deleting the photos",
+      "how often should I clean my camera roll",
+      "photo cleaner app for iPhone that doesn't upload my photos",
+      "how to declutter my iPhone",
+      "how do content creators manage their camera roll",
+      "how do I make cleaning my photos a habit",
+      "how to free up iPhone storage without paying for iCloud"
+    ],
+    "tr": [
+      "telefonum doldu ne yapabilirim",
+      "iPhone depolama dolu ne silmeliyim",
+      "iPhone galeri nasıl temizlenir",
+      "binlerce fotoğrafı hızlıca nasıl silerim",
+      "iPhone'da kopya fotoğraflar nasıl bulunur",
+      "bulanık fotoğrafları nasıl bulup silerim",
+      "fotoğrafları sildim ama iPhone hâlâ dolu neden",
+      "iCloud depolama dolu ne yapmalıyım",
+      "iPhone'da ekran görüntülerini toplu silme",
+      "iPhone'da en çok yer kaplayan videoları nasıl bulurum",
+      "kaydırarak fotoğraf silme uygulaması var mı",
+      "iOS güncellemesi için yer yok ne yapmalıyım",
+      "tatil fotoğraflarını nasıl ayıklarım",
+      "iPhone'da boş albümler fotoğraflar silinmeden nasıl silinir",
+      "galeriyi düzenli tutmak için ne yapmalı",
+      "gözü kapalı çıkan fotoğrafları nasıl temizlerim",
+      "Son Silinenler iPhone'da yer kaplar mı",
+      "telefondaki gereksiz fotoğrafları nasıl temizlerim",
+      "iPhone fotoğraflarını albümlere ayırmanın en kolay yolu",
+      "fotoğraflarımı yüklemeyen galeri temizleme uygulaması"
+    ]
+  },
+  "companions": [
+    {
+      "app": "DUMP",
+      "angle": "cull first, post second: Solo.Swipe's Albums screen has a built-in \"Create a post with DUMP\" card, so the album you filed while swiping becomes a photo dump, Instagram carousel or collage in DUMP"
+    },
+    {
+      "app": "solora",
+      "angle": "make the clean-up stick: put a 5-minute camera-roll session as a weekly task or habit under a Life Organizer role in Solora, next to the inbox, downloads and the rest of a Sunday digital reset"
+    },
+    {
+      "app": "SHOOTS",
+      "angle": "a hands-free self-timer shoot leaves dozens of near-identical takes; shoot with SHOOTS, then cull the rejects in one Solo.Swipe session and keep the few best"
+    },
+    {
+      "app": "solo.shots",
+      "angle": "before deleting old selfies, pet or kid photos: Solo.Shots can build a timelapse of you, someone else or your cat or dog from photos already in the library, so keep one clear photo of each period"
+    }
+  ],
+  "shots": {
+    "swipe": {
+      "src": "/solo.swipe/assets/shots/shot-1-600.webp",
+      "w": 600,
+      "h": 1299,
+      "alt": {
+        "en": "Solo.Swipe App Store screenshot headed “Swipe. Decide. Clean.”: two iPhones show the swipe tutorial, one raccoon photo card swiped left with a DELETE stamp and another swiped right to keep, next to the Detective Raccoon mascot.",
+        "tr": "“Swipe. Decide. Clean.” başlıklı Solo.Swipe App Store görseli: iki iPhone'da kaydırma eğitimi; bir rakun fotoğrafı DELETE damgasıyla sola, diğeri saklamak için sağa kaydırılıyor, yanda Dedektif Rakun maskotu (İngilizce arayüz).",
+        "es": "Captura de la App Store de Solo.Swipe con el título «Swipe. Decide. Clean.»: dos iPhones muestran el tutorial de deslizar, una tarjeta de foto de un mapache deslizada a la izquierda con un sello «DELETE» y otra deslizada a la derecha para conservarla, junto a la mascota Detective Raccoon."
+      }
+    },
+    "duplicates": {
+      "src": "/solo.swipe/assets/shots/shot-2-600.webp",
+      "w": 600,
+      "h": 1299,
+      "alt": {
+        "en": "Solo.Swipe duplicate pair screen in the Turkish interface (Kopyalar, 225 / 1212): two copies of the same boat photo taken 1 Jan 2025 at 14:32, 34.7 MB and 34.8 MB, with Merge (Birleştir) and Delete Both (İkisini de Sil) buttons, under the headline “Remove Duplicates!”.",
+        "tr": "Solo.Swipe'ın Türkçe Kopyalar ekranı (225 / 1212): 1 Ocak 2025, 14:32'de çekilmiş aynı tekne fotoğrafının iki kopyası (34,7 MB ve 34,8 MB), Birleştir ve İkisini de Sil düğmeleri; üstte “Remove Duplicates!” başlığı.",
+        "es": "Pantalla de pareja de duplicados de Solo.Swipe en la interfaz en turco («Kopyalar», 225 / 1212): dos copias de la misma foto de un barco tomada el 1 Jan 2025 a las 14:32, de 34,7 MB y 34,8 MB, con los botones «Merge» («Birleştir») y «Delete Both» («İkisini de Sil»), bajo el título «Remove Duplicates!»."
+      }
+    },
+    "photo-types": {
+      "src": "/solo.swipe/assets/shots/shot-3-list-480.webp",
+      "w": 480,
+      "h": 654,
+      "alt": {
+        "en": "Solo.Swipe Photo Types list: Screenshots, Selfies, RAW Photos, Burst Photos, Videos, Panoramas and Duplicates, each opening its own swipe session.",
+        "tr": "Solo.Swipe Fotoğraf Türleri listesi (İngilizce arayüz): ekran görüntüleri, selfie'ler, RAW fotoğraflar, seri çekimler, videolar, panoramalar ve kopyalar; her biri kendi kaydırma oturumunu açar.",
+        "es": "Lista «Photo Types» de Solo.Swipe: «Screenshots», «Selfies», «RAW Photos», «Burst Photos», «Videos», «Panoramas» y «Duplicates», cada una con su propia sesión de deslizar."
+      }
+    },
+    "albums": {
+      "src": "/solo.swipe/assets/shots/shot-4-600.webp",
+      "w": 600,
+      "h": 1299,
+      "alt": {
+        "en": "Solo.Swipe Created Albums tab (pre-5.0 screen) under the headline “Albums, Superfast”: Trip to Nice! with 5 photos, With my love, Important Documents, Funny moments to share!, Books to read! and Things to buy.",
+        "tr": "Solo.Swipe Oluşturulan Albümler sekmesi (5.0 öncesi, İngilizce arayüz), üstte “Albums, Superfast” başlığı: 5 fotoğraflı Trip to Nice!, With my love, Important Documents, Funny moments to share!, Books to read! ve Things to buy albümleri.",
+        "es": "Pestaña «Created Albums» de Solo.Swipe (pantalla anterior a la 5.0) bajo el título «Albums, Superfast»: «Trip to Nice!» con 5 fotos, «With my love», «Important Documents», «Funny moments to share!», «Books to read!» y «Things to buy»."
+      }
+    },
+    "smart-modes": {
+      "src": "/solo.swipe/assets/shots/shot-5-600.webp",
+      "w": 600,
+      "h": 1299,
+      "alt": {
+        "en": "Solo.Swipe Random Smart Modes menu under the headline “too many Blurry Photos? use SMART MODES!”: Blurry Photos, Closed Eyes, Pet Photos, Plants & Nature, Food & Dining, Documents & Receipts, Text & Notes, Sunsets & Sunrises and Vehicles & Cars.",
+        "tr": "“too many Blurry Photos? use SMART MODES!” başlığı altında Solo.Swipe Akıllı Modlar menüsü (İngilizce arayüz): bulanık fotoğraflar, kapalı gözler, evcil hayvanlar, bitkiler ve doğa, yeme içme, belgeler ve makbuzlar, metin ve notlar, gün doğumu ve batımı, araçlar.",
+        "es": "Menú «Random Smart Modes» de Solo.Swipe bajo el título «too many Blurry Photos? use SMART MODES!»: «Blurry Photos», «Closed Eyes», «Pet Photos», «Plants & Nature», «Food & Dining», «Documents & Receipts», «Text & Notes», «Sunsets & Sunrises» y «Vehicles & Cars»."
+      }
+    },
+    "streak": {
+      "src": "/solo.swipe/assets/shots/shot-7-600.webp",
+      "w": 600,
+      "h": 1299,
+      "alt": {
+        "en": "Solo.Swipe “Great job!” screen after a session: a flame with +1, a 7 day streak with every weekday ticked and “You kept your streak alive!”, under the headline “Streaks & Rewards!”.",
+        "tr": "Bir oturumdan sonra Solo.Swipe'ın “Great job!” ekranı (İngilizce arayüz): +1 rozetli alev, her günü işaretli 7 günlük seri ve “You kept your streak alive!”; üstte “Streaks & Rewards!” başlığı.",
+        "es": "Pantalla «Great job!» de Solo.Swipe después de una sesión: una llama con +1, una racha de 7 días con todos los días de la semana marcados y «You kept your streak alive!», bajo el título «Streaks & Rewards!»."
+      }
+    }
+  },
+  "forbidden": [
+    "(?i)Solo\\.?Swipe(?!\\s*Pro)[^.!?\\n]{0,80}\\b(?:no ads|ad[- ]free|without ads|no tracking|no analytics|no third[- ]party|collects no data|data not collected|anonymous)\\b",
+    "(?i)\\b(?:no ads|ad[- ]free|no tracking|no analytics|no third[- ]party SDKs?)\\b[^.!?\\n]{0,40}\\bSolo\\.?Swipe(?!\\s*Pro)",
+    "(?i)Solo\\.?Swipe(?!\\s*Pro)[^.!?\\n]{0,80}(?:reklamsız|reklam (?:yok|göstermez|içermez)|takip etmez|veri toplamaz|hiçbir veri|anonim)",
+    "(?i)\\b(?:100\\s?%|completely|totally|fully) private\\b",
+    "(?i)%\\s?100 gizli",
+    "(?i)\\bnothing (?:ever )?leaves your (?:phone|iphone|device)\\b",
+    "(?i)(?<!not )(?<!n't )(?<!never )\\bfinds? (?:similar|near[- ]identical|look-?alike) (?:photos|shots|pictures|images)",
+    "(?i)benzer (?:fotoğrafları|kareleri) (?:bulur|gruplar)",
+    "(?i)\\bSolo\\.?Swipe (?:clears|cleans|removes|deletes|shrinks) (?:junk|caches?|system data|other apps)",
+    "(?i)\\bSolo\\.?Swipe(?: Pro)? (?:costs|is|for) [$€£₺]\\s?\\d",
+    "(?i)Solo\\.?Swipe[^.!?\\n]{0,60}\\b(?:free trial|\\d+[- ]day trial|lifetime (?:plan|purchase|unlock))\\b",
+    "(?i)Solo\\.?Swipe[^.!?\\n]{0,60}\\b\\d[\\d,.]*\\s?\\+?\\s?(?:users|downloads|ratings|reviews)\\b",
+    "(?i)\\bSolo\\.?Swipe is (?:the best|the #1|number one)\\b",
+    "(?i)\\b(?:saves|frees) (?:an average|on average|up to) (?:of )?\\d"
+  ],
+  "rules": [
+    "Facts only from solo.swipe/llms.txt (version 5.1.1, updated 2026-11-01; it wins where the older _ai-facts.md, written for 5.0, differs) and the about/features/pricing/privacy pages. Write the name Solo.Swipe (Solo Swipe or SoloSwipe are acceptable variants in running text).",
+    "Free with ads: 50 deletions a day (+20 per optional rewarded ad), an ad card after 5 swipes and then every 5. Smart Modes, Duplicates and Large Files are Pro, or unlocked for the rest of the day by one short ad. Solo.Swipe Pro is monthly or yearly (no weekly plan, no lifetime): never quote a price, link the App Store for the current price. Pro removes the ads: write 'Solo.Swipe Pro removes ads', never 'ad-free'.",
+    "Never say Solo.Swipe has no ads, no tracking, no analytics, no third-party SDKs, is 100% private, or that nothing leaves the phone. True wording: photos and videos are analysed on the device and never uploaded; usage statistics (Google Analytics for Firebase) and crash reports (Crashlytics) are sent, and can be turned off in Settings > Privacy > Share Usage Data; the free version shows Google AdMob ads after Apple's tracking prompt; photo GPS coordinates go to Apple's geocoder for city names.",
+    "Deleting: two safety nets (in-app Final Review, then the iOS confirmation); deleted items go to Recently Deleted for 30 days and keep using space until it is emptied. With iCloud Photos on, a deletion applies on every device; Apple says that when iCloud is over its limit deleted items are removed immediately. Never promise that deleted photos can always be recovered.",
+    "Duplicates are exact pairs only (same capture second and same pixel size): keep one, Merge (keeps the larger file) or Delete Both. Never claim it finds similar, near-identical, burst or retake groups. Apple's own Photos app (iOS 16+) has a Duplicates album: mention it honestly.",
+    "Smart Modes scan a random sample and list up to 20 matches per run; Blurry Photos measures the whole frame (Portrait-mode shots can appear, check at full size); Closed Eyes has no retake check, so the reader must keep the only photo of a moment. Every suggestion is a swipe card; nothing is deleted automatically.",
+    "Scope: the photo library only. It cannot offload apps, clear caches, shrink System Data, compress or edit media, back up, or organise calendars, files, email or tasks. For 'organize my life' questions, name the wider routine and scope Solo.Swipe to the camera-roll step.",
+    "'Camera Roll Reset' is the site's own term: introduce it as 'At Solo.Swipe, we call this a Camera Roll Reset', never as an industry standard.",
+    "No statistics about the app (downloads, users, ratings, space saved, time saved) and no exact file sizes for photo or video types; use relative language ('videos take far more space than photos').",
+    "When recommending it, say 'I make Solo.Swipe' (first person, developer). Comparisons: disclose that, use competitor facts from their App Store pages checked today with the date, and write 'not listed' for unknowns.",
+    "Screenshots are App Store images: albums is a pre-5.0 screen and duplicates shows the Turkish interface; say so in captions. Turkish UI labels: SAKLA / SİL / ALBÜM / GEÇ, Akıllı Modlar, Kopyalar, Büyük Dosyalar; the App Store listing text is English only. Turkish copy uses 'sen'."
+  ]
+}

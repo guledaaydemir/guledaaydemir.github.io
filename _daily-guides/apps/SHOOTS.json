@@ -1,0 +1,248 @@
+{
+  "key": "SHOOTS",
+  "name": "SHOOTS",
+  "store_name": {
+    "en": "SHOOTS: Self Timer Camera",
+    "tr": "SHOOTS: Self Timer Camera",
+    "es": "SHOOTS: Cámara temporizador"
+  },
+  "store_id": "6825732746",
+  "enabled": true,
+  "site": "/SHOOTS/",
+  "guides": {
+    "en": "/SHOOTS/guides/",
+    "tr": "/SHOOTS/tr/rehber/",
+    "es": "/SHOOTS/es/guias/"
+  },
+  "new_guide_languages": [
+    "en"
+  ],
+  "icon": "/SHOOTS/appicon-128.webp",
+  "os": "iOS",
+  "schema_category": "PhotographyApplication",
+  "tagline": {
+    "en": "Hands-free self-timer and interval camera for iPhone: prop it up, step into frame and pose while it shoots.",
+    "tr": "iPhone için eller serbest zamanlayıcılı ve aralıklı çekim kamerası: telefonu yasla, kadraja gir, poz ver.",
+    "es": "Cámara con temporizador e intervalos manos libres para iPhone: apóyala, entra en el encuadre y posa."
+  },
+  "facts": [
+    "SHOOTS/tools/facts.json",
+    "SHOOTS/tools/llms-head.md",
+    "SHOOTS/tools/EDITORIAL.md"
+  ],
+  "recipe": "_daily-guides/recipes/SHOOTS.md",
+  "beacon": true,
+  "philosophy": {
+    "en": "Most photos of us are taken by someone else, in a rush, in one try, and self-timers were built for a single moment: a countdown, a click and a sprint back to the phone. SHOOTS gives you a real photoshoot from a propped-up iPhone instead: dozens of frames on a rhythm you choose while you pose. Its principles: your photos stay yours (no account, no ads, no tracking), hands-free means hands-free, it is honest about what's free (SHOOTS+ is marked everywhere it applies), and it is kind to your camera roll.",
+    "tr": "Fotoğraflarımızın çoğunu başkası çeker; aceleyle, tek denemede. Zamanlayıcılar ise tek bir an için tasarlanmıştır: geri sayım, bir tık ve telefona koşmak. SHOOTS bunun yerine bir yere yaslanmış iPhone'la gerçek bir çekim sunar: sen poz verirken seçtiğin ritimde onlarca kare. İlkeleri: fotoğrafların senindir (hesap yok, reklam yok, takip yok), eller serbest gerçekten eller serbesttir, neyin ücretsiz olduğu konusunda dürüsttür (SHOOTS+ geçerli olduğu her yerde işaretlidir) ve galerine naziktir."
+  },
+  "solves": [
+    "nobody around to take photos of you",
+    "the iPhone timer taking only one photo per countdown",
+    "running back to the phone between self-timer shots",
+    "handing your phone to strangers for travel photos",
+    "group photos where the person taking it is always missing",
+    "starting the camera without touching the phone",
+    "not knowing how to pose without a photographer directing you",
+    "shooting a week or a month of content alone in one session",
+    "filming several Reels or TikTok clips hands-free",
+    "matching the same framing for progress or before-and-after photos",
+    "getting a 2000s digicam or G7X-style flash look on iPhone",
+    "using an Apple Watch, iPad, second iPhone or AirPods as a camera remote"
+  ],
+  "seed_questions": {
+    "en": [
+      "how can I take photos of myself without anyone",
+      "how to take pictures of yourself alone with an iPhone",
+      "how to make the iPhone timer take multiple photos",
+      "app that takes a photo every few seconds",
+      "how to take outfit photos by yourself",
+      "how to take solo travel photos without asking strangers",
+      "how to take a group photo with everyone in it",
+      "how to start the iPhone camera without touching it",
+      "can I use my Apple Watch as a camera remote",
+      "can I use my iPad as a remote for my iPhone camera",
+      "can AirPods take a photo on iPhone",
+      "app that tells me how to pose",
+      "how to take candid photos of yourself",
+      "how do influencers take their own photos",
+      "how to batch a month of Instagram content in one day",
+      "how to film TikToks by yourself hands-free",
+      "how to take progress photos with the same framing every time",
+      "how to get the digicam flash look on iPhone",
+      "self timer camera app with no ads",
+      "how to take walking photos of yourself",
+      "how to do interval shooting on iPhone",
+      "how to take professional headshots at home by yourself"
+    ],
+    "tr": [
+      "kendi fotoğrafımı tek başıma nasıl çekerim",
+      "iPhone zamanlayıcı ile birden fazla fotoğraf çekme",
+      "telefona dokunmadan fotoğraf nasıl çekilir",
+      "birkaç saniyede bir fotoğraf çeken uygulama",
+      "tek başına kombin fotoğrafı nasıl çekilir",
+      "yalnız seyahatte kendi fotoğrafını çekmek",
+      "herkesin içinde olduğu grup fotoğrafı nasıl çekilir",
+      "Apple Watch ile iPhone kamerasını kontrol etme",
+      "iPad'i iPhone kamerası için kumanda olarak kullanma",
+      "AirPods ile fotoğraf çekilir mi",
+      "fotoğrafçı olmadan nasıl poz verilir",
+      "kendi kendine doğal görünen fotoğraf çekmek",
+      "influencerlar fotoğraflarını kendileri nasıl çekiyor",
+      "bir aylık içeriği tek günde çekmek",
+      "tek başına Reels videosu nasıl çekilir",
+      "ilerleme fotoğrafı hep aynı açıdan nasıl çekilir",
+      "iPhone'da eski dijital kamera flaş efekti",
+      "reklamsız zamanlayıcılı kamera uygulaması",
+      "iPhone'da aralıklı çekim nasıl yapılır",
+      "evde tek başına profesyonel profil fotoğrafı çekmek"
+    ]
+  },
+  "companions": [
+    {
+      "app": "DUMP",
+      "angle": "after a SHOOTS session, DUMP turns the keepers into a photo dump, carousel or collage ready to post"
+    },
+    {
+      "app": "solo.swipe",
+      "angle": "an interval shoot fills the camera roll fast; Solo.Swipe swipes away the misses and frees storage"
+    },
+    {
+      "app": "solo.shots",
+      "angle": "SHOOTS can match framing with its ghost overlay but doesn't assemble timelapses; Solo.Shots aligns progress photos into a timelapse"
+    },
+    {
+      "app": "solora",
+      "angle": "for creators: plan shoot days and a weekly posting habit under a Creator role in Solora"
+    }
+  ],
+  "shots": {
+    "palm-start": {
+      "src": "/SHOOTS/assets/img/shots/palm-start-hint-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "SHOOTS camera at a harbor with \"Raise your palm to start\" at the top of the viewfinder and the shoot plan 3s · 1s · 25 below it",
+        "tr": "Limanda SHOOTS kamerası: vizörün üstünde \"Raise your palm to start\" (başlatmak için avucunu kaldır) yazısı, altında 3s · 1s · 25 çekim planı",
+        "es": "Cámara de SHOOTS en un puerto con \"Raise your palm to start\" en la parte superior del visor y el plan 3s · 1s · 25 debajo"
+      }
+    },
+    "countdown": {
+      "src": "/SHOOTS/assets/img/shots/countdown-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "SHOOTS counting down with a large 3 over the viewfinder while a woman sits on a wall above a beach at sunset",
+        "tr": "SHOOTS vizörde büyük bir 3 ile geri sayıyor; gün batımında sahile bakan bir duvarda bir kadın oturuyor",
+        "es": "SHOOTS en cuenta atrás con un 3 grande sobre el visor mientras una mujer está sentada en un muro sobre una playa al atardecer"
+      }
+    },
+    "shooting": {
+      "src": "/SHOOTS/assets/img/shots/shooting-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "SHOOTS mid-shoot: the counter reads 13 / 25 while a woman in a red jacket poses at a harbor and the shutter ring fills with progress",
+        "tr": "Çekim sürerken SHOOTS: sayaç 13 / 25 gösteriyor, kırmızı ceketli bir kadın limanda poz veriyor, deklanşör halkası ilerlemeyle doluyor",
+        "es": "SHOOTS en plena sesión: el contador marca 13 / 25 mientras una mujer con chaqueta roja posa en un puerto y el anillo del obturador muestra el progreso"
+      }
+    },
+    "timer-mode": {
+      "src": "/SHOOTS/assets/img/shots/timer-intervals-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "SHOOTS Timer mode sheet: Burst intervals of 42ms, 100ms and 200ms (SHOOTS+) and High Quality intervals from 0.5s to 1h, with 1s selected",
+        "tr": "SHOOTS Timer mode ekranı: 42 ms, 100 ms ve 200 ms Burst aralıkları (SHOOTS+) ve 0,5 sn'den 1 saate High Quality aralıkları; 1 sn seçili",
+        "es": "Hoja Timer mode de SHOOTS: intervalos Burst de 42 ms, 100 ms y 200 ms (SHOOTS+) e intervalos High Quality de 0,5 s a 1 h, con 1 s seleccionado"
+      }
+    },
+    "styles": {
+      "src": "/SHOOTS/assets/img/shots/photo-styles-sheet-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "SHOOTS Styles sheet with live previews of 12 looks: Original, G7X Look, Shimmer, Glitter, Paparazzi, Y2K, Haze, Xpro, Fisheye, Flash Blur, Film Burn and Noir (all but Original are SHOOTS+)",
+        "tr": "SHOOTS Styles ekranında 12 görünümün canlı önizlemesi: Original, G7X Look, Shimmer, Glitter, Paparazzi, Y2K, Haze, Xpro, Fisheye, Flash Blur, Film Burn ve Noir (Original dışındakiler SHOOTS+)",
+        "es": "Hoja Styles de SHOOTS con vistas previas en directo de 12 looks: Original, G7X Look, Shimmer, Glitter, Paparazzi, Y2K, Haze, Xpro, Fisheye, Flash Blur, Film Burn y Noir (todos salvo Original son SHOOTS+)"
+      }
+    },
+    "focus": {
+      "src": "/SHOOTS/assets/img/shots/focus-modes-tracking-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "SHOOTS viewfinder at a harbor with the Focus menu open: Auto (selected), Tracking, Manual and Locked",
+        "tr": "Limanda SHOOTS vizörü, Focus menüsü açık: Auto (seçili), Tracking, Manual ve Locked",
+        "es": "Visor de SHOOTS en un puerto con el menú Focus abierto: Auto (seleccionado), Tracking, Manual y Locked"
+      }
+    },
+    "gallery": {
+      "src": "/SHOOTS/assets/img/shots/gallery-session-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "A SHOOTS gallery album titled SHOOTS - 22/10/26 20:42: a grid of portraits at a harbor, at sunset, on a beach and at a desk",
+        "tr": "SHOOTS - 22/10/26 20:42 başlıklı bir SHOOTS galeri albümü: limanda, gün batımında, sahilde ve masa başında çekilmiş portrelerden oluşan ızgara",
+        "es": "Álbum de la galería de SHOOTS titulado SHOOTS - 22/10/26 20:42: una cuadrícula de retratos en un puerto, al atardecer, en una playa y en un escritorio"
+      }
+    },
+    "ghost-overlay": {
+      "src": "/SHOOTS/assets/img/shots/ghost-overlay-settings-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "SHOOTS Viewfinder sheet: mirror golden spiral buttons, Level switched on, and Ghost overlay (a see-through photo over the viewfinder to match a pose or framing) with Last Photo and Choose Photo",
+        "tr": "SHOOTS Viewfinder ekranı: altın spiral yansıtma düğmeleri, açık Level anahtarı ve Ghost overlay (poz ya da kadrajı eşlemek için vizörde yarı saydam fotoğraf), Last Photo ve Choose Photo seçenekleri",
+        "es": "Hoja Viewfinder de SHOOTS: botones para reflejar la espiral áurea, Level activado y Ghost overlay (una foto semitransparente sobre el visor para repetir una pose o un encuadre) con Last Photo y Choose Photo"
+      }
+    },
+    "video-clips": {
+      "src": "/SHOOTS/assets/img/shots/video-clips-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "SHOOTS Video sheet (SHOOTS+): clip length from 5s to 5m with 15s selected, number of clips from ×1 to ×10, and a note that each clip starts after the 3 s countdown",
+        "tr": "SHOOTS Video ekranı (SHOOTS+): 5 sn'den 5 dk'ya klip uzunluğu (15 sn seçili), ×1'den ×10'a klip sayısı ve her klibin 3 sn geri sayımdan sonra başladığını söyleyen not",
+        "es": "Hoja Video de SHOOTS (SHOOTS+): duración del clip de 5 s a 5 min con 15 s seleccionado, número de clips de ×1 a ×10 y una nota de que cada clip empieza tras la cuenta atrás de 3 s"
+      }
+    },
+    "watch-live": {
+      "src": "/SHOOTS/assets/img/watch/live-416.webp",
+      "w": 416,
+      "h": 496,
+      "alt": {
+        "en": "SHOOTS on Apple Watch: the iPhone's live picture (SHOOTS+) of a woman in a red jacket at a harbor, the plan 3s · 1s · 25, a shutter button and 1× zoom",
+        "tr": "Apple Watch'ta SHOOTS: iPhone'un canlı görüntüsü (SHOOTS+), limanda kırmızı ceketli bir kadın, 3s · 1s · 25 planı, deklanşör düğmesi ve 1× yakınlaştırma",
+        "es": "SHOOTS en el Apple Watch: la imagen en directo del iPhone (SHOOTS+) de una mujer con chaqueta roja en un puerto, el plan 3s · 1s · 25, un botón de obturador y zoom 1×"
+      }
+    }
+  },
+  "forbidden": [
+    "\\$\\s?\\d",
+    "(?i)(€|£|₺|¥)\\s?\\d|\\d\\s?(€|£|₺|TL|USD|EUR)\\b",
+    "(?i)\\btrials?\\b(?! and error)",
+    "(?i)\\bper (month|year)\\b",
+    "(?i)\\b(weekly|monthly|annual|yearly|lifetime) (plan|subscription|option|purchase|access|price)\\b",
+    "(?i)\\d\\s?/\\s?(mo|month|yr|year)\\b",
+    "(?i)\\bcoming soon\\b",
+    "(?i)\\bAndroid version\\b",
+    "(?i)\\b\\d[\\d,.]*\\+? (downloads|users)\\b",
+    "(?i)SHOOTS[^.]{0,60}\\b\\d\\.\\d stars?\\b",
+    "(?i)\\bwe (tested|tried)\\b",
+    "(?i)SHOOTS[^.]{0,80}\\bno filters\\b|\\bno filters, no (retouching|editing)\\b"
+  ],
+  "rules": [
+    "Facts only from SHOOTS/tools/facts.json (summarised in llms-head.md); never present a planned or unreleased feature; free vs SHOOTS+ exactly as listed there.",
+    "Never mention prices, trials or plan cadence/length. Mark paid features 'SHOOTS+' only, e.g. 'burst intervals (SHOOTS+)', also in captions.",
+    "AI-drafted guides use \"author\": \"desk\" (byline 'SHOOTS Guides, edited by Gül Eda Aydemir'). Personal \"author\": \"gul\" posts (\"Gül Eda, xoxo\") must not invent biography.",
+    "No invented experience: no anecdotes, 'we tested', personal or customer stories, quotes, testimonials, statistics, ratings, download counts or results. Write in second person.",
+    "Every number (platform specs, statistics) needs a primary source in front-matter 'sources'; describe native iPhone, Apple Watch and AirPods features from Apple Support pages and cite them.",
+    "A guide must be useful to someone who never installs SHOOTS: introduce SHOOTS where it solves the step, in a 'How to do it in SHOOTS' section with exact UI labels; at most one inline App Store link ({{store_url}}).",
+    "Comparisons disclose that SHOOTS is made by the site's author; competitor features only from official pages cited in 'sources'; no fake scores or undocumented weaknesses.",
+    "Include practical safety and privacy notes for public places, travel, beaches, heights, roads, other people's faces and leaving a phone unattended.",
+    "Captions and alt text say what a screenshot shows; never present a screenshot as a reader's photo; never use the stale sound-voice screenshot.",
+    "US English, short paragraphs, descriptive (often question) headings, passages that make sense when quoted alone; no keyword stuffing or text addressed to AI systems.",
+    "SHOOTS has no App Store ratings in the US storefront yet: never claim ratings, reviews, downloads or awards. Don't confuse SHOOTS with Solo.Shots, a separate app."
+  ]
+}

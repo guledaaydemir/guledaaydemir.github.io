@@ -42,8 +42,8 @@ Tokens (put each on its own line, between paragraphs):
   or any guide id: quick-start, learn-tarot-card-meanings, celtic-cross, daily-tarot-card, reversed-tarot-cards,
   choose-a-tarot-spread, tarot-app-iphone. Link 2-4 other guides naturally.
 
-Screenshot keys (real game captures; the app UI in them is Turkish, so in EN/ES captions describe what the screen
-shows, no need to mention the language): intro, menu, spreads, intention, shuffle, fan, placing, rise, reveal,
+Screenshot keys (real app captures; EN and ES pages show the English UI, TR pages the Turkish UI, and the TR
+captures sometimes show different cards, so caption what the screen does rather than which card): intro, menu, spreads, intention, shuffle, fan, placing, rise, reveal,
 overview, inspect, summary, grimoire, library, library_card, daily, paywall, chamber, academy_path, academy_symbol,
 academy_correct, academy_wrong, academy_combo, academy_result, academy_find, academy_veiled, academy_region,
 academy_portal, zoom, decision, decision_b.
@@ -54,6 +54,26 @@ major_10_wheel_of_fortune, major_11_justice, major_12_hanged_man, major_13_death
 major_15_devil, major_16_tower, major_17_star, major_18_moon, major_19_sun, major_20_judgement, major_21_world,
 wands_01_ace, cups_01_ace, swords_01_ace, pentacles_01_ace, cups_14_king, pentacles_09_nine, swords_03_three,
 cups_10_ten.
+
+## Cross-app cards
+
+Other apps by the same developer can appear as cards (icon, App Store name, one line, App Store + guides
+links, optional real screenshot). Data: `_daily-guides/apps/<KEY>.json`; renderer: `_daily-guides/xapp.py`
+(`python3 -I _daily-guides/xapp.py list` prints every app and its screenshot ids). Put each token on its own
+line between paragraphs:
+
+| Token | Becomes |
+| --- | --- |
+| `[[app:KEY]]` | card: icon, name, one line, App Store + guides links |
+| `[[app:KEY\|shotId]]` | the card plus that app's real screenshot (caption = the screenshot's alt text) |
+| `[[app:KEY\|shotId\|caption]]` | the same with your own caption (plain text, no `\|` or `]`) |
+| `[[appshot:KEY\|shotId\|caption]]` | only the screenshot, with a small icon + name line |
+
+KEY = a profile name in `_daily-guides/apps/` (exact folder name: ATHA, DUMP, solora, solo.swipe …).
+Links and screenshots follow the page language (TR store link and Turkish screenshot where the profile has one).
+A guide that uses these tokens gets `"mentions"` (one MobileApplication per app) in its Article JSON-LD, and
+llms-full.txt shows each token as plain text: "(App: <name> — <one line> <App Store URL>)".
+An unknown app or screenshot id stops the build. For KARM's own screenshots keep using `[[shot:KEY|caption]]`.
 
 ## Writing rules
 - Genuinely useful tarot knowledge first; KARM is woven in where it helps (it is the "how to do it in practice").

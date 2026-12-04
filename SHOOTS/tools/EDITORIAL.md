@@ -83,13 +83,31 @@ Never hand-edit a generated `index.html`: the next build overwrites it.
 
 The download box, author box, sources and related guides are added by the template.
 
+### Cross-app cards (other apps by the same developer)
+
+Put a token on its own line (a lone token inside `<p>` loses the `<p>`). `KEY` is a profile in
+`_daily-guides/apps/<KEY>.json` (DUMP, solo.swipe, solo.shots, DIVA, ATHA…); screenshot ids are the
+`shots` keys there (`python3 -I _daily-guides/xapp.py list`).
+
+| Token | Renders |
+|---|---|
+| `[[app:DUMP]]` | Card: icon, App Store name, one line, App Store link, link to that app's guides |
+| `[[app:DUMP\|shotId]]` | The card plus one real screenshot of that app (caption = its alt text) |
+| `[[app:DUMP\|shotId\|Caption]]` | Same, with your caption |
+| `[[appshot:DUMP\|shotId\|Caption]]` | Just the screenshot figure with a small icon and name |
+
+The build expands them (`source="SHOOTS"` sets the App Store campaign) and adds the apps to the
+Article JSON-LD as `mentions`. Use at most one or two per guide, where the other app genuinely does
+the next step (e.g. DUMP after the shoot); its link is not the "one inline App Store link" above.
+Keep `{{appcard:dump}}` / `{{appcard:soloswipe}}` on existing pages; prefer `[[app:…]]` in new ones.
+
 ### Screenshots available (all real captures of the app)
 
 iPhone (`shots/`): `camera` (viewfinder with lens buttons), `palm-start-hint` (viewfinder with
 "Raise your palm to start"), `countdown`, `shooting` (13/25 mid-shoot), `start-delay`
 (Photoshoot start sheet), `timer-intervals` (Timer mode sheet), `photo-limit`, `aspect-ratios`,
 `capture-modes`, `video-clips` (clip planner), `format-48mp` (HEIF/JPEG/RAW/48 MP), `flash`,
-`sound-voice` (Sound sheet: Talk to me, announcements), `posecoach`, `photo-styles-sheet` (the
+`sound-voice` (Sound sheet; stale capture, don't use in new pages), `posecoach`, `photo-styles-sheet` (the
 12 Styles with live previews), `viewfinder-golden-spiral-g7x` (viewfinder with Golden Spiral and
 Rule of Thirds grids, G7X style chip, flash on), `focus-modes-tracking` (Focus menu: Auto,
 Tracking, Manual, Locked), `grid-styles-sheet` (Viewfinder sheet: grid styles, level),

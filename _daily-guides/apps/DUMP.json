@@ -1,0 +1,251 @@
+{
+  "key": "DUMP",
+  "name": "DUMP",
+  "store_name": {
+    "en": "DUMP: Carousel & Collage",
+    "tr": "DUMP: Carousel & Collage",
+    "es": "DUMP: Carrusel y Collage"
+  },
+  "store_id": "6798248086",
+  "enabled": true,
+  "site": "/DUMP/",
+  "guides": {
+    "en": "/DUMP/guides/",
+    "tr": "/DUMP/tr/#rehberler"
+  },
+  "new_guide_languages": [
+    "en",
+    "tr"
+  ],
+  "icon": "/DUMP/appicon-128.webp",
+  "os": "iOS",
+  "schema_category": "MultimediaApplication",
+  "tagline": {
+    "en": "Picks your best shots on your iPhone and builds a photo dump, carousel or collage, saved to Photos in order.",
+    "tr": "En iyi karelerini iPhone'unda seçer; photo dump, kaydırmalı post ya da kolaj yapıp sırasıyla kaydeder.",
+    "es": "Elige tus mejores fotos en el iPhone y crea un photo dump, carrusel o collage, guardado en Fotos en orden."
+  },
+  "facts": [
+    "DUMP/llms.txt",
+    "DUMP/faq.html",
+    "DUMP/index.html"
+  ],
+  "recipe": "_daily-guides/recipes/DUMP.md",
+  "beacon": true,
+  "philosophy": {
+    "en": "DUMP is for people who take hundreds of photos a month and post almost none, because choosing takes longer than living it. It does the boring first pass on the device (drops blurry shots and burst repeats, mixes people, places and details, keeps the order things happened) and saves your originals to a new Photos album in posting order. No account, no upload, and the free version is genuinely usable.",
+    "tr": "DUMP, ayda yüzlerce fotoğraf çekip neredeyse hiçbirini paylaşmayanlar için var: seçmek, o anı yaşamaktan uzun sürüyor. Sıkıcı ilk elemeyi cihazında yapar (bulanık kareleri ve seri çekim tekrarlarını atar, insan, mekân ve detayı karıştırır, olayların sırasını korur) ve orijinallerini paylaşım sırasıyla yeni bir Fotoğraflar albümüne kaydeder. Hesap yok, yükleme yok; ücretsiz sürüm gerçekten kullanılabilir."
+  },
+  "solves": [
+    "thousands of photos in the camera roll and nothing posted",
+    "choosing which photos go into a photo dump",
+    "keeping carousel slides in the right order when posting",
+    "Instagram lowering photo quality",
+    "making a collage or photo grid on iPhone",
+    "seamless panoramic carousels across slides",
+    "weekly, monthly and year-in-review recap posts",
+    "turning a trip into one travel dump",
+    "a blank caption box under a dump",
+    "not wanting a photo app to upload the camera roll"
+  ],
+  "seed_questions": {
+    "en": [
+      "How do I make a photo dump on Instagram?",
+      "How many photos should be in a photo dump?",
+      "How do I choose photos for a photo dump?",
+      "I have thousands of photos and never post, how do I pick the best ones?",
+      "What is a photo dump?",
+      "How do I post a carousel on Instagram in the right order?",
+      "Why does Instagram make my photos blurry?",
+      "What size should Instagram carousel photos be?",
+      "How do I make a seamless panoramic carousel on Instagram?",
+      "How do I make a collage on my iPhone?",
+      "Is there a free collage maker with no watermark?",
+      "What is the best app to make a photo dump?",
+      "How do I make a travel photo dump?",
+      "How do I make a monthly recap post on Instagram?",
+      "How do I make a year-in-review photo dump?",
+      "How do I make a photo grid for Instagram?",
+      "What should I caption my photo dump?",
+      "Is there a photo dump app that doesn't upload my photos?",
+      "How can I post on Instagram consistently without spending hours?",
+      "How do I make a birthday photo dump?",
+      "How do I turn a photo carousel into a swiping video?"
+    ],
+    "tr": [
+      "Photo dump nasıl yapılır?",
+      "Photo dump kaç fotoğraf olmalı?",
+      "Photo dump için hangi fotoğraflar seçilmeli?",
+      "Galerimde binlerce fotoğraf var, en iyilerini nasıl seçerim?",
+      "Photo dump ne demek?",
+      "Instagram kaydırmalı post nasıl yapılır?",
+      "Instagram'a fotoğrafları sırası bozulmadan nasıl yüklerim?",
+      "Instagram fotoğraflarımın kalitesini neden düşürüyor?",
+      "Instagram kaydırmalı post ölçüleri kaç piksel?",
+      "Kaydırmalı birleşik (panorama) post nasıl yapılır?",
+      "iPhone'da kolaj nasıl yapılır?",
+      "Filigransız ücretsiz kolaj uygulaması var mı?",
+      "Photo dump uygulaması önerir misin?",
+      "Tatil fotoğraflarını tek postta nasıl paylaşırım?",
+      "Yılın özeti postu nasıl hazırlanır?",
+      "Haftalık dump nasıl hazırlanır?",
+      "Photo dump için açıklama önerileri neler?",
+      "Doğum günü photo dump fikirleri neler?",
+      "Fotoğraflarımı internete yüklemeyen bir photo dump uygulaması var mı?",
+      "Instagram'da düzenli paylaşım yapmak için ne yapmalıyım?"
+    ]
+  },
+  "companions": [
+    {
+      "app": "solo.swipe",
+      "angle": "clean the camera roll first in short Solo.Swipe sessions (swipe to delete or keep, free iPhone storage), then let DUMP build the dump from what is left"
+    },
+    {
+      "app": "SHOOTS",
+      "angle": "take the photos for the dump hands-free: SHOOTS' self-timer and interval camera for solo outfit, travel and group shots, then DUMP picks and orders them"
+    },
+    {
+      "app": "solo.shots",
+      "angle": "progress photos lined up in Solo.Shots make a then-and-now carousel or a monthly progress dump"
+    },
+    {
+      "app": "solora",
+      "angle": "for creators: a Creator role in Solora with a weekly posting target and a batch day, so the dump actually gets posted"
+    }
+  ],
+  "shots": {
+    "preview": {
+      "src": "/DUMP/shots/carousel-preview-in-order-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "DUMP Preview of a 10-slide Weekend Dump (a pool photo with a flamingo float), labelled Original quality · Saved in this order, with Save to Photos and Generate Caption buttons",
+        "tr": "DUMP'ta 10 karelik bir hafta sonu dump'ının önizlemesi (İngilizce arayüz): flamingo şişmeli bir havuz fotoğrafı, orijinal kalite ve bu sırayla kaydedilir notu, Fotoğraflar'a Kaydet ve Başlık Oluştur düğmeleri",
+        "es": "Vista previa «Preview» de DUMP de un «Weekend Dump» de 10 diapositivas (una foto de una piscina con un flotador de flamenco), con las etiquetas «Original quality · Saved in this order» y los botones «Save to Photos» y «Generate Caption»"
+      }
+    },
+    "random": {
+      "src": "/DUMP/shots/random-dump-setup-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "DUMP Random Dump sheet in three steps: where from (Favorites, Album or Random), what to include (Photos & Videos, Photos Only, Videos Only) and how many (10 items), with a Dump It button",
+        "tr": "DUMP'ın Rastgele Dump ekranı (İngilizce arayüz) üç adımda: fotoğrafların nereden geleceği (Favoriler, Albüm ya da Rastgele), neler olacağı (fotoğraf ve video) ve kaç öğe olacağı (10), altta Dump It düğmesi",
+        "es": "Hoja «Random Dump» de DUMP en tres pasos: de dónde («Favorites», «Album» o «Random»), qué incluir («Photos & Videos», «Photos Only», «Videos Only») y cuántos (10 elementos), con un botón «Dump It»"
+      }
+    },
+    "editor": {
+      "src": "/DUMP/shots/swipe-carousel-editor-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "DUMP Swipe Carousel editor for a 10-slide Weekend Dump: the first slide large, a strip of thumbnails and Replace, Random, Fill, Reorder, Remove and Add tools",
+        "tr": "DUMP Swipe Carousel düzenleyicisi (İngilizce arayüz), 10 karelik bir hafta sonu dump'ı: büyük ilk kare, küçük resim şeridi ve değiştir, rastgele, doldur, sırala, kaldır, ekle araçları",
+        "es": "Editor «Swipe Carousel» de DUMP para un «Weekend Dump» de 10 diapositivas: la primera diapositiva en grande, una tira de miniaturas y las herramientas «Replace», «Random», «Fill», «Reorder», «Remove» y «Add»"
+      }
+    },
+    "grid": {
+      "src": "/DUMP/shots/grid-filled-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "DUMP collage page with a four-photo grid (clouds over the sea, two waterfalls and a sunset), Background, Layers, Ratio and Slides tools and a Dump It button",
+        "tr": "DUMP'ta dört fotoğraflı ızgara kolaj sayfası (İngilizce arayüz): deniz üstünde bulutlar, iki şelale ve gün batımı; Arka plan, Katmanlar, Oran, Slaytlar araçları ve Dump It düğmesi",
+        "es": "Página de collage de DUMP con una cuadrícula de cuatro fotos (nubes sobre el mar, dos cascadas y una puesta de sol), las herramientas «Background», «Layers», «Ratio» y «Slides» y un botón «Dump It»"
+      }
+    },
+    "grid-layouts": {
+      "src": "/DUMP/shots/grid-layouts-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "DUMP Grids picker with Edge-to-Edge and Spaced tabs and 28 collage layouts",
+        "tr": "DUMP ızgara seçicisi (İngilizce arayüz): Kenardan kenara ve Aralıklı sekmeleri ile 28 kolaj düzeni",
+        "es": "Selector «Grids» de DUMP con las pestañas «Edge-to-Edge» y «Spaced» y 28 diseños de collage"
+      }
+    },
+    "template": {
+      "src": "/DUMP/shots/template-dump-it-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "First slide of a three-slide DUMP template: a flower photo on a blue handwriting background that runs on into the next slide, with a Dump It button",
+        "tr": "DUMP'ta üç slaytlık bir şablonun ilk slaytı (İngilizce arayüz): el yazısı desenli mavi arka planda bir çiçek fotoğrafı, arka plan sonraki slayta devam ediyor; altta Dump It düğmesi",
+        "es": "Primera diapositiva de una plantilla de DUMP de tres diapositivas: una foto de una flor sobre un fondo azul con escritura a mano que continúa en la diapositiva siguiente, con un botón «Dump It»"
+      }
+    },
+    "collage-preview": {
+      "src": "/DUMP/shots/canvas-preview-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "DUMP Preview of a three-slide collage dump: a flower photo on a blue handwriting background, labelled Saved as newly rendered images · In this order, with Save to Photos",
+        "tr": "DUMP'ta üç slaytlık bir kolaj dump'ının önizlemesi (İngilizce arayüz): el yazısı desenli mavi arka planda çiçek fotoğrafı, yeni görseller olarak bu sırayla kaydedilir notu ve Fotoğraflar'a Kaydet düğmesi",
+        "es": "Vista previa «Preview» de DUMP de un collage de tres diapositivas: una foto de una flor sobre un fondo azul con escritura a mano, con las etiquetas «Saved as newly rendered images · In this order» y «Save to Photos»"
+      }
+    },
+    "caption": {
+      "src": "/DUMP/shots/caption-generator-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "DUMP Caption Generator with six styles (Soft Dump, Funny Dump, Travel Dump, Monthly Recap, Influencer, Minimal) showing the Travel Dump line passport full, camera roll fuller",
+        "tr": "DUMP Başlık Oluşturucu (İngilizce arayüz): altı stil (Soft, Funny, Travel, Monthly Recap, Influencer, Minimal) ve Travel Dump satırı passport full, camera roll fuller",
+        "es": "«Caption Generator» de DUMP con seis estilos («Soft Dump», «Funny Dump», «Travel Dump», «Monthly Recap», «Influencer», «Minimal») que muestra la línea de «Travel Dump» «passport full, camera roll fuller»"
+      }
+    },
+    "stickers": {
+      "src": "/DUMP/shots/stickers-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "DUMP Stickers library on the Writings category, with handwritten stickers such as Dear Diary, forever and PHOTO DUMP, below a four-photo grid",
+        "tr": "DUMP çıkartma kütüphanesi (İngilizce arayüz) Writings kategorisinde: Dear Diary, forever ve PHOTO DUMP gibi el yazısı çıkartmalar, üstte dört fotoğraflı ızgara",
+        "es": "Biblioteca «Stickers» de DUMP en la categoría «Writings», con stickers escritos a mano como «Dear Diary», «forever» y «PHOTO DUMP», debajo de una cuadrícula de cuatro fotos"
+      }
+    },
+    "frames": {
+      "src": "/DUMP/shots/frames-polaroids-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "DUMP Frames sheet on the Multiple Polaroids category, below a three-slide collage with a flower photo",
+        "tr": "DUMP çerçeve paneli (İngilizce arayüz) Multiple Polaroids kategorisinde, üstte çiçek fotoğraflı üç slaytlık kolaj",
+        "es": "Hoja «Frames» de DUMP en la categoría «Multiple Polaroids», debajo de un collage de tres diapositivas con una foto de una flor"
+      }
+    },
+    "sticker-edit": {
+      "src": "/DUMP/shots/canvas-sticker-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "DUMP four-photo grid collage with a handwritten PHOTO DUMP sticker selected and Style, Position, Lock and Duplicate tools",
+        "tr": "DUMP'ta dört fotoğraflı ızgara kolaj (İngilizce arayüz), seçili el yazısı PHOTO DUMP çıkartması ve Stil, Konum, Kilit, Çoğalt araçları",
+        "es": "Collage de DUMP con una cuadrícula de cuatro fotos y un sticker escrito a mano «PHOTO DUMP» seleccionado, con las herramientas «Style», «Position», «Lock» y «Duplicate»"
+      }
+    }
+  },
+  "forbidden": [
+    "(?i)\\bDUMP Premium (costs?|is|for) [$€£₺0-9]",
+    "(?i)[$€£₺]\\s?\\d+([.,]\\d+)?\\s*(/|per|a)\\s*(week|year|month)\\b[^.]{0,40}\\b(DUMP|Premium)\\b",
+    "(?i)\\b(auto[- ]?posts?|posts? (it |them |your dump )?(directly|automatically) (to|on) Instagram)\\b",
+    "(?i)\\b(recogni[sz]es|identifies) (faces|people|your friends)\\b",
+    "\\bDUMP (for|on) (Android|the web|Windows|Mac)\\b",
+    "(?i)\\bAI[- ](powered|generated) (captions?|picks?|dumps?)\\b",
+    "\\bDUMP(’s|'s)? (Caption Generator )?(uses|is) AI\\b",
+    "(?i)\\bunlimited (free )?(projects|items)\\b[^.]{0,30}\\bfree\\b",
+    "(?i)\\buploads? your (photos|camera roll)\\b[^.]{0,20}\\b(to )?(DUMP|our server)"
+  ],
+  "rules": [
+    "App facts only from DUMP/llms.txt (checked against DUMP 3.0.1) and the DUMP FAQ; do not describe features that are not listed there.",
+    "Never state a DUMP Premium price; write 'see the current price on the App Store'. Free: Random Dump, Smart Dump and the Sunday draft build up to 10 items, up to 3 saved projects, no ads, no watermark. Premium (weekly or yearly): 20 items, unlimited projects, all templates, Caption Generator, swipe-video export (10-30 s).",
+    "Caption Generator is Premium: hand-written lines in 6 moods, not AI, does not read photos. Quote only caption lines visible in the app screenshot or already on the site.",
+    "DUMP never posts to Instagram: it saves the dump to a new Photos album in posting order and the user posts it. It never uploads photos, never asks for device location and never identifies faces (it only counts them).",
+    "iPhone and iPad only, iOS/iPadOS 18.6+; no Android, web or Mac version. Not in 3.0.1: a 3:4 canvas preset, saving your own templates.",
+    "Instagram facts (2-20 slides, 4:5 1080x1350, 3:4 1080x1440, quality, editing after posting) need a dated, linked source in the Sources list.",
+    "Photos in covers and examples come only from DUMP/tools/covers/photos/ or DUMP/assets/halloween/ (the developer's own, credited @solo.stasera); no stock or AI images presented as real.",
+    "Comparisons: dated, sourced, disclose that DUMP's developer wrote them, no ranking or 'best' claim for DUMP.",
+    "Turkish guides are written natively and use the app's Turkish UI names: Akıllı Dump, Rastgele Dump, Haftan, Kolaj Sayfası, Başlık Oluşturucu, Kesme Çıkartma, Tarih Damgası.",
+    "Every guide ends with the .signoff block signed '— Gül Eda, @solo.stasera'."
+  ]
+}

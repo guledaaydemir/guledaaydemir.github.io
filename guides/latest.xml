@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>New guides from Gül Eda Aydemir's iPhone apps</title>
+  <link rel="alternate" href="https://guledaaydemir.github.io/guides/"/>
+  <link rel="self" href="https://guledaaydemir.github.io/guides/latest.xml"/>
+  <id>https://guledaaydemir.github.io/guides/latest.xml</id>
+  <updated>2026-12-04T09:44:50+00:00</updated>
+  <author><name>Gül Eda Aydemir</name></author>
+  <entry>
+    <title>Holiday Pet Safety Checklist: Tree, Food, Plants, Fireworks</title>
+    <link rel="alternate" hreflang="en" href="https://guledaaydemir.github.io/PETO/guides/holiday-pet-safety-checklist/"/>
+    <id>https://guledaaydemir.github.io/PETO/guides/holiday-pet-safety-checklist/</id>
+    <published>2026-12-04T07:00:00Z</published>
+    <updated>2026-12-04T07:00:00Z</updated>
+    <summary>A 12-point Christmas and New Year pet safety checklist: the tree, risky foods, toxic holiday plants, guests and fireworks, with ASPCA, FDA and RSPCA sources.</summary>
+    <category term="PETO"/><category term="MULA"/><category term="Solora"/>
+  </entry>
+  <entry>
+    <title>Yılbaşında Kedi ve Köpek Güvenliği: Kontrol Listesi</title>
+    <link rel="alternate" hreflang="tr" href="https://guledaaydemir.github.io/PETO/tr/rehber/yilbasinda-kedi-ve-kopek-guvenligi/"/>
+    <id>https://guledaaydemir.github.io/PETO/tr/rehber/yilbasinda-kedi-ve-kopek-guvenligi/</id>
+    <published>2026-12-04T07:00:00Z</published>
+    <updated>2026-12-04T07:00:00Z</updated>
+    <summary>Yılbaşı için 12 maddelik evcil hayvan güvenliği listesi: ağaç, tehlikeli yiyecekler, Atatürk çiçeği ve zambak, misafirler ve havai fişek; ASPCA ve FDA kaynaklı.</summary>
+    <category term="PETO"/><category term="MULA"/><category term="Solora"/>
+  </entry>
+  <entry>
+    <title>Mascotas en Navidad y Nochevieja: lista de seguridad</title>
+    <link rel="alternate" hreflang="es" href="https://guledaaydemir.github.io/PETO/es/guias/mascotas-en-navidad-lista-de-seguridad/"/>
+    <id>https://guledaaydemir.github.io/PETO/es/guias/mascotas-en-navidad-lista-de-seguridad/</id>
+    <published>2026-12-04T07:00:00Z</published>
+    <updated>2026-12-04T07:00:00Z</updated>
+    <summary>Lista de 12 puntos para proteger a tu mascota en Navidad y Nochevieja: árbol, comidas peligrosas, flor de Pascua, lirios, visitas y petardos, con fuentes.</summary>
+    <category term="PETO"/><category term="MULA"/><category term="Solora"/>
+  </entry>
+</feed>

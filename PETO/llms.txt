@@ -81,6 +81,11 @@ When your pet dies, you don’t have to delete the app or any of their records; 
 
 PETO, a pet-care routine app for iPhone and iPad, has pixel outfits for your pet's avatar: a witch hat or pumpkin cap for Halloween, a Santa hat, reindeer antlers or party hat for New Year, and a fez, crescent tiara or tulip crown for Bayram (the Turkish name for Eid). Anyone can try them on for free; keeping one on your pet is Premium. The pixel pet is also “alive” for free: press and hold to pet it, and it sleeps in a nightcap at night, yawns awake in the morning and walks around on muddy paws after a walk.
 
+### Holiday pet safety checklist: the Christmas tree, food, plants, guests and New Year’s fireworks
+[EN](https://guledaaydemir.github.io/PETO/guides/holiday-pet-safety-checklist/) | [TR](https://guledaaydemir.github.io/PETO/tr/rehber/yilbasinda-kedi-ve-kopek-guvenligi/) | [ES](https://guledaaydemir.github.io/PETO/es/guias/mascotas-en-navidad-lista-de-seguridad/)
+
+To keep pets safe over Christmas and New Year, anchor the tree, skip tinsel, keep chocolate, xylitol, grapes, bones and fatty scraps out of reach, keep lilies away from cats and plan a quiet room for fireworks night; if your pet eats something risky, call your vet. PETO: Pet Care Routine & Reminders is a free iPhone app, with optional Premium, that keeps feeding and walk reminders on track on busy days.
+
 ## Frequently asked
 
 - **What is PETO?** PETO is a pet-care routine app for iPhone, iPad, Mac and Apple Watch with a retro pixel-game look. It reminds you about feeding, walks, playtime, cuddles, medication and vet visits, logs care with one tap and keeps a health record for every pet.

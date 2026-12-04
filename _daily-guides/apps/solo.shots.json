@@ -1,0 +1,249 @@
+{
+  "key": "solo.shots",
+  "name": "Solo.Shots",
+  "store_name": {
+    "en": "Solo.Shots: Daily Timelapse",
+    "tr": "Solo.Shots: Daily Timelapse",
+    "es": "Solo.Shots: Timelapse diario"
+  },
+  "store_id": "6762450478",
+  "enabled": true,
+  "site": "/solo.shots/",
+  "guides": {
+    "en": "/solo.shots/guides/",
+    "tr": "/solo.shots/tr/#rehberler"
+  },
+  "new_guide_languages": [
+    "en",
+    "tr"
+  ],
+  "icon": "/solo.shots/appicon-128.webp",
+  "os": "iOS",
+  "schema_category": "MultimediaApplication",
+  "tagline": {
+    "en": "Progress photos that line up: a see-through ghost of an earlier shot, reminders, and a timelapse at the end.",
+    "tr": "Hizalı ilerleme fotoğrafları: önceki karenin yarı saydam hayaleti, hatırlatıcılar ve sonunda bir timelapse.",
+    "es": "Fotos de progreso alineadas con una guía fantasma, convertidas en un timelapse en tu iPhone."
+  },
+  "facts": [
+    "solo.shots/llms.txt",
+    "solo.shots/index.html",
+    "solo.shots/privacy-policy.html",
+    "solo.shots/support.html"
+  ],
+  "recipe": "_daily-guides/recipes/solo.shots.md",
+  "beacon": true,
+  "philosophy": {
+    "en": "Slow changes are invisible day to day, and progress photos only show them if every frame is taken from the same spot, height and angle. Solo.Shots helps you get each photo right while you shoot, with a see-through ghost of an earlier photo and a level that matches its tilt, reminds you on your own daily, weekly or monthly rhythm, and turns the series into something you can watch: a timelapse, a poster or a Day 1 vs today card.",
+    "tr": "Yavaş değişimler gün gün fark edilmez; ilerleme fotoğrafları ancak her kare aynı yerden, aynı yükseklikten ve aynı açıdan çekilirse onları gösterir. Solo.Shots her fotoğrafı çekerken doğru yakalamana yardım eder: önceki bir karenin yarı saydam hayaleti ve onun eğimine uyan bir su terazisiyle. Seni kendi günlük, haftalık ya da aylık ritminde hatırlatır ve seriyi izlenecek bir şeye dönüştürür: bir timelapse, bir poster ya da 1. gün ve bugün kartı."
+  },
+  "solves": [
+    "progress photos that never line up from week to week",
+    "not seeing fitness progress when the scale doesn't move",
+    "taking weekly pregnancy bump photos alone",
+    "turning a year of baby photos into one short video",
+    "documenting beard, hair, plant or renovation progress",
+    "forgetting to take the daily, weekly or monthly photo",
+    "making a timelapse from photos taken days or years apart",
+    "building a growing-up timelapse of a child or pet from photos already in the library",
+    "comparing Day 1 with today side by side",
+    "printing a progress poster for a wall or nursery"
+  ],
+  "seed_questions": {
+    "en": [
+      "how to take progress photos that line up",
+      "why do my progress photos look different every time",
+      "how often should I take progress photos",
+      "how to take weekly bump photos by myself",
+      "how to make a timelapse from photos on iPhone",
+      "how to make a baby's first year video from photos",
+      "how to make a beard growth timelapse",
+      "app that reminds me to take a photo every day",
+      "how to see fitness progress if the scale isn't moving",
+      "how to take a photo a day and turn it into a video",
+      "how to make a video of my dog growing up from old photos",
+      "how to track hair growth with photos",
+      "how to make a plant growth timelapse with my phone",
+      "how to take consistent before and after photos at home",
+      "best distance and angle for progress photos",
+      "how to make a growing up video of my child from my camera roll",
+      "how to make a progress photo poster for the nursery",
+      "how to document a home renovation with photos",
+      "how to line up a photo with a previous one on iPhone",
+      "how to compare day 1 and today photos side by side"
+    ],
+    "tr": [
+      "ilerleme fotoğrafı nasıl çekilir",
+      "spora başladım ama değişimi göremiyorum",
+      "ilerleme fotoğrafları neden hep farklı çıkıyor",
+      "hamilelikte haftalık karın fotoğrafı nasıl çekilir",
+      "hamilelik fotoğraflarını tek başıma nasıl çekerim",
+      "iPhone'da fotoğraflardan timelapse nasıl yapılır",
+      "bebeğimin ilk yılını videoya nasıl dönüştürürüm",
+      "her gün bir fotoğraf çekip video yapmak",
+      "sakal uzatma sürecini nasıl kaydederim",
+      "saç uzamasını fotoğrafla nasıl takip ederim",
+      "kedimin büyüme videosunu eski fotoğraflardan yapabilir miyim",
+      "bitkinin büyümesini nasıl timelapse yaparım",
+      "önce sonra fotoğrafı aynı açıdan nasıl çekilir",
+      "her gün fotoğraf çekmeyi hatırlatan uygulama",
+      "kilo verme sürecini fotoğrafla takip etmek",
+      "ilerleme fotoğrafı ne sıklıkla çekilmeli",
+      "çocuğumun büyüme videosu nasıl yapılır",
+      "ev tadilatını fotoğraflarla belgelemek",
+      "önceki fotoğrafla aynı kadrajı nasıl yakalarım",
+      "ilk gün ve bugünkü fotoğrafı yan yana koymak"
+    ]
+  },
+  "companions": [
+    {
+      "app": "SHOOTS",
+      "angle": "for full-body progress or bump photos alone: SHOOTS starts hands-free (raise your palm, say \"Cheese\" or use a remote) and keeps shooting on an interval, while Solo.Shots keeps the weekly frame lined up with a ghost and turns it into a timelapse"
+    },
+    {
+      "app": "solora",
+      "angle": "make the photo a habit that survives busy weeks: put the weekly progress photo under a Health, Parent or Creator role in Solora, next to the workouts or appointments it belongs with, and check it in the Weekly Review"
+    },
+    {
+      "app": "solo.swipe",
+      "angle": "keep the camera roll from drowning in retakes and mirror selfies: one Solo.Swipe session clears the extra takes, while the one aligned photo per week lives in a Solo.Shots project"
+    },
+    {
+      "app": "PETO",
+      "angle": "pets growing up: Solo.Shots can build a timelapse of your cat or dog from photos already in your library, and PETO keeps the daily care routine (feeding, walks, vet visits) on track"
+    },
+    {
+      "app": "MULA",
+      "angle": "plant progress: a weekly aligned photo of the same plant in Solo.Shots, with MULA's soil-check watering reminders and seasonal care plan keeping it growing"
+    }
+  ],
+  "shots": {
+    "library-timelapse": {
+      "src": "/solo.shots/img/library-timelapse-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "Solo.Shots screen “Your Timelapse Is Already in Your Photos” with three choices, Me (from your selfies), Someone Else (a child, partner or friend) and My Pet (a cat or dog), the note “Photos are analyzed on this iPhone and never uploaded” and a Find Photos button.",
+        "tr": "Solo.Shots'ın “Your Timelapse Is Already in Your Photos” ekranı (İngilizce arayüz): Ben (selfie'lerinden), Başka Biri (çocuk, partner ya da arkadaş) ve Evcil Hayvanım (kedi ya da köpek) seçenekleri, fotoğrafların bu iPhone'da incelendiği ve yüklenmediği notu ve Find Photos düğmesi.",
+        "es": "Pantalla de Solo.Shots «Your Timelapse Is Already in Your Photos» con tres opciones, «Me» (de tus selfis), «Someone Else» (un niño, pareja o amigo) y «My Pet» (un gato o perro), la nota «Photos are analyzed on this iPhone and never uploaded» y un botón «Find Photos»."
+      }
+    },
+    "camera-overlay": {
+      "src": "/solo.shots/img/camera-overlay-guide-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "Solo.Shots camera overlay panel at photo 12/90: Photo Ghost and Overlay Guide switches, guide shapes (circle, square, dot, face, body outline), opacity at 50%, Move & Resize, Reset Position and Save for Project.",
+        "tr": "Solo.Shots kamera katman paneli, 12/90. fotoğrafta (İngilizce arayüz): Fotoğraf Hayaleti ve kılavuz anahtarları, daire, kare, nokta, yüz ve vücut silueti şekilleri, yüzde 50 opaklık, Taşı ve Boyutlandır, Konumu Sıfırla ve Proje İçin Kaydet.",
+        "es": "Panel de superposición de la cámara de Solo.Shots en la foto 12/90: interruptores «Photo Ghost» y «Overlay Guide», formas de guía (círculo, cuadrado, punto, rostro, silueta del cuerpo), opacidad al 50 %, «Move & Resize», «Reset Position» y «Save for Project»."
+      }
+    },
+    "camera-tips": {
+      "src": "/solo.shots/img/camera-tips-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "Solo.Shots “Welcome to the Camera” tips: Move & Scale Overlay (drag and pinch the ghost), Pro Controls (tap to focus, drag up or down for exposure) and Overlay Settings, with a “Got it, let's shoot!” button.",
+        "tr": "Solo.Shots “Welcome to the Camera” ipuçları (İngilizce arayüz): hayalet katmanı sürükleyip kıstırarak taşı ve boyutlandır, odaklamak için dokun, pozlama için yukarı aşağı sürükle, katman şeklini ve opaklığını değiştir; altta “Got it, let's shoot!” düğmesi.",
+        "es": "Consejos «Welcome to the Camera» de Solo.Shots: «Move & Scale Overlay» (arrastra y pellizca el fantasma), «Pro Controls» (toca para enfocar, arrastra hacia arriba o abajo para la exposición) y «Overlay Settings», con un botón «Got it, let's shoot!»."
+      }
+    },
+    "reminder": {
+      "src": "/solo.shots/img/project-reminder-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "Solo.Shots Fitness Journey project (12 of 90 photos, daily) with the Notifications sheet open: Reminder on, Reminder Time 9:00 AM and “You'll be reminded daily at this time.”",
+        "tr": "Solo.Shots'ta Fitness Journey projesi (90 fotoğraftan 12'si, günlük) ve açık Bildirimler paneli (İngilizce arayüz): anımsatıcı açık, saat 09:00, her gün bu saatte hatırlatılacağı notu.",
+        "es": "Proyecto «Fitness Journey» de Solo.Shots (12 de 90 fotos, diario) con la hoja «Notifications» abierta: «Reminder» activado, «Reminder Time» 9:00 AM y «You'll be reminded daily at this time.»"
+      }
+    },
+    "home-streak": {
+      "src": "/solo.shots/img/home-streak-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "Solo.Shots Home screen: a banner saying the “Fitness Journey” streak needs attention, with a Capture button, above a Fitness Journey project card at 13% (12/90 photos, Daily).",
+        "tr": "Solo.Shots ana ekranı (İngilizce arayüz): “Fitness Journey” serisinin ilgi beklediğini söyleyen bir uyarı ve Capture düğmesi; altında yüzde 13'teki (12/90 fotoğraf, günlük) proje kartı.",
+        "es": "Pantalla de inicio de Solo.Shots: un aviso que dice que la racha de «Fitness Journey» necesita atención, con un botón «Capture», sobre la tarjeta del proyecto «Fitness Journey» al 13 % (12/90 fotos, «Daily»)."
+      }
+    },
+    "calendar": {
+      "src": "/solo.shots/img/calendar-consistency-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "Solo.Shots Fitness Journey project in Calendar view: 12 of 90 photos, daily, started Sep 23, 2026, with October 1 to 5 marked as days a photo was taken.",
+        "tr": "Solo.Shots'ta Fitness Journey projesinin takvim görünümü (İngilizce arayüz): 90 fotoğraftan 12'si, günlük, 23 Eylül 2026'da başlamış; Ekim'in 1-5. günleri fotoğraf çekilen günler olarak işaretli.",
+        "es": "Proyecto «Fitness Journey» de Solo.Shots en la vista «Calendar»: 12 de 90 fotos, diario, iniciado el 23 de septiembre de 2026, con el 1 al 5 de octubre marcados como días en que se tomó una foto."
+      }
+    },
+    "timelapse-editor": {
+      "src": "/solo.shots/img/timelapse-editor-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "Solo.Shots Edit Video screen: a Day 1 preview, a timeline of 12 frames, ratio choices 9:16 Portrait, 1:1 Square and 16:9 Landscape, tabs for Speed, Frame, Date and Quality, and a Generate Video button.",
+        "tr": "Solo.Shots Videoyu Düzenle ekranı (İngilizce arayüz): 1. gün önizlemesi, 12 karelik zaman çizelgesi, 9:16 dikey, 1:1 kare ve 16:9 yatay oran seçenekleri, Hız, Çerçeve, Tarih ve Kalite sekmeleri ve Video Oluştur düğmesi.",
+        "es": "Pantalla «Edit Video» de Solo.Shots: una vista previa del «Day 1», una línea de tiempo de 12 fotogramas, opciones de proporción «9:16 Portrait», «1:1 Square» y «16:9 Landscape», pestañas «Speed», «Frame», «Date» y «Quality» y un botón «Generate Video»."
+      }
+    },
+    "timelapse-speed": {
+      "src": "/solo.shots/img/timelapse-speed-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "Solo.Shots Edit Video screen on the Speed tab: 0.25 s per photo (about 4 fps, a 0:03 video) on a slider from 0.1 s Fast to 1.0 s Slow.",
+        "tr": "Solo.Shots Videoyu Düzenle ekranında Hız sekmesi (İngilizce arayüz): fotoğraf başına 0,25 saniye (yaklaşık 4 kare/sn, 0:03'lük video); kaydırıcı 0,1 sn hızlıdan 1,0 sn yavaşa.",
+        "es": "Pantalla «Edit Video» de Solo.Shots en la pestaña «Speed»: 0,25 s por foto (unos 4 fps, un video de 0:03) en un control deslizante de 0.1 s «Fast» a 1.0 s «Slow»."
+      }
+    },
+    "poster": {
+      "src": "/solo.shots/img/poster-mosaic-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "Solo.Shots Poster screen: a Fitness Journey Mosaic poster of 12 daily frames (Sep 24 to Oct 5, 2026), Mosaic, Colors and Timeline styles, 1:1 Instagram, 4:5 Print 8×10 and 2:3 Print 12×18 sizes, and a Share Poster button.",
+        "tr": "Solo.Shots Poster ekranı (İngilizce arayüz): 12 günlük kareden oluşan Fitness Journey Mozaik posteri (24 Eylül - 5 Ekim 2026), Mozaik, Renkler ve Zaman Çizgisi stilleri, 1:1 Instagram, 4:5 (8×10 baskı) ve 2:3 (12×18 baskı) boyutları ve Paylaş düğmesi.",
+        "es": "Pantalla «Poster» de Solo.Shots: un póster «Fitness Journey Mosaic» de 12 fotogramas diarios (del 24 de septiembre al 5 de octubre de 2026), estilos «Mosaic», «Colors» y «Timeline», tamaños «1:1 Instagram», «4:5 Print 8×10» y «2:3 Print 12×18», y un botón «Share Poster»."
+      }
+    },
+    "dna-card": {
+      "src": "/solo.shots/img/dna-card-600.webp",
+      "w": 600,
+      "h": 1304,
+      "alt": {
+        "en": "Solo.Shots DNA Card: Day 1 and Day 12 photos side by side, counters for streak, 12 photos and 22 days, a 30-day consistency chart at 40% and a Share button.",
+        "tr": "Solo.Shots DNA Kartı (İngilizce arayüz): 1. gün ve 12. gün fotoğrafları yan yana, seri, 12 fotoğraf ve 22 gün sayaçları, yüzde 40'lık 30 günlük istikrar grafiği ve Paylaş düğmesi.",
+        "es": "«DNA Card» de Solo.Shots: fotos del día 1 y del día 12 lado a lado, contadores de racha, 12 fotos y 22 días, un gráfico de constancia de 30 días al 40 % y un botón «Share»."
+      }
+    }
+  },
+  "forbidden": [
+    "(?i)Solo\\.?Shots(?!\\s*Premium)[^.!?\\n]{0,80}\\b(?:no ads|ad[- ]free|without ads|no tracking|no analytics|collects no data|data not collected)\\b",
+    "(?i)\\b(?:no ads|ad[- ]free|no tracking|no analytics)\\b[^.!?\\n]{0,40}\\bSolo\\.?Shots(?!\\s*Premium)",
+    "(?i)Solo\\.?Shots(?!\\s*Premium)[^.!?\\n]{0,80}(?:reklamsız|reklam (?:yok|göstermez|içermez)|takip etmez|veri toplamaz|hiçbir veri)",
+    "(?i)\\b(?:100\\s?%|completely|totally|fully) private\\b",
+    "(?i)%\\s?100 gizli",
+    "(?i)\\bnothing (?:ever )?leaves your (?:phone|iphone|device)\\b",
+    "(?i)\\bSolo\\.?Shots (?:estimates|measures|calculates|tracks|analy[sz]es) (?:your )?(?:body[- ]?fat|weight|muscle|BMI|due date|pregnancy)",
+    "(?i)\\bSolo\\.?Shots (?:automatically )?(?:re-?)?aligns? (?:your |the )?(?:project )?(?:photos|shots) (?:after|afterwards|later)",
+    "(?i)\\bSolo\\.?Shots (?:has|offers|includes) a before[/ -]after slider",
+    "(?i)\\bSolo\\.?Shots(?: Premium)? (?:costs|is|for) [$€£₺]\\s?\\d",
+    "(?i)Solo\\.?Shots[^.!?\\n]{0,60}\\b(?:free trial|\\d+[- ]day trial|lifetime (?:plan|purchase|unlock)|yearly plan|annual plan)\\b",
+    "(?i)Solo\\.?Shots[^.!?\\n]{0,60}\\b\\d[\\d,.]*\\s?\\+?\\s?(?:users|downloads|ratings|reviews)\\b",
+    "(?i)\\bSolo\\.?Shots is (?:the best|the #1|number one)\\b"
+  ],
+  "rules": [
+    "Facts only from solo.shots/llms.txt (checked against version 3.0; privacy section updated for 3.2) and the home, privacy and support pages. Write Solo.Shots. It is not related to SOLOSHOT robotic cameras.",
+    "Free with Google AdMob ads: first project free, up to 3 more each unlocked by a short ad, up to 100 photos per project, 1080p export after a short ad, 4K once (unlocked by an ad), SOLO.SHOTS watermark on exports. Premium is a monthly auto-renewing subscription, the only plan listed (no yearly or lifetime plan is documented): unlimited projects and photos, 4K every time, no ads, watermark can be switched off, iCloud Backup & Sync, importing photos, RAW (DNG), saving library timelapses. Never quote a price; link the App Store.",
+    "Privacy: no account, no developer servers; since 3.2 anonymous usage statistics go to Google Analytics for Firebase (never photos, project names or personal details); the free version's AdMob ads use App Tracking Transparency and the App Store label lists data used to track you. Never write that Solo.Shots has no ads, no tracking, no analytics or collects no data. Photos stay on the device, or in the user's own private iCloud with Premium backup.",
+    "Project photos are lined up while shooting (Photo Ghost of the first, latest, any chosen or a library photo; shape guides; a level matching the reference photo's tilt), not auto-aligned afterwards. Automatic eye alignment exists only in the library timelapse.",
+    "Library timelapse (3.0): Me, Someone Else or My Pet (cat or dog); one clear photo per day, week or month depending on how many years the library covers (up to 180 periods); skips screenshots, videos, tiny faces and strong side profiles; on device with Apple Vision; preview free, saving as a project needs Premium.",
+    "Video: 1080p or 4K; 9:16, 1:1 or 16:9; 0.1 to 1 s per photo (default 0.25 s); Date, Day N or Week N stamps count from the project's first photo, not from a pregnancy week. Reminders: daily, on Mondays (weekly) or on the 1st (monthly). Milestones at 25, 50, 75 and 100 photos. Lenses 0.5x/1x/2x where available, timer 3/5/10 s, AE/AF lock, grid.",
+    "Not a pregnancy tracker, fitness analyser or medical tool: no due dates, no body-fat or weight analysis, no before/after slider. Pregnancy, baby, fitness and hair topics need 'not medical advice' wording and reputable cited sources (NHS, Cleveland Clinic…) with the date checked.",
+    "Requirements: iPhone and iPad with iOS/iPadOS 17.6 or later; 9 languages (English, Turkish, Spanish, German, French, Italian, Russian, Japanese, Arabic).",
+    "When recommending it, say 'I make Solo.Shots'. Comparisons: disclose that, use competitor facts from their App Store pages checked today with the date, and write 'not listed' for unknowns.",
+    "All screenshots show the English interface with sample circle images; in Turkish captions add '(İngilizce arayüz)'. The app UI itself is fully Turkish on Turkish devices; the App Store description is English. Turkish UI terms: Fotoğraf Hayaleti, Hizalama: Son / İlk / Seçili / Galeri, Tesviye, Seri, Anımsatıcı, DNA Kartı, Mozaik / Renkler / Zaman Çizgisi. Turkish copy uses 'sen'."
+  ]
+}

@@ -1474,3 +1474,160 @@ Sources:
 - PDSA (2022). Is it ok to dress up my pet? https://www.pdsa.org.uk/pet-help-and-advice/looking-after-your-pet/all-pets/is-it-ok-to-dress-up-my-pet
 
 ---
+
+# Holiday pet safety checklist: the Christmas tree, food, plants, guests and New Year’s fireworks
+
+URL: https://guledaaydemir.github.io/PETO/guides/holiday-pet-safety-checklist/
+
+**Quick answer:** To keep pets safe over Christmas and New Year, anchor the tree, skip tinsel, keep chocolate, xylitol, grapes, bones and fatty scraps out of reach, keep lilies away from cats and plan a quiet room for fireworks night; if your pet eats something risky, call your vet. PETO: Pet Care Routine & Reminders is a free iPhone app, with optional Premium, that keeps feeding and walk reminders on track on busy days.
+
+Key points:
+- Secure the tree, cover its water, skip tinsel and keep breakable or salt-dough ornaments, cords and candles out of reach (ASPCA, FDA).
+- Chocolate, xylitol, grapes and raisins, onions, cooked bones, fatty scraps, alcohol and raw yeast dough are the holiday foods vets warn about most.
+- Lilies are highly toxic to cats; poinsettia, amaryllis, mistletoe and holly can upset the stomach; the ASPCA lists Christmas cactus as non-toxic.
+- For fireworks, the RSPCA advises daylight walks, cats indoors after dark, closed curtains, a den and never punishing a scared pet.
+- PETO keeps feeding and walks on schedule, MULA looks after the holiday plants and Solora holds the bigger plan by role; all three are by the same developer.
+
+## Holiday pet safety checklist: 12 things to do before the guests arrive
+
+December brings a tree full of shiny things, food everywhere, new plants, an open front door and fireworks. Most of the risk is easy to remove in advance: tick these off this week, and read on for the reasons, from vets and animal charities.
+
+- [ ] Anchor the tree and cover the tree water
+- [ ] No tinsel; glass and salt-dough ornaments up high
+- [ ] Hide light cords; unplug the lights when you go out
+- [ ] Never leave a lit candle alone with a pet
+- [ ] Chocolate, sugar-free sweets, grapes and raisins out of reach
+- [ ] Bones and fatty scraps in a bin pets can’t open
+- [ ] Guests: no feeding the pets, medicines shut away
+- [ ] No lilies in a home with cats; other plants up high
+- [ ] A quiet room with water and a bed
+- [ ] Collar tag and microchip details up to date
+- [ ] New Year’s Eve: daylight walk for dogs, cats kept in
+- [ ] Your vet’s holiday hours and the nearest emergency vet saved
+
+## How do I pet-proof the Christmas tree?
+
+The ASPCA’s holiday advice starts with the tree: secure it so it can’t tip over, and cover the water, which can hold bacteria that upset a pet’s stomach. Then the decorations:
+
+- **Tinsel and ribbon:** leave tinsel off. The US Food and Drug Administration (FDA) warns that tinsel, ribbon and string can cause serious stomach and intestinal damage; the ASPCA notes that a blockage may need surgery.
+
+- **Ornaments:** glass ones high up. Salt dough is a hidden risk: according to the FDA, a 10-pound (about 4.5 kg) pet can get sick from just half a teaspoon of table salt.
+
+- **Lights and candles:** Cornell’s Riney Canine Health Center warns that chewed cords can cause electrical burns or even electrocution. Unplug the lights when you’re out; never leave candles burning in an empty room.
+
+- **Snow globes:** some contain antifreeze (ethylene glycol), highly toxic to all pets (ASPCA).
+
+## Which Christmas foods are dangerous for dogs and cats?
+
+Cornell lists these as holiday hazards for dogs; the FDA’s warning about chocolate, xylitol, fatty scraps, bones and alcohol covers cats too.
+
+| Food | Why vets warn about it |
+
+| Chocolate | Toxic even in small amounts; dark and baking chocolate are the worst. |
+
+| Xylitol (sugar-free gum, sweets, some baking) | Dangerously low blood sugar, seizures or liver damage; check the label. |
+
+| Grapes and raisins | Kidney failure in dogs, even in small amounts (think fruit cake and mince pies). |
+
+| Onions and garlic | Can damage red blood cells. |
+
+| Fatty scraps, gravy, poultry skin | Vomiting, diarrhoea or pancreatitis, which the FDA calls potentially life-threatening. |
+
+| Cooked bones | Choking, broken teeth, blockages or internal injuries. |
+
+| Alcohol, raw yeast dough | Both can be life-threatening. |
+
+Give guests one house rule: no food for the pets from the table, and medicines in a closed cupboard rather than a bag (ASPCA). If your pet eats something on this list, the FDA’s advice for chocolate and xylitol is plain: call your vet right away. Look up your nearest 24/7 emergency vet now, as Cornell suggests.
+
+## Are poinsettias, lilies and other Christmas plants toxic to pets?
+
+How the ASPCA’s plant database lists the usual ones (checked 4 December 2026):
+
+| Plant | ASPCA listing | What to do |
+
+| Lilies (*Lilium*), common in holiday bouquets | Toxic to cats: kidney failure | Keep out of any home with a cat |
+
+| Amaryllis | Toxic to dogs and cats: vomiting, diarrhoea, drooling, tremors | Out of reach, or skip it |
+
+| Poinsettia | Toxic to dogs and cats: irritant sap, but “generally over-rated in toxicity” | Up high |
+
+| Mistletoe and holly | Stomach upset and cardiovascular problems (ASPCA holiday tips) | Out of reach, or artificial |
+
+| Christmas cactus (*Schlumbergera*) | Non-toxic to dogs and cats | A good pick for a pet home |
+
+Even a non-toxic plant can cause vomiting if eaten, the ASPCA notes. If your pet chews a plant you don’t recognise, photograph it for your vet.
+
+## How do I keep holiday plants alive in a home with pets?
+
+Gift plants need a spot pets can’t reach (a high shelf, or a room they don’t use) and a calm routine of their own. MULA: Plant Care, an iPhone app by the same developer as PETO, never orders a watering: when a plant is due, it asks how the soil feels, and only “Dry” logs a watering; “A little moist” asks again in two days and “Wet” skips the round. Poinsettia is one of the 20 species in its catalogue, and the free version keeps up to 10 plants. MULA doesn’t judge toxicity, so keep the ASPCA list for that.
+
+(Related app: MULA: Plant Watering Reminder, https://apps.apple.com/app/id6836519863)
+
+Add the new plant, choose where it lives (Indoor, Balcony or Outdoor) and how much light the spot gets, then water by the soil check instead of the calendar. Away for the holidays? See MULA’s guide to keeping plants alive on vacation.
+
+## How do I keep pets calm with guests and New Year’s Eve fireworks?
+
+In the RSPCA’s 2025 fireworks poll, run by Savanta, almost two thirds of the dog owners who responded said fireworks had negatively affected their dog. The RSPCA advises you to:
+
+- walk dogs in daylight and keep cats indoors, especially after dark;
+
+- close windows and curtains, block the cat flap, and put on music or the TV;
+
+- make a den with blankets and toys, and let a cat hide where it chooses;
+
+- stay close and, in the RSPCA’s words, “Never punish your pets when they’re scared”;
+
+- make sure your pet is microchipped in case it bolts.
+
+When guests are over, the ASPCA suggests a quiet retreat such as an interior room. If your pet is very afraid of fireworks, talk to your vet well before the night about pheromone diffusers, medication or a behaviourist.
+
+## How does PETO keep feeding and walks on track over the holidays?
+
+Routines slip on the busiest days: dinner runs late, or the dog eats twice because two people each thought nobody had fed him. PETO keeps everyday care steady:
+
+- **Reminders with a “Remind me” offset** (At time, 10 min before or 30 min before), answered right on the notification: “Fed ✓”, “Snooze 15 min” or “Skip”.
+
+- **Family sharing** (Premium to create, free to join): everyone sees who fed, walked or played, and gets a note that it’s already done.
+
+- **Smart nudges** (free, can be switched off): one gentle “Buddy misses you” after hours without play or cuddles.
+
+- **A free pet-sitter care card** if you travel: routines, times, notes and a phone number on one page (what to put on it).
+
+(Screenshot: Buddy’s feeding routine: two times (7:30 AM and 6:30 PM), Repeat, “Remind me” and a reminders switch.)
+
+> Tip: On 31 December, move the evening walk in the **Care Plan** to the afternoon so it happens in daylight, and set it back on 1 January. Logging the walk early also cancels its reminder, so no walk alert pops up once the fireworks start.
+
+For fun, the New Year outfits (a Santa hat among them) are featured from 1 December and free to try on (how outfits work).
+
+## Can I plan the whole holiday by role in Solora?
+
+Solora, a free iPhone and iPad planner by the same developer, sorts tasks and habits by the roles you live, and one of its role templates is Pet Parent. Add “Book the pet sitter”, “Ask the vet about fireworks fear” and “Check microchip details” under it as yearly repeating tasks with a reminder 7 days before, and on 31 December put the daylight walk and the den in that day’s Big 3.
+
+(Related app: Solora: AI Life Planner 2027, https://apps.apple.com/app/id6778808618)
+
+Solora is a personal planner with no shared lists and no sync between devices, so keep the household’s feeding and walk log in PETO. For everyday care, see the daily routine guide and the family sharing guide.
+
+## Questions people ask
+
+**Are poinsettias poisonous to cats and dogs?** The ASPCA lists poinsettia as toxic to dogs and cats: its sap irritates the mouth and stomach and sometimes causes vomiting, but the ASPCA also calls it generally over-rated in toxicity. Keep it out of reach, and call your vet if your pet has eaten some and seems unwell.
+
+**Is a Christmas cactus safe for cats and dogs?** The ASPCA lists Christmas cactus (Schlumbergera) as non-toxic to dogs and cats. Eating any plant can still cause vomiting or an upset stomach, so put it where it won’t be chewed.
+
+**What should I do if my dog ate chocolate or something with xylitol?** Call your vet right away; the FDA treats chocolate and xylitol as emergencies. Keep the wrapper or label and note roughly how much was eaten and when. In the US you can also call ASPCA Animal Poison Control (888-426-4435) or the Pet Poison Helpline (855-764-7661).
+
+**How do I keep my dog calm during New Year’s Eve fireworks?** The RSPCA suggests walking your dog in daylight, closing windows and curtains, making a den, playing music or the TV, staying with your dog and never punishing fear. If your dog is very frightened of fireworks, talk to your vet well before the night.
+
+**Can PETO or MULA tell me whether something is toxic to my pet?** No. PETO keeps your pets’ routines, reminders and logs, and MULA asks how a plant’s soil feels before you water; neither gives medical or toxicity advice. Check the ASPCA’s plant list and ask your vet.
+
+Sources:
+- ASPCA (n.d.). Holiday Safety Tips. https://www.aspca.org/pet-care/general-pet-care/holiday-safety-tips
+- ASPCA Animal Poison Control (n.d.). Toxic and Non-Toxic Plants. https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants
+- ASPCA Animal Poison Control (n.d.). Poinsettia. https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/poinsettia
+- ASPCA Animal Poison Control (n.d.). Lily. https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/lily
+- ASPCA Animal Poison Control (n.d.). Amaryllis. https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/amaryllis
+- ASPCA Animal Poison Control (n.d.). Christmas Cactus. https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/christmas-cactus
+- U.S. Food and Drug Administration (2025). Keep Your Dogs and Cats Safe From Holiday Hazards. https://www.fda.gov/consumers/consumer-updates/keep-your-dogs-and-cats-safe-holiday-hazards
+- Cornell University College of Veterinary Medicine, Riney Canine Health Center (2024). Holiday hazards for dogs. https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/holiday-hazards-dogs
+- RSPCA (n.d.). Keeping dogs, cats and other small pets safe during fireworks. https://www.rspca.org.uk/adviceandwelfare/fireworks/pets
+
+---

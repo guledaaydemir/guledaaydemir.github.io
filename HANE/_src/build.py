@@ -5,14 +5,18 @@
     python3 -I HANE/_src/build.py      # pages, sitemap.xml, llms.txt, css/js
 
 Copy lives in _src/content/{en,tr,es}.py, guides in _src/guides/*.py (see guides/FORMAT.md), game facts in
-_src/FACTS.md. Never hand-edit the generated HTML.
+_src/FACTS.md. Never hand-edit the generated HTML. Cross-app cards ([[app:KEY]] tokens) come from
+_daily-guides/xapp.py and the profiles in _daily-guides/apps/.
 """
-import glob, hashlib, html, json, os, re, runpy, shutil
+import glob, hashlib, html, json, os, re, runpy, shutil, sys
 
 from PIL import Image
 
 SRC = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.dirname(SRC)
+sys.dont_write_bytecode = True   # no __pycache__ left in _daily-guides
+sys.path.insert(0, os.path.join(os.path.dirname(SITE), "_daily-guides"))
+import xapp  # cross-app cards: [[app:KEY]], [[app:KEY|shot]], [[appshot:KEY|shot|caption]]
 ORIGIN = "https://guledaaydemir.github.io"
 BASE = "/HANE/"
 A = BASE + "assets/"
@@ -499,6 +503,7 @@ def render_body(body, lang):
     body = FIG.sub(fig, body)
     body = TIP.sub(lambda m: f'<div class="tip">{sp("usta", h=90)}<div><b class="t">{e(C[lang]["article"]["tip"])}</b><p>{m.group(1)}</p></div></div>', body)
     body = body.replace("[[cta]]", cta_box(lang, "guide"))
+    body = xapp.expand(body, lang, source="HANE")
     body = links(body, lang)
     body = re.sub(r"<p>\s*(<figure|<div class=\"tip|<aside)", r"\1", body)
     body = re.sub(r"(</figure>|</aside>|</div></div>)\s*</p>", r"\1", body)
@@ -519,6 +524,9 @@ def guide_page(g, lang):
           faq_ld(gl["faq"]), crumbs_ld(lang, items)]}
     if not gl["sources"]:
         del ld["@graph"][1]["citation"]
+    keys = xapp.keys_in(gl["body"])
+    if keys:
+        ld["@graph"][1]["mentions"] = xapp.mentions_jsonld(keys)
     out = [head(lang, g["id"], gl["title"], gl["description"], A + f"og/{g['hero']}.jpg", gl["h1"], ld, "article"), header(lang, g["id"])]
     take = "".join(f"<li>{e(x)}</li>" for x in gl["takeaways"])
     src = ""
@@ -633,12 +641,14 @@ def privacy_page(lang):
 # ---------------------------------------------------------------- sitemap, llms.txt, static files
 def sitemap():
     rows = []
+    newest = max([TODAY] + [g.get("updated", TODAY) for g in GUIDES])   # a new guide's date, not the site's TODAY
     for page in PATHS:
+        mod = next((g.get("updated", TODAY) for g in GUIDES if g["id"] == page), newest if page == "guides" else TODAY)
         for l in LANGS:
             alts = "".join(f'<xhtml:link rel="alternate" hreflang="{x}" href="{url(page, x, True)}"/>' for x in LANGS)
             alts += f'<xhtml:link rel="alternate" hreflang="x-default" href="{url(page, "en", True)}"/>'
             prio = "1.0" if page == "home" else "0.8" if page in GUIDE_IDS or page == "story" else "0.6"
-            rows.append(f"<url><loc>{url(page, l, True)}</loc><lastmod>{TODAY}</lastmod><priority>{prio}</priority>{alts}</url>")
+            rows.append(f"<url><loc>{url(page, l, True)}</loc><lastmod>{mod}</lastmod><priority>{prio}</priority>{alts}</url>")
     xml = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
            + "\n".join(rows) + "\n</urlset>\n")
     open(os.path.join(SITE, "sitemap.xml"), "w", encoding="utf-8").write(xml)
@@ -699,6 +709,10 @@ def check():
                     raise SystemExit(f"guide {g['id']} {l} lacks {key}")
             if len(gl["title"]) > 60:
                 print(f"note: {g['id']} {l} title is {len(gl['title'])} chars")
+            try:
+                xapp.expand(gl["body"], l, source="HANE")
+            except (KeyError, ValueError) as err:
+                raise SystemExit(f"guide {g['id']} {l}: {err}")
 
 
 GUIDE_IDS = {g["id"] for g in GUIDES}
