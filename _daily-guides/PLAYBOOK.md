@@ -128,6 +128,9 @@ quick web search of the query to see what already ranks and what it misses — w
 6. Review the diff (`git status`, `git diff --stat`): only expected files, no stray outputs, no other apps'
    pages rewritten except known generator drift.
 7. `bash _daily-guides/publish.sh "Daily guides <date>: <APP> – <title>; …"` (run from `$WT`).
+   Exit 6 = no usable GitHub login: if this ran inside a sandbox, rerun the same command once outside it
+   (it only pushes what is already committed); if it still exits 6, stop, skip IndexNow and report that the
+   owner must refresh the command-line GitHub login (README.md).
 8. `python3 -I _daily-guides/indexnow.py --from-ledger <date>` (waits for GitHub Pages, then submits).
 9. Final message: each app → title + URL (+ languages, companions), skipped apps and why, push/IndexNow result.
 

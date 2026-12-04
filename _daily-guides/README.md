@@ -17,3 +17,15 @@ IndexNow ile Bing'e bildirilir. Bir uygulamayı durdurmak için `apps/<APP>.json
 The folder starts with `_`, so GitHub Pages (Jekyll) does not publish it. The task works in its own git
 worktree (`.daily-guides-worktree/`, excluded from git), so unfinished edits in the main checkout are never
 committed by it.
+
+## GitHub login for the morning push
+
+The task pushes with the command-line `git` (macOS Keychain), not GitHub Desktop. Set it up once in Terminal:
+
+1. GitHub → Settings → Developer settings → Personal access tokens → Fine-grained → Generate:
+   only the `guledaaydemir.github.io` repository, permission **Contents: Read and write**, long expiry.
+2. In Terminal: `cd ~/guledaaydemir.github.io && git push origin main` — username `guledaaydemir`,
+   password = the token. Keychain stores it; later pushes (and the morning task) use it silently.
+
+**TR:** Sabah görevi GitHub Desktop'ı değil, terminaldeki `git`'i kullanır. Yukarıdaki token'ı bir kez
+oluşturup Terminal'den bir push yaptığında Keychain onu saklar. Token'ın süresi dolunca aynı adımı tekrarla.
