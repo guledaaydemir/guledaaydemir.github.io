@@ -175,7 +175,7 @@ GUIDE = {
 <p>Yetiştiricinin bakım etiketi belli bir çeşit için farklı bir şey söyleyebilir; bitkinle birlikte gelen etiketi de oku.</p>
 
 <h2>Sulamayı hatırlatan ama önce toprağı soran bir uygulama var mı?</h2>
-<p>MULA tam da bu fikir üzerine kurulmuş sakin bir iPhone uygulaması: asla “sula” diye emretmez. Bir bitkinin aralığı dolduğunda <strong>“How does Momo’s soil feel?”</strong> (Momo’nun toprağı nasıl?) diye sorar ve kararı senin cevabına bırakır. Uygulamanın arayüzü İngilizce; etiketleri aşağıda Türkçe karşılıklarıyla birlikte bulabilirsin.</p>
+<p>MULA tam da bu fikir üzerine kurulmuş sakin bir iPhone uygulaması: asla “sula” diye emretmez. Bir bitkinin aralığı dolduğunda <strong>“How does Momo’s soil feel?”</strong> (Momo’nun toprağı nasıl?) diye sorar ve kararı senin cevabına bırakır. Ekran görüntüleri İngilizce arayüzden; iPhone’un Türkçeyse MULA aynı ekranları Türkçe gösterir. Etiketleri aşağıda Türkçe karşılıklarıyla birlikte bulabilirsin.</p>
 
 [[shot:soil|MULA’da toprak kontrolü: “How does Momo’s soil feel?” (Momo’nun toprağı nasıl?)]]
 
@@ -188,7 +188,7 @@ GUIDE = {
 <p>Sulama yalnızca toprağın kuru olduğunu söylediğinde kaydedilir. Aynı kural <strong>Today</strong> (Bugün) ekranında, bildirimlerde, widget’larda, Apple Watch’ta ve Siri’de de geçerli. Bildirimlerdeki “Dry · I watered it” (Kuru · suladım), “A little moist” ve “Wet” düğmeleri uygulamayı açmadan çalışır. Yani aralık yalnızca MULA’nın soru sorduğu an; gerisine toprak karar verir.</p>
 <p>Hatırlatıcılar yalnızca bir bitki sana ihtiyaç duyduğunda gelir; asla gece gelmez ve aynı bitki için günde birden fazla gelmez. Her bitkinin dört mevsimlik bir planı da var; “Follow the seasons automatically” (Mevsimleri otomatik izle) açıkken kontroller mevsim değiştikçe kendiliğinden kayar. Hazır gelen sayılar botanik kurallar değil, nazik başlangıç noktaları. Planları görmek ücretsiz, düzenlemek MULA Premium’un parçası. Ayrıntılar <a href="{{link:seasonal-care}}">mevsimsel bakım rehberinde</a>.</p>
 
-[[tip|“Kuru” nasıl hissettirir, emin değil misin? Toprak kontrolünde <strong>“Not sure”</strong> (Emin değilim) seçeneğine dokun. MULA kısa bir yöntem gösterir (İngilizce): parmağını toprağa 3 cm bastır; temiz ve kuru çıkıyorsa sulama zamanı, toprak parmağına yapışıyorsa bekle.]]
+[[tip|“Kuru” nasıl hissettirir, emin değil misin? Toprak kontrolünde <strong>“Not sure”</strong> (Emin değilim) seçeneğine dokun. MULA kısa bir yöntem gösterir: parmağını toprağa 3 cm bastır; temiz ve kuru çıkıyorsa sulama zamanı, toprak parmağına yapışıyorsa bekle.]]
 
 [[art:ficus|Nori, MULA’nın örnek bahçesindeki kauçuk bitkisi (Ficus elastica): üstte fotoğraf, altta kâğıt portre.]]
 
@@ -206,7 +206,7 @@ GUIDE = {
             ("Bitkinin sulanma zamanı geldiğini nasıl anlarım?",
              "Parmağını toprağa 2–5 cm kadar bastır. O derinlikte kuruysa ve saksı hafif geliyorsa, su drenaj deliğinden akana kadar bol sula. Nemli hissettiriyorsa ya da toprak parmağına yapışıyorsa bir iki gün sonra yeniden bak."),
             ("Bitki sulamayı hatırlatan bir uygulama var mı?",
-             "Sakin bir iPhone uygulaması olan MULA, bir bitkinin aralığı dolduğunda nazik bir hatırlatma gönderir ama “sula” demek yerine toprağın nasıl olduğunu sorar. Yalnızca “Dry” (Kuru) cevabı sulamayı kaydeder; “A little moist” (Biraz nemli) iki gün sonra yeniden sorar, “Wet” (Islak) bu turu atlar. Uygulamanın arayüzü İngilizce; 10 bitkiye kadar ücretsiz, reklamsız ve hesap gerektirmez."),
+             "Sakin bir iPhone uygulaması olan MULA, bir bitkinin aralığı dolduğunda nazik bir hatırlatma gönderir ama “sula” demek yerine toprağın nasıl olduğunu sorar. Yalnızca “Dry” (Kuru) cevabı sulamayı kaydeder; “A little moist” (Biraz nemli) iki gün sonra yeniden sorar, “Wet” (Islak) bu turu atlar. Uygulama Türkçe dahil 11 dilde; 10 bitkiye kadar ücretsiz, reklamsız ve hesap gerektirmez."),
             ("Kışın saksı bitkilerini daha az mı sulamalıyım?",
              "Genellikle evet. Ev bitkilerinin çoğu kışın daha yavaş büyür ve toprakları daha uzun süre nemli kalır, özellikle serin bir odada. Kaloriferli odalarda saksılar yine de hızlı kuruyabilir; bu yüzden yeni bir sabit programa geçmek yerine toprağı kontrol etmeye devam et."),
         ],
@@ -289,7 +289,7 @@ GUIDE = {
 <p>La etiqueta del vivero puede indicar otra cosa para una variedad concreta; léela también.</p>
 
 <h2>¿Hay una app que te recuerde regar revisando la tierra?</h2>
-<p>MULA es una app tranquila para iPhone construida sobre esta idea: nunca te ordena regar. Cuando se cumple el intervalo de una planta, pregunta <strong>“How does Momo’s soil feel?”</strong> (¿cómo está la tierra de Momo?) y tu respuesta decide. La app está en inglés; aquí va cada etiqueta con su traducción.</p>
+<p>MULA es una app tranquila para iPhone construida sobre esta idea: nunca te ordena regar. Cuando se cumple el intervalo de una planta, pregunta <strong>“How does Momo’s soil feel?”</strong> (¿cómo está la tierra de Momo?) y tu respuesta decide. Las capturas son de la versión en inglés (con el iPhone en español, MULA se ve en español); aquí va cada etiqueta con su traducción.</p>
 
 [[shot:soil|La comprobación de la tierra en MULA: “How does Momo’s soil feel?”]]
 
@@ -302,7 +302,7 @@ GUIDE = {
 <p>Un riego solo se registra cuando dices que la tierra estaba seca, y la regla es la misma en <strong>Today</strong> (Hoy), en las notificaciones, en los widgets, en el Apple Watch y con Siri. Los botones de las notificaciones, “Dry · I watered it” (seca · la regué), “A little moist” y “Wet”, funcionan sin abrir la app. El intervalo solo marca cuándo pregunta MULA; lo demás lo decide la tierra.</p>
 <p>Los recordatorios llegan solo cuando una planta te necesita, nunca de noche y nunca más de una vez al día por planta. Cada planta tiene un plan de cuatro estaciones y, con “Follow the seasons automatically” (seguir las estaciones automáticamente) activado, las comprobaciones se ajustan al cambiar la estación. Los números de serie son puntos de partida, no reglas botánicas: verlos es gratis y editarlos es parte de MULA Premium. Más en la <a href="{{link:seasonal-care}}">guía de cuidados por estación</a>.</p>
 
-[[tip|¿Dudas de qué es “seca”? Toca <strong>“Not sure”</strong> (no lo sé). MULA muestra un método sencillo (en inglés): mete un dedo 3 cm en la tierra; si sale limpio y seco, toca regar; si se le pega tierra, espera.]]
+[[tip|¿Dudas de qué es “seca”? Toca <strong>“Not sure”</strong> (no lo sé). MULA muestra un método sencillo: mete un dedo 3 cm en la tierra; si sale limpio y seco, toca regar; si se le pega tierra, espera.]]
 
 [[art:ficus|Nori, el ficus elástico (Ficus elastica) del jardín de ejemplo de MULA.]]
 
@@ -320,7 +320,7 @@ GUIDE = {
             ("¿Cómo sé cuándo regar mis plantas?",
              "Mete un dedo unos 2–5 cm en el sustrato. Si a esa profundidad está seco y la maceta pesa poco, riega a fondo hasta que salga agua por el agujero de drenaje. Si se nota húmedo o la tierra se pega al dedo, vuelve a mirar en uno o dos días."),
             ("¿Hay alguna app que me recuerde regar las plantas?",
-             "MULA, una app tranquila para iPhone, envía un recordatorio suave cuando se cumple el intervalo de una planta, pero en lugar de decirte que riegues te pregunta cómo está la tierra. Solo “Dry” (seca) registra un riego; “A little moist” (un poco húmeda) vuelve a preguntar en dos días y “Wet” (mojada) salta la ronda. La interfaz está en inglés, y es gratis hasta 10 plantas, sin anuncios y sin cuenta."),
+             "MULA, una app tranquila para iPhone, envía un recordatorio suave cuando se cumple el intervalo de una planta, pero en lugar de decirte que riegues te pregunta cómo está la tierra. Solo “Dry” (seca) registra un riego; “A little moist” (un poco húmeda) vuelve a preguntar en dos días y “Wet” (mojada) salta la ronda. Está en 11 idiomas, incluido el español, y es gratis hasta 10 plantas, sin anuncios y sin cuenta."),
             ("¿Hay que regar menos las plantas de interior en invierno?",
              "Normalmente sí. La mayoría crece más despacio en invierno y su tierra tarda más en secarse, sobre todo en una habitación fresca. Con calefacción las macetas pueden secarse rápido igualmente, así que sigue tocando la tierra en lugar de pasar a otro calendario fijo."),
         ],

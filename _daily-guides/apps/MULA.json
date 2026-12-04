@@ -112,6 +112,10 @@
       "angle": "plan the week by roles in Solora (home, self-care) with plant care as one of the day's Big 3, while MULA times the actual soil checks"
     }
   ],
+  "extra_shot_dirs": [
+    "/MULA/assets/img/widgets/",
+    "/MULA/assets/img/watch/"
+  ],
   "shots": {
     "today": {
       "src": "/MULA/assets/img/shots/en/today-720.webp",
@@ -119,8 +123,8 @@
       "h": 1566,
       "alt": {
         "en": "MULA Today screen: a monstera photo, “Today · Autumn”, “Care for Your Plants”, an Emergency Care card (“Momo has waited 7 days for water.”) and Upcoming Tasks for watering.",
-        "tr": "MULA’nın Today ekranı (uygulama İngilizce): monstera fotoğrafı, “Care for Your Plants”, Emergency Care kartı (Momo 7 gündür su bekliyor) ve yaklaşan sulama görevleri.",
-        "es": "Pantalla Today de MULA (app en inglés): foto de una monstera, «Care for Your Plants», tarjeta Emergency Care (Momo lleva 7 días esperando agua) y próximas tareas de riego."
+        "tr": "MULA’nın Today ekranı (İngilizce arayüz): monstera fotoğrafı, “Care for Your Plants”, Emergency Care kartı (Momo 7 gündür su bekliyor) ve yaklaşan sulama görevleri.",
+        "es": "Pantalla Today de MULA (interfaz en inglés): foto de una monstera, «Care for Your Plants», tarjeta Emergency Care (Momo lleva 7 días esperando agua) y próximas tareas de riego."
       }
     },
     "soil": {
@@ -236,13 +240,18 @@
     "(?i)\\b(?:[2-6]|8|9|1[0-9]|2[0-9]|30|two|three|fourteen|thirty)[- ](?:day|week|month)s? (?:free )?trial\\b",
     "(?i)\\bmonthly (?:plan|subscription|Premium)\\b",
     "(?i)\\bMULA is the best\\b",
-    "(?i)\\b\\d(?:[.,]\\d)?[- ]star (?:rating|app)\\b"
+    "(?i)\\b\\d(?:[.,]\\d)?[- ]star (?:rating|app)\\b",
+    "(?i)\\binterface is (?:currently |only )?in English\\b",
+    "(?i)\\bEnglish[- ]only (?:app|interface)\\b",
+    "(?i)arayüzü (?:şimdilik |yalnızca |sadece )?İngilizce",
+    "(?i)\\binterfaz (?:está )?(?:solo |por ahora )?en inglés\\b",
+    "(?i)\\bla app está (?:por ahora )?en inglés\\b"
   ],
   "rules": [
     "Facts about MULA come only from MULA/_src/FACTS.md: never invent features, prices, numbers, release dates, ratings, download counts or awards. The only trial is the 1-week free trial of Premium Annual.",
     "Never say \"no analytics\", \"no analytics SDK\" or that weather is its only network request: MULA sends anonymous usage statistics (Google Analytics for Firebase), opt-out in Settings › Your garden › \"Share anonymous usage\". Safe to say: no ads, no account, no tracking, no MULA server.",
     "Never say \"no cloud sync\" or that the garden lives on one iPhone only: iCloud backup and Sync with iCloud are free and on by default; sharing a garden is Premium for the person who invites (joining is free).",
-    "The app's interface is English only. In TR and ES quote the English label exactly and add a short translation the first time; never claim the app is in Turkish or Spanish.",
+    "The app speaks 11 languages (EN, TR, ES, PT-BR, FR, DE, IT, JA, KO, AR, RU) and follows the iPhone's language; only the Siri phrases are English. Screenshots are from the English app: in TR and ES either quote the app's own translated label (from ~/MULA/MULA/Localizable.xcstrings) or the English label with a short translation. Never say the app is English-only.",
     "MULA never orders a watering: \"Dry\" logs a watering, \"A little moist\" asks again in 2 days, \"Wet\" skips the round, \"Not sure\" shows how to check.",
     "Free vs Premium: free = up to 10 plants and 5 photos per plant, all reminders and soil checks, viewing seasonal plans, temperature check, small and Lock Screen widgets, Apple Watch list, Siri. Premium (Annual with a 1-week free trial, or Lifetime) adds unlimited plants, plan editing, full journal and posters, Vacation mode and care sheets, light meter, weather alerts, widget/Watch answer buttons and inviting to a shared garden.",
     "Built-in seasonal plans are starting points, not botanical rules. Not professional horticultural advice; MULA cannot diagnose pests or diseases; photo identification names plant kinds, not exact species. No pesticide or chemical dosing advice. Cite only sources you opened (RHS, university extension services, Missouri Botanical Garden, ASPCA for pet-toxic plants, Apple Support).",

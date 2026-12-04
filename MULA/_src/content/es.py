@@ -1,6 +1,7 @@
 # Spanish copy for the MULA website. Facts must match ../FACTS.md. Same structure as en.py, plus "species".
 # {email} is replaced with the support address, {{link:ID}} with a page URL in the same language.
-# The app's interface is English: quoted in-app labels stay in English, with a short Spanish translation.
+# The app is localized (see ../FACTS.md, App languages) but the screenshots are from the English app, so quoted
+# in-app labels stay in English with a short Spanish translation.
 
 T = {
     "lang_name": "Español",
@@ -264,8 +265,7 @@ T = {
                                                     "posterior, en Mac con chip de Apple (como app de iPad) y en "
                                                     "Apple Watch con watchOS 10 o posterior. Con la sincronización "
                                                     "con iCloud, todos muestran el mismo jardín."),
-            ("¿La app está en turco o en español?", "Por ahora, la interfaz de la app está en inglés. Este sitio web "
-                                                    "está en inglés, turco y español."),
+            ("¿La app está en español?", "Sí. MULA está en español (España y México), inglés, turco, portugués de Brasil, francés, alemán, italiano, japonés, coreano, árabe y ruso, y sigue el idioma de tu iPhone; para cambiarlo solo en MULA, abre los Ajustes del iPhone y ve a MULA › Idioma. Las frases de Siri son en inglés. Este sitio web está en inglés, turco y español."),
         ],
         "faq_more": "Más preguntas",
 
@@ -430,9 +430,7 @@ T = {
                                                            "llega con “Restore purchases” (Restaurar compras). El "
                                                            "medidor de luz necesita una cámara trasera, así que no "
                                                            "está disponible en Mac."),
-                ("¿La app está disponible en otros idiomas?", "Por ahora, la interfaz de la app está en inglés. Este "
-                                                              "sitio web está disponible en inglés, turco y "
-                                                              "español."),
+                ("¿La app está disponible en otros idiomas?", "Sí. MULA está en español (España y México), inglés, turco, portugués de Brasil, francés, alemán, italiano, japonés, coreano, árabe y ruso, y sigue el idioma de tu iPhone; para cambiarlo solo en MULA, abre los Ajustes del iPhone y ve a MULA › Idioma. Las frases de Siri son en inglés. Este sitio web está en inglés, turco y español."),
             ]),
             ("Gratis y Premium", [
                 ("¿Qué es gratis?", "Hasta 10 plantas con 5 fotos cada una, todos los recordatorios de revisión de la "

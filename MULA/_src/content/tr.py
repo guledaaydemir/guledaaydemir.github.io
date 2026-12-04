@@ -1,6 +1,7 @@
 # Turkish copy for the MULA website. Facts must match ../FACTS.md. Same structure as en.py, plus "species".
 # {email} is replaced with the support address, {{link:ID}} with a page URL in the same language.
-# The app's interface is English: quoted in-app labels stay in English, with a short Turkish translation.
+# The app is localized (see ../FACTS.md, App languages) but the screenshots are from the English app, so quoted
+# in-app labels stay in English with a short Turkish translation.
 
 T = {
     "lang_name": "Türkçe",
@@ -262,8 +263,7 @@ T = {
                                                "Apple çipli Mac’lerde (iPad uygulaması olarak) ve watchOS 10 veya "
                                                "üstü yüklü Apple Watch’ta. iCloud ile eşitleme açıkken hepsi aynı "
                                                "bahçeyi gösterir."),
-            ("Uygulama Türkçe ya da İspanyolca mı?", "Uygulamanın arayüzü şimdilik İngilizce. Bu web sitesi ise "
-                                                     "İngilizce, Türkçe ve İspanyolca."),
+            ("Uygulama Türkçe mi?", "Evet. MULA Türkçe, İngilizce, İspanyolca (İspanya ve Meksika), Brezilya Portekizcesi, Fransızca, Almanca, İtalyanca, Japonca, Korece, Arapça ve Rusça kullanılabiliyor ve iPhone’unun dilini izliyor; yalnızca MULA’nın dilini değiştirmek için iPhone Ayarları’nda MULA › Dil yolunu izle. Siri ifadeleri İngilizce. Bu web sitesi İngilizce, Türkçe ve İspanyolca."),
         ],
         "faq_more": "Daha fazla soru",
 
@@ -422,8 +422,7 @@ T = {
                                                            "aynı bahçeyi gösterir; Premium, “Restore purchases” ile "
                                                            "gelir. Işık ölçer arka kamera gerektirdiği için Mac’te "
                                                            "kullanılamaz."),
-                ("Uygulama başka dillerde de var mı?", "Uygulamanın arayüzü şimdilik İngilizce. Bu web sitesi ise "
-                                                       "İngilizce, Türkçe ve İspanyolca olarak sunuluyor."),
+                ("Uygulama başka dillerde de var mı?", "Evet. MULA Türkçe, İngilizce, İspanyolca (İspanya ve Meksika), Brezilya Portekizcesi, Fransızca, Almanca, İtalyanca, Japonca, Korece, Arapça ve Rusça kullanılabiliyor ve iPhone’unun dilini izliyor; yalnızca MULA’nın dilini değiştirmek için iPhone Ayarları’nda MULA › Dil yolunu izle. Siri ifadeleri İngilizce. Bu web sitesi İngilizce, Türkçe ve İspanyolca."),
             ]),
             ("Ücretsiz ve Premium", [
                 ("Neler ücretsiz?", "Her biri 5 fotoğraflı 10 bitkiye kadar, tüm toprak kontrolü ve gübre "

@@ -1,6 +1,6 @@
 # MULA — Calm Plant & Flower Care App for iPhone (soil-check watering reminders)
 
-> MULA (App Store name “MULA: Plant Care”) is a calm, paper-textured plant and flower care app for iPhone (iOS 17+) and iPad (iPadOS 17+), also on Apple silicon Macs, with an Apple Watch app (watchOS 10+), Home and Lock Screen widgets and Siri, made by independent developer Gül Eda Aydemir. Instead of telling you to water on a fixed day, it asks how the soil feels (“Dry” logs a watering, “A little moist” asks again in 2 days, “Wet” skips the round). Every plant has a four-season care plan (water and feeding intervals, feeding pauses in the resting season, Southern hemisphere switch). It knows 20 plants (monstera, camellia, rubber plant, hydrangea, moth orchid, Chinese money plant, snake plant, peace lily, pothos, lavender, aloe, rose, tulip, cactus, Boston fern, English ivy, begonia, poinsettia, rosemary, areca palm) and any other plant with a general plan. Also: Emergency Care for very late checks, on-device photo identification of plant kinds, a photo journal with cut-paper plant portraits and posters, calm reminder sounds and garden music, Light Paper and Dark Forest themes. MULA Premium (Annual with a 1-week free trial, or Lifetime) adds unlimited plants (free: 10), plan editing, Vacation mode with a care sheet for plant sitters, a camera light meter (lux estimate), frost and heat alerts from Apple Weather for balcony plants, and answer buttons on larger widgets and Apple Watch. No ads, no account, no tracking; the garden stays on the iPhone and in the user's own iCloud (backup, sync across devices, optional shared garden), with only anonymous usage statistics sent (Google Analytics for Firebase, can be turned off). App interface in English; website in English, Turkish and Spanish.
+> MULA (App Store name “MULA: Plant Care”) is a calm, paper-textured plant and flower care app for iPhone (iOS 17+) and iPad (iPadOS 17+), also on Apple silicon Macs, with an Apple Watch app (watchOS 10+), Home and Lock Screen widgets and Siri, made by independent developer Gül Eda Aydemir. Instead of telling you to water on a fixed day, it asks how the soil feels (“Dry” logs a watering, “A little moist” asks again in 2 days, “Wet” skips the round). Every plant has a four-season care plan (water and feeding intervals, feeding pauses in the resting season, Southern hemisphere switch). It knows 20 plants (monstera, camellia, rubber plant, hydrangea, moth orchid, Chinese money plant, snake plant, peace lily, pothos, lavender, aloe, rose, tulip, cactus, Boston fern, English ivy, begonia, poinsettia, rosemary, areca palm) and any other plant with a general plan. Also: Emergency Care for very late checks, on-device photo identification of plant kinds, a photo journal with cut-paper plant portraits and posters, calm reminder sounds and garden music, Light Paper and Dark Forest themes. MULA Premium (Annual with a 1-week free trial, or Lifetime) adds unlimited plants (free: 10), plan editing, Vacation mode with a care sheet for plant sitters, a camera light meter (lux estimate), frost and heat alerts from Apple Weather for balcony plants, and answer buttons on larger widgets and Apple Watch. No ads, no account, no tracking; the garden stays on the iPhone and in the user's own iCloud (backup, sync across devices, optional shared garden), with only anonymous usage statistics sent (Google Analytics for Firebase, can be turned off). App in English, Turkish, Spanish, Portuguese, French, German, Italian, Japanese, Korean, Arabic and Russian (Siri phrases English only); website in English, Turkish and Spanish.
 
 # MULA quick-start guide: add your first plants, answer soil checks and set gentle reminders
 URL: https://guledaaydemir.github.io/MULA/guides/mula-quick-start-guide/
@@ -18,7 +18,7 @@ Language: en
 
 MULA is a calm plant and flower care app for iPhone (iOS 17 or later) and iPad, which also runs on Macs with Apple silicon, with an Apple Watch app, widgets and Siri. Getting started takes a few minutes: add a plant, tell MULA where it lives and how much light it gets, and allow a gentle reminder. There is no account to create, and your garden is stored on your iPhone, not on a server.
 
-On first launch, after a short welcome (“Every plant has its rhythm.”), MULA asks “Would you like a gentle reminder?”. That is the iPhone’s notification permission. Then you tap “Begin my garden”. The app’s interface is in English.
+On first launch, after a short welcome (“Every plant has its rhythm.”), MULA asks “Would you like a gentle reminder?”. That is the iPhone’s notification permission. Then you tap “Begin my garden”. MULA speaks 11 languages and follows your iPhone’s language.
 
 - [ ] Add your first plant
 - [ ] Choose where it lives and how much light it gets
@@ -1039,13 +1039,13 @@ A reminder that combines three or more plants has no buttons. Tap it to open MUL
 URL: https://guledaaydemir.github.io/MULA/guides/plant-care-app-iphone-no-ads/
 Language: en
 
-**Short answer:** Look for a plant care app that asks you to check the soil before it logs a watering, follows the seasons, shows no ads, needs no account, keeps your data on your iPhone and lets you answer reminders from a widget or your watch. MULA was made around those ideas and is free for up to 10 plants. It runs only on Apple devices (iPhone, iPad, Apple silicon Mac and Apple Watch), its interface is in English, it recognises plant kinds rather than exact species, and it cannot diagnose pests or diseases.
+**Short answer:** Look for a plant care app that asks you to check the soil before it logs a watering, follows the seasons, shows no ads, needs no account, keeps your data on your iPhone and lets you answer reminders from a widget or your watch. MULA was made around those ideas and is free for up to 10 plants. It runs only on Apple devices (iPhone, iPad, Apple silicon Mac and Apple Watch), its Siri phrases are English only, it recognises plant kinds rather than exact species, and it cannot diagnose pests or diseases.
 
 - A good watering reminder asks about the soil instead of insisting on a fixed day.
 - Seasonal plans matter: many houseplants need less food, and often less water, in winter.
 - Check the App Store privacy section for tracking, and whether an account is required.
 - MULA has no ads, no account and no tracking, and keeps your garden on your iPhone.
-- Know the limits: Apple devices only, English interface, no pest or disease diagnosis.
+- Know the limits: Apple devices only, Siri phrases in English only, no pest or disease diagnosis.
 
 ## What should I look for in a plant care app?
 
@@ -1098,7 +1098,7 @@ No app suits everyone, and it is better to know the limits before you start.
 
 - **Apple devices only.** MULA needs iOS 17 or later on iPhone or iPadOS 17 or later on iPad, also runs on Macs with Apple silicon, and has an Apple Watch app (watchOS 10 or later). There is no Android version.
 
-- **English interface.** The app is currently in English; this website is in English, Turkish and Spanish.
+- **Siri in English only.** The app itself speaks 11 languages (English, Turkish, Spanish, Portuguese, French, German, Italian, Japanese, Korean, Arabic and Russian) and follows your iPhone’s language, but the Siri phrases are English.
 
 - **Kinds, not species.** “Not sure what it is?” uses Apple’s on-device image classifier and recognises about 20 plant kinds, such as orchid, rose, cactus, fern or palm, not exact species. When it is not confident, it says so and you choose.
 
@@ -1162,7 +1162,7 @@ Language: tr
 
 MULA, iPhone (iOS 17 ve sonrası) ve iPad için yapılmış, Apple çipli Mac'lerde de çalışan sakin bir bitki ve çiçek bakım uygulaması; yanında Apple Watch uygulaması, widget'lar ve Siri desteği de var. Başlamak birkaç dakikanı alır: bir bitki eklersin, nerede yaşadığını ve ne kadar ışık aldığını söylersin, sonra nazik bir hatırlatmaya izin verirsin. Hesap açman gerekmez; bahçen bir sunucuda değil, kendi iPhone'unda saklanır.
 
-Uygulamanın arayüzü İngilizce. Bu rehberde ekrandaki yazıları olduğu gibi, tırnak içinde veriyor ve ilk geçtikleri yerde yanlarına kısa bir Türkçe karşılık ekliyoruz. İlk açılışta kısa bir karşılamanın ardından MULA “Would you like a gentle reminder?” (Nazik bir hatırlatma ister misin?) diye sorar; bu, iPhone'un bildirim izni. Sonra “Begin my garden” (Bahçeme başla) düğmesine dokunursun.
+MULA iPhone’unun dilini izler; telefonun Türkçeyse uygulama Türkçe açılır. Bu rehberdeki ekran görüntüleri İngilizce arayüzden, bu yüzden ekrandaki yazıları İngilizce halleriyle tırnak içinde veriyor ve ilk geçtikleri yerde yanlarına Türkçe karşılıklarını ekliyoruz. İlk açılışta kısa bir karşılamanın ardından MULA “Would you like a gentle reminder?” (Nazik bir hatırlatma ister misin?) diye sorar; bu, iPhone'un bildirim izni. Sonra “Begin my garden” (Bahçeme başla) düğmesine dokunursun.
 
 - [ ] İlk bitkini ekle
 - [ ] Nerede yaşadığını ve ne kadar ışık aldığını seç
@@ -1199,7 +1199,7 @@ Tek başına karar vermiyor. MULA'nın temel fikri “A soil check, never an ord
 
 - **“Wet”** (Islak): hiçbir şey kaydedilmez, bu tur atlanır.
 
-- **“Not sure”** (Emin değilim): MULA kısa bir İngilizce notla nasıl bakacağını gösterir. Özetle: parmağını toprağa 3 cm kadar bastır; temiz ve kuru çıkarsa sulama zamanıdır, parmağına toprak yapışıyorsa bekle.
+- **“Not sure”** (Emin değilim): MULA kısa bir notla nasıl bakacağını gösterir. Özetle: parmağını toprağa 3 cm kadar bastır; temiz ve kuru çıkarsa sulama zamanıdır, parmağına toprak yapışıyorsa bekle.
 
 O an uygun değilse “Remind me later” (Daha sonra hatırlat) soruyu erteler.
 
@@ -1347,7 +1347,7 @@ Yetiştiricinin bakım etiketi belli bir çeşit için farklı bir şey söyleye
 
 ## Sulamayı hatırlatan ama önce toprağı soran bir uygulama var mı?
 
-MULA tam da bu fikir üzerine kurulmuş sakin bir iPhone uygulaması: asla “sula” diye emretmez. Bir bitkinin aralığı dolduğunda **“How does Momo’s soil feel?”** (Momo’nun toprağı nasıl?) diye sorar ve kararı senin cevabına bırakır. Uygulamanın arayüzü İngilizce; etiketleri aşağıda Türkçe karşılıklarıyla birlikte bulabilirsin.
+MULA tam da bu fikir üzerine kurulmuş sakin bir iPhone uygulaması: asla “sula” diye emretmez. Bir bitkinin aralığı dolduğunda **“How does Momo’s soil feel?”** (Momo’nun toprağı nasıl?) diye sorar ve kararı senin cevabına bırakır. Ekran görüntüleri İngilizce arayüzden; iPhone’un Türkçeyse MULA aynı ekranları Türkçe gösterir. Etiketleri aşağıda Türkçe karşılıklarıyla birlikte bulabilirsin.
 
 (Screenshot: MULA’da toprak kontrolü: “How does Momo’s soil feel?” (Momo’nun toprağı nasıl?))
 
@@ -1363,7 +1363,7 @@ Sulama yalnızca toprağın kuru olduğunu söylediğinde kaydedilir. Aynı kura
 
 Hatırlatıcılar yalnızca bir bitki sana ihtiyaç duyduğunda gelir; asla gece gelmez ve aynı bitki için günde birden fazla gelmez. Her bitkinin dört mevsimlik bir planı da var; “Follow the seasons automatically” (Mevsimleri otomatik izle) açıkken kontroller mevsim değiştikçe kendiliğinden kayar. Hazır gelen sayılar botanik kurallar değil, nazik başlangıç noktaları. Planları görmek ücretsiz, düzenlemek MULA Premium’un parçası. Ayrıntılar mevsimsel bakım rehberinde.
 
-> Tip: “Kuru” nasıl hissettirir, emin değil misin? Toprak kontrolünde **“Not sure”** (Emin değilim) seçeneğine dokun. MULA kısa bir yöntem gösterir (İngilizce): parmağını toprağa 3 cm bastır; temiz ve kuru çıkıyorsa sulama zamanı, toprak parmağına yapışıyorsa bekle.
+> Tip: “Kuru” nasıl hissettirir, emin değil misin? Toprak kontrolünde **“Not sure”** (Emin değilim) seçeneğine dokun. MULA kısa bir yöntem gösterir: parmağını toprağa 3 cm bastır; temiz ve kuru çıkıyorsa sulama zamanı, toprak parmağına yapışıyorsa bekle.
 
 (Illustration: Nori, MULA’nın örnek bahçesindeki kauçuk bitkisi (Ficus elastica): üstte fotoğraf, altta kâğıt portre.)
 
@@ -1388,7 +1388,7 @@ Sabit bir günde değil, toprağın üst birkaç santimetresi kuru hissettirdiğ
 Parmağını toprağa 2–5 cm kadar bastır. O derinlikte kuruysa ve saksı hafif geliyorsa, su drenaj deliğinden akana kadar bol sula. Nemli hissettiriyorsa ya da toprak parmağına yapışıyorsa bir iki gün sonra yeniden bak.
 
 **Bitki sulamayı hatırlatan bir uygulama var mı?**
-Sakin bir iPhone uygulaması olan MULA, bir bitkinin aralığı dolduğunda nazik bir hatırlatma gönderir ama “sula” demek yerine toprağın nasıl olduğunu sorar. Yalnızca “Dry” (Kuru) cevabı sulamayı kaydeder; “A little moist” (Biraz nemli) iki gün sonra yeniden sorar, “Wet” (Islak) bu turu atlar. Uygulamanın arayüzü İngilizce; 10 bitkiye kadar ücretsiz, reklamsız ve hesap gerektirmez.
+Sakin bir iPhone uygulaması olan MULA, bir bitkinin aralığı dolduğunda nazik bir hatırlatma gönderir ama “sula” demek yerine toprağın nasıl olduğunu sorar. Yalnızca “Dry” (Kuru) cevabı sulamayı kaydeder; “A little moist” (Biraz nemli) iki gün sonra yeniden sorar, “Wet” (Islak) bu turu atlar. Uygulama Türkçe dahil 11 dilde; 10 bitkiye kadar ücretsiz, reklamsız ve hesap gerektirmez.
 
 **Kışın saksı bitkilerini daha az mı sulamalıyım?**
 Genellikle evet. Ev bitkilerinin çoğu kışın daha yavaş büyür ve toprakları daha uzun süre nemli kalır, özellikle serin bir odada. Kaloriferli odalarda saksılar yine de hızlı kuruyabilir; bu yüzden yeni bir sabit programa geçmek yerine toprağı kontrol etmeye devam et.
@@ -1496,7 +1496,7 @@ MULA zararlıları ya da hastalıkları teşhis edemez; bakım planları da prof
 
 Fazla sulama çoğu zaman tek büyük bir hata değildir; bitki suyu kullansa da kullanmasa da belli bir günde sulama alışkanlığıdır. Toprağa dayalı bir düzen bu alışkanlığı kırar: her sulamadan önce kontrol et, yalnızca toprak kuruyken bol sula ve temposunu mevsime bırak. Ayrıntılar bitki ne sıklıkla sulanır rehberinde.
 
-Sakin bir iPhone uygulaması olan MULA bu fikir üzerine kurulu. Bir bitkinin aralığı dolduğunda “sula” demek yerine **“How does Momo’s soil feel?”** (Momo’nun toprağı nasıl?) diye sorar; uygulamanın arayüzü İngilizce. Sulamayı yalnızca **“Dry”** (Kuru) cevabı kaydeder. **“A little moist”** (Biraz nemli) iki gün sonra yeniden sorar, **“Wet”** (Islak) ise bu turu atlar; yani çamur gibi bir saksı, sırf takvimde günü geldi diye fazladan su almaz.
+Sakin bir iPhone uygulaması olan MULA bu fikir üzerine kurulu. Bir bitkinin aralığı dolduğunda “sula” demek yerine **“How does Momo’s soil feel?”** (Momo’nun toprağı nasıl?) diye sorar; iPhone’un Türkçeyse bu soruyu Türkçe görürsün. Sulamayı yalnızca **“Dry”** (Kuru) cevabı kaydeder. **“A little moist”** (Biraz nemli) iki gün sonra yeniden sorar, **“Wet”** (Islak) ise bu turu atlar; yani çamur gibi bir saksı, sırf takvimde günü geldi diye fazladan su almaz.
 
 (Screenshot: MULA’da Momo’nun bitki sayfası: nerede yaşadığı, ışığı ve bu mevsimin planı.)
 
@@ -1610,7 +1610,7 @@ Bitkinin yerine de bak. RHS, kışın gün ışığı zayıfken ev bitkilerinin 
 
 ## MULA’nın dört mevsimlik planları nasıl çalışır?
 
-MULA’nın arayüzü İngilizce; bu yüzden etiketleri aynen, yanlarında Türkçe karşılıklarıyla yazıyoruz. MULA’da her bitkinin dört mevsimlik bir planı var: ilkbahar, yaz, sonbahar ve kış için ne sıklıkla sulanacağını ve gübreleneceğini, mevsime özel kısa bir ipucuyla birlikte belirler. Bir mevsim “Resting” (dinleniyor) olarak işaretlenebilir: “Less water and no feeding while it rests.” (Dinlenirken daha az su, gübre yok.) Gübre hatırlatıcıları o mevsimde durur ve gübrenin olduğu bir sonraki mevsimin ilk günü yeniden başlar. Her plan ayrıca “Happy between 15 and 30°C” (15 ile 30°C arasında mutlu) gibi bir sıcaklık aralığı içerir.
+Ekran görüntüleri MULA’nın İngilizce arayüzünden; iPhone’un Türkçeyse MULA aynı ekranları Türkçe gösterir. Bu yüzden etiketleri İngilizce halleriyle ve yanlarında Türkçe karşılıklarıyla yazıyoruz. MULA’da her bitkinin dört mevsimlik bir planı var: ilkbahar, yaz, sonbahar ve kış için ne sıklıkla sulanacağını ve gübreleneceğini, mevsime özel kısa bir ipucuyla birlikte belirler. Bir mevsim “Resting” (dinleniyor) olarak işaretlenebilir: “Less water and no feeding while it rests.” (Dinlenirken daha az su, gübre yok.) Gübre hatırlatıcıları o mevsimde durur ve gübrenin olduğu bir sonraki mevsimin ilk günü yeniden başlar. Her plan ayrıca “Happy between 15 and 30°C” (15 ile 30°C arasında mutlu) gibi bir sıcaklık aralığı içerir.
 
 (Screenshot: Mevsimsel bakım ekranı: her mevsim için sulama ve gübre aralığı, sıcaklık aralığı ve “Follow the seasons automatically” (mevsimleri otomatik takip et).)
 
@@ -1747,7 +1747,7 @@ UF/IFAS’a göre el tipi dijital bir ışık ölçer çoğu zaman en iyi seçen
 
 ## MULA’nın ışık ölçeri: lüks cinsinden bir tahmin
 
-MULA’nın arayüzü İngilizce; ışık ölçer de MULA Premium’un bir parçası. Onu “Garden” (Bahçe) sekmesindeki güneş simgesinden ya da yeni bir bitki eklerken ışık seçiminin yanındaki “Measure” (Ölç) düğmesinden açabilirsin. iPhone’unu bitkinin duracağı yerde tut, arka kamera pencereye baksın. MULA kameranın pozlamasını okur ve bunu yaklaşık bir değere çevirir, örneğin “About 2,400 lux · an estimate” (yaklaşık 2.400 lüks · bir tahmin).
+Işık ölçer MULA Premium’un bir parçası. Etiketleri İngilizce arayüzdeki halleriyle ve Türkçe karşılıklarıyla veriyoruz; iPhone’un Türkçeyse MULA bunları Türkçe gösterir. Onu “Garden” (Bahçe) sekmesindeki güneş simgesinden ya da yeni bir bitki eklerken ışık seçiminin yanındaki “Measure” (Ölç) düğmesinden açabilirsin. iPhone’unu bitkinin duracağı yerde tut, arka kamera pencereye baksın. MULA kameranın pozlamasını okur ve bunu yaklaşık bir değere çevirir, örneğin “About 2,400 lux · an estimate” (yaklaşık 2.400 lüks · bir tahmin).
 
 (Screenshot: Işık ölçer: “About 2,400 lux · an estimate” (yaklaşık 2.400 lüks · bir tahmin), “Bright, indirect” olarak okunuyor; altında bu köşeyi sevecek bitkiler.)
 
@@ -1858,7 +1858,7 @@ Don yalnızca kışın sorunu değil. RHS, geç ilkbahar donlarının hâlâ gö
 
 ## MULA, balkon bitkilerinin sıcaklığını nasıl izler?
 
-MULA’nın arayüzü İngilizce; etiketleri aynen, yanlarında Türkçe karşılıklarıyla yazıyoruz. Bir bitki eklediğinde MULA nerede yaşadığını sorar: **“Indoor”** (iç mekân), **“Balcony”** (balkon) ya da **“Outdoor”** (dış mekân). Her bitkinin mevsimsel planında ayrıca “Happy between 15 and 30°C” (15 ile 30°C arasında mutlu) gibi bir sıcaklık aralığı bulunur. Ücretsiz sürümde balkon ve dış mekân bitkileri, soğuk ve sıcak aylarda mevsimsel bir sıcaklık kontrolü alır.
+Ekran görüntüleri MULA’nın İngilizce arayüzünden; iPhone’un Türkçeyse MULA aynı ekranları Türkçe gösterir. Bu yüzden etiketleri İngilizce halleriyle ve yanlarında Türkçe karşılıklarıyla yazıyoruz. Bir bitki eklediğinde MULA nerede yaşadığını sorar: **“Indoor”** (iç mekân), **“Balcony”** (balkon) ya da **“Outdoor”** (dış mekân). Her bitkinin mevsimsel planında ayrıca “Happy between 15 and 30°C” (15 ile 30°C arasında mutlu) gibi bir sıcaklık aralığı bulunur. Ücretsiz sürümde balkon ve dış mekân bitkileri, soğuk ve sıcak aylarda mevsimsel bir sıcaklık kontrolü alır.
 
 **“Weather alerts”** (hava durumu uyarıları, Premium) bir adım öteye gider. Onları **“Settings → Reminders → Weather alerts”** (Ayarlar → Hatırlatıcılar → Hava durumu uyarıları) yolundan açarsın. MULA bundan sonra önümüzdeki üç günün Apple Hava Durumu tahminini alır ve en düşük ve en yüksek sıcaklıkları her balkon ve dış mekân bitkisinin sıcaklık aralığıyla karşılaştırır.
 
@@ -1999,7 +1999,7 @@ Uzun yolculuklarda eve uğrayan bir komşu ya da arkadaş hâlâ en güvenilir �
 
 ## MULA’da tatil modu
 
-MULA kullanıyorsan “Settings” (Ayarlar) içindeki “Vacation Mode” (Tatil Modu) tam bunun için var; MULA Premium’un bir parçası. Uygulamanın arayüzü İngilizce. Ekran “Going away?” (Bir yere mi gidiyorsun?) diye sorar. “Leaving” (Gidiş) ve “Back home” (Dönüş) tarihlerini seçer, ardından üç seçenekten birini işaretlersin:
+MULA kullanıyorsan “Settings” (Ayarlar) içindeki “Vacation Mode” (Tatil Modu) tam bunun için var; MULA Premium’un bir parçası (etiketleri İngilizce arayüzdeki halleriyle ve Türkçe karşılıklarıyla veriyoruz). Ekran “Going away?” (Bir yere mi gidiyorsun?) diye sorar. “Leaving” (Gidiş) ve “Back home” (Dönüş) tarihlerini seçer, ardından üç seçenekten birini işaretlersin:
 
 - **“Pause reminders” (hatırlatıcıları duraklat):** “Nothing is marked as done. You review on return.” (Hiçbir şey yapıldı olarak işaretlenmez. Dönünce sen gözden geçirirsin.)
 
@@ -2072,7 +2072,7 @@ Language: tr
 
 Evet. MULA tek bir kısa sorunun etrafında kurulu: “How does Momo's soil feel?” (Momo'nun toprağı nasıl?) Bu soruyu birkaç yerden yanıtlayabilirsin: bildirimin üzerinden, bir widget'tan, Apple Watch'tan ya da Siri'ye söyleyerek. Kural her yerde aynı. Sulama yalnızca toprağın kuru olduğunu söylediğinde kaydedilir; “A little moist” (biraz nemli) dersen MULA iki gün sonra yeniden sorar, “Wet” (ıslak) dersen bu tur atlanır. Hangisini kullanacağın, o an elinin altında ne olduğuna bağlı: telefonun, saatin ya da yalnızca sesin.
 
-MULA'nın arayüzü ve Siri ifadeleri İngilizce; ekrandaki yazıları olduğu gibi, ilk geçtikleri yerde Türkçe karşılıklarıyla veriyoruz.
+Siri ifadeleri İngilizce. Uygulama ise iPhone’unun dilini izler; ekran görüntüleri İngilizce arayüzden olduğu için yazıları İngilizce halleriyle, ilk geçtikleri yerde Türkçe karşılıklarıyla veriyoruz.
 
 | Nerede | Ne yapabilirsin | Ücretsiz mi, Premium mu |
 
@@ -2185,13 +2185,13 @@ Bitkinin takma adını, türünü ya da İngilizce yaygın adını kullanarak �
 URL: https://guledaaydemir.github.io/MULA/tr/rehber/reklamsiz-bitki-bakim-uygulamasi-iphone/
 Language: tr
 
-**Kısa cevap:** Sulamayı kaydetmeden önce toprağı yoklamanı isteyen, mevsimleri izleyen, reklam göstermeyen, hesap istemeyen, verilerini iPhone'unda tutan ve hatırlatmaları bir widget'tan ya da saatinden yanıtlamana izin veren bir bitki bakım uygulaması ara. MULA bu fikirler üzerine kuruldu ve 10 bitkiye kadar ücretsiz. Yalnızca Apple cihazlarında (iPhone, iPad, Apple çipli Mac ve Apple Watch) çalışıyor, arayüzü İngilizce, bitkilerin tam türünü değil cinsini tanıyor ve zararlıları ya da hastalıkları teşhis edemiyor.
+**Kısa cevap:** Sulamayı kaydetmeden önce toprağı yoklamanı isteyen, mevsimleri izleyen, reklam göstermeyen, hesap istemeyen, verilerini iPhone'unda tutan ve hatırlatmaları bir widget'tan ya da saatinden yanıtlamana izin veren bir bitki bakım uygulaması ara. MULA bu fikirler üzerine kuruldu ve 10 bitkiye kadar ücretsiz. Yalnızca Apple cihazlarında (iPhone, iPad, Apple çipli Mac ve Apple Watch) çalışıyor, Siri ifadeleri yalnızca İngilizce, bitkilerin tam türünü değil cinsini tanıyor ve zararlıları ya da hastalıkları teşhis edemiyor.
 
 - İyi bir sulama hatırlatıcısı sabit bir günde ısrar etmez, toprağı sorar.
 - Mevsimsel planlar önemli: pek çok saksı bitkisi kışın daha az besine, çoğu zaman daha az suya ihtiyaç duyar.
 - App Store'daki gizlilik bölümünde izleme verilerine ve hesap gerekip gerekmediğine bak.
 - MULA'da reklam, hesap ve izleme yok; bahçen iPhone'unda kalır.
-- Sınırları bil: yalnızca Apple cihazları, İngilizce arayüz, zararlı ya da hastalık teşhisi yok.
+- Sınırları bil: yalnızca Apple cihazları, Siri ifadeleri yalnızca İngilizce, zararlı ya da hastalık teşhisi yok.
 
 ## Bir bitki bakım uygulamasında nelere bakmalıyım?
 
@@ -2244,7 +2244,7 @@ Hiçbir uygulama herkese uymaz; sınırları baştan bilmek, sonradan hayal kır
 
 - **Yalnızca Apple cihazları.** MULA, iPhone'da iOS 17 ve sonrasını, iPad'de iPadOS 17 ve sonrasını gerektirir; Apple çipli Mac'lerde de çalışır ve bir Apple Watch uygulaması var (watchOS 10 ve sonrası). Android sürümü yok.
 
-- **İngilizce arayüz.** Uygulama şu an İngilizce; bu web sitesi ise İngilizce, Türkçe ve İspanyolca.
+- **Siri yalnızca İngilizce.** Uygulamanın kendisi Türkçe dahil 11 dilde (Türkçe, İngilizce, İspanyolca, Portekizce, Fransızca, Almanca, İtalyanca, Japonca, Korece, Arapça ve Rusça) ve iPhone’unun dilini izliyor; Siri ifadeleri ise İngilizce.
 
 - **Tür değil, cins.** “Not sure what it is?” (Ne olduğundan emin değil misin?) Apple'ın cihaz üzerindeki görüntü sınıflandırıcısını kullanır ve orkide, gül, kaktüs, eğrelti ya da palmiye gibi yaklaşık 20 bitki cinsini tanır; tam türü söylemez. Emin olmadığında bunu söyler ve seçimi sana bırakır.
 
@@ -2308,7 +2308,7 @@ Language: es
 
 MULA es una app tranquila para cuidar plantas y flores en el iPhone (iOS 17 o posterior) y el iPad, que también funciona en Mac con chip de Apple, con app para Apple Watch, widgets y Siri. Empezar lleva unos minutos: añades una planta, dices dónde vive y cuánta luz recibe, y aceptas un recordatorio amable. No hace falta cuenta y tu jardín se guarda en tu iPhone, no en un servidor.
 
-La interfaz de la app está en inglés; aquí citamos sus textos tal cual, con una traducción breve la primera vez. Tras una bienvenida corta, MULA pregunta “Would you like a gentle reminder?” (¿Quieres un recordatorio amable?), que es el permiso de notificaciones del iPhone, y tocas “Begin my garden” (Empezar mi jardín).
+MULA sigue el idioma de tu iPhone, así que con el iPhone en español la verás en español. Las capturas de esta guía son de la versión en inglés, por eso citamos los textos en inglés con su equivalente en español la primera vez. Tras una bienvenida corta, MULA pregunta “Would you like a gentle reminder?” (¿Quieres un recordatorio amable?), que es el permiso de notificaciones del iPhone, y tocas “Begin my garden” (Empezar mi jardín).
 
 - [ ] Añade tu primera planta
 - [ ] Indica dónde vive y cuánta luz recibe
@@ -2343,7 +2343,7 @@ No lo decide sola. Su idea central es “A soil check, never an order”: una re
 
 - **“Wet”** (mojada): no se registra nada y se salta esta vuelta.
 
-- **“Not sure”** (no lo sé): MULA te enseña a comprobarlo con una nota en inglés. En resumen: hunde un dedo unos 3 cm; si sale limpio y seco, toca regar, y si se le pega tierra, espera.
+- **“Not sure”** (no lo sé): MULA te enseña a comprobarlo con una nota breve. En resumen: hunde un dedo unos 3 cm; si sale limpio y seco, toca regar, y si se le pega tierra, espera.
 
 Si no es buen momento, “Remind me later” (Recuérdamelo más tarde) aplaza la pregunta.
 
@@ -2491,7 +2491,7 @@ La etiqueta del vivero puede indicar otra cosa para una variedad concreta; léel
 
 ## ¿Hay una app que te recuerde regar revisando la tierra?
 
-MULA es una app tranquila para iPhone construida sobre esta idea: nunca te ordena regar. Cuando se cumple el intervalo de una planta, pregunta **“How does Momo’s soil feel?”** (¿cómo está la tierra de Momo?) y tu respuesta decide. La app está en inglés; aquí va cada etiqueta con su traducción.
+MULA es una app tranquila para iPhone construida sobre esta idea: nunca te ordena regar. Cuando se cumple el intervalo de una planta, pregunta **“How does Momo’s soil feel?”** (¿cómo está la tierra de Momo?) y tu respuesta decide. Las capturas son de la versión en inglés (con el iPhone en español, MULA se ve en español); aquí va cada etiqueta con su traducción.
 
 (Screenshot: La comprobación de la tierra en MULA: “How does Momo’s soil feel?”)
 
@@ -2507,7 +2507,7 @@ Un riego solo se registra cuando dices que la tierra estaba seca, y la regla es 
 
 Los recordatorios llegan solo cuando una planta te necesita, nunca de noche y nunca más de una vez al día por planta. Cada planta tiene un plan de cuatro estaciones y, con “Follow the seasons automatically” (seguir las estaciones automáticamente) activado, las comprobaciones se ajustan al cambiar la estación. Los números de serie son puntos de partida, no reglas botánicas: verlos es gratis y editarlos es parte de MULA Premium. Más en la guía de cuidados por estación.
 
-> Tip: ¿Dudas de qué es “seca”? Toca **“Not sure”** (no lo sé). MULA muestra un método sencillo (en inglés): mete un dedo 3 cm en la tierra; si sale limpio y seco, toca regar; si se le pega tierra, espera.
+> Tip: ¿Dudas de qué es “seca”? Toca **“Not sure”** (no lo sé). MULA muestra un método sencillo: mete un dedo 3 cm en la tierra; si sale limpio y seco, toca regar; si se le pega tierra, espera.
 
 (Illustration: Nori, el ficus elástico (Ficus elastica) del jardín de ejemplo de MULA.)
 
@@ -2532,7 +2532,7 @@ Cuando los primeros centímetros del sustrato se noten secos, no en un día fijo
 Mete un dedo unos 2–5 cm en el sustrato. Si a esa profundidad está seco y la maceta pesa poco, riega a fondo hasta que salga agua por el agujero de drenaje. Si se nota húmedo o la tierra se pega al dedo, vuelve a mirar en uno o dos días.
 
 **¿Hay alguna app que me recuerde regar las plantas?**
-MULA, una app tranquila para iPhone, envía un recordatorio suave cuando se cumple el intervalo de una planta, pero en lugar de decirte que riegues te pregunta cómo está la tierra. Solo “Dry” (seca) registra un riego; “A little moist” (un poco húmeda) vuelve a preguntar en dos días y “Wet” (mojada) salta la ronda. La interfaz está en inglés, y es gratis hasta 10 plantas, sin anuncios y sin cuenta.
+MULA, una app tranquila para iPhone, envía un recordatorio suave cuando se cumple el intervalo de una planta, pero en lugar de decirte que riegues te pregunta cómo está la tierra. Solo “Dry” (seca) registra un riego; “A little moist” (un poco húmeda) vuelve a preguntar en dos días y “Wet” (mojada) salta la ronda. Está en 11 idiomas, incluido el español, y es gratis hasta 10 plantas, sin anuncios y sin cuenta.
 
 **¿Hay que regar menos las plantas de interior en invierno?**
 Normalmente sí. La mayoría crece más despacio en invierno y su tierra tarda más en secarse, sobre todo en una habitación fresca. Con calefacción las macetas pueden secarse rápido igualmente, así que sigue tocando la tierra en lugar de pasar a otro calendario fijo.
@@ -2640,7 +2640,7 @@ MULA no puede diagnosticar plagas ni enfermedades, y sus planes son puntos de pa
 
 El exceso de riego rara vez es un gran error: suele ser la costumbre de regar un día fijo, la planta haya usado el agua o no. Para romperla, comprueba antes de cada riego, riega a fondo solo con el sustrato seco y deja que la estación marque el ritmo. Más en la guía sobre cada cuánto regar las plantas de interior.
 
-MULA, una app tranquila para iPhone, nace de esa idea. Cuando se cumple el intervalo de una planta, en lugar de decirte que riegues pregunta **“How does Momo’s soil feel?”** (¿cómo está la tierra de Momo?); la app está en inglés. Solo **“Dry”** (seca) registra un riego. **“A little moist”** (un poco húmeda) vuelve a preguntar en dos días y **“Wet”** (mojada) salta la ronda, así que una maceta empapada nunca recibe agua extra solo porque llegó una fecha.
+MULA, una app tranquila para iPhone, nace de esa idea. Cuando se cumple el intervalo de una planta, en lugar de decirte que riegues pregunta **“How does Momo’s soil feel?”** (¿cómo está la tierra de Momo?), en español si tu iPhone está en español. Solo **“Dry”** (seca) registra un riego. **“A little moist”** (un poco húmeda) vuelve a preguntar en dos días y **“Wet”** (mojada) salta la ronda, así que una maceta empapada nunca recibe agua extra solo porque llegó una fecha.
 
 (Screenshot: La ficha de Momo en MULA: dónde vive, su luz y su plan.)
 
@@ -2754,7 +2754,7 @@ Crecer en primavera y descansar en invierno es una buena pauta, pero algunas pla
 
 ## Cómo funcionan los planes de cuatro estaciones de MULA
 
-La app está en inglés; citamos sus textos con una traducción breve. En MULA, cada planta tiene un plan de cuatro estaciones que fija cada cuánto regar y abonar, con un consejo breve por estación. Una estación puede marcarse como “Resting” (en reposo): “Less water and no feeding while it rests.” (Menos agua y nada de abono mientras descansa). El abono se pausa entonces y vuelve el primer día de la siguiente estación con abono. Cada plan incluye también un rango de temperatura, como “Happy between 15 and 30°C” (a gusto entre 15 y 30 °C).
+Las capturas son de MULA en inglés; si tu iPhone está en español, la app muestra las mismas pantallas en español. Por eso citamos cada texto en inglés con su equivalente en español. En MULA, cada planta tiene un plan de cuatro estaciones que fija cada cuánto regar y abonar, con un consejo breve por estación. Una estación puede marcarse como “Resting” (en reposo): “Less water and no feeding while it rests.” (Menos agua y nada de abono mientras descansa). El abono se pausa entonces y vuelve el primer día de la siguiente estación con abono. Cada plan incluye también un rango de temperatura, como “Happy between 15 and 30°C” (a gusto entre 15 y 30 °C).
 
 (Screenshot: Cuidado estacional: riego y abono por estación, rango de temperatura y “Follow the seasons automatically” (seguir las estaciones automáticamente).)
 
@@ -2891,7 +2891,7 @@ Según UF/IFAS, un medidor de luz digital de mano suele ser la mejor opción. La
 
 ## El medidor de luz de MULA: una estimación en lux
 
-La interfaz de MULA está en inglés, y el medidor de luz es parte de MULA Premium. Ábrelo desde el icono del sol en “Garden” (Jardín) o con “Measure” (Medir), junto a la opción de luz, al añadir una planta. Sostén el iPhone donde vivirá la planta, con la cámara trasera hacia la ventana. MULA lee la exposición de la cámara y da un valor aproximado, como “About 2,400 lux · an estimate” (unos 2400 lux · una estimación).
+El medidor de luz es parte de MULA Premium. Citamos los textos de la versión en inglés con su equivalente en español; si tu iPhone está en español, MULA los muestra en español. Ábrelo desde el icono del sol en “Garden” (Jardín) o con “Measure” (Medir), junto a la opción de luz, al añadir una planta. Sostén el iPhone donde vivirá la planta, con la cámara trasera hacia la ventana. MULA lee la exposición de la cámara y da un valor aproximado, como “About 2,400 lux · an estimate” (unos 2400 lux · una estimación).
 
 (Screenshot: El medidor de luz: “About 2,400 lux · an estimate”, clasificado como “Bright, indirect”, con plantas que estarían a gusto ahí.)
 
@@ -3002,7 +3002,7 @@ La helada no es solo cosa del invierno. La RHS señala que las heladas tardías 
 
 ## Cómo vigila MULA la temperatura de tus plantas de balcón
 
-La app está en inglés; citamos sus textos con una traducción breve. Al añadir una planta, MULA pregunta dónde vive: **“Indoor”** (interior), **“Balcony”** (balcón) u **“Outdoor”** (exterior). Cada planta tiene además un rango de temperatura en su plan estacional, como “Happy between 15 and 30°C” (a gusto entre 15 y 30 °C). En la versión gratuita, las plantas de balcón y exterior reciben una revisión estacional de temperatura en los meses fríos y calurosos.
+Las capturas son de MULA en inglés; si tu iPhone está en español, la app muestra las mismas pantallas en español. Por eso citamos cada texto en inglés con su equivalente en español. Al añadir una planta, MULA pregunta dónde vive: **“Indoor”** (interior), **“Balcony”** (balcón) u **“Outdoor”** (exterior). Cada planta tiene además un rango de temperatura en su plan estacional, como “Happy between 15 and 30°C” (a gusto entre 15 y 30 °C). En la versión gratuita, las plantas de balcón y exterior reciben una revisión estacional de temperatura en los meses fríos y calurosos.
 
 **“Weather alerts”** (alertas del tiempo, Premium) van más allá. Se activan en **“Settings → Reminders → Weather alerts”** (Ajustes → Recordatorios → Alertas del tiempo). MULA toma la previsión de Apple Weather para los tres días siguientes y compara mínimas y máximas con el rango de cada planta de balcón y exterior.
 
@@ -3143,7 +3143,7 @@ El tercer punto es clave: quien riega todas las macetas cada vez puede encharcar
 
 ## El modo vacaciones de MULA
 
-En MULA, “Vacation Mode” (modo vacaciones), en “Settings” (Ajustes), está pensado para esto; es parte de MULA Premium y, como toda la app, está en inglés. La pantalla pregunta “Going away?” (¿te vas?). Eliges las fechas “Leaving” (salida) y “Back home” (vuelta) y una de tres opciones:
+En MULA, “Vacation Mode” (modo vacaciones), en “Settings” (Ajustes), está pensado para esto; es parte de MULA Premium (citamos los textos de la versión en inglés con su equivalente en español). La pantalla pregunta “Going away?” (¿te vas?). Eliges las fechas “Leaving” (salida) y “Back home” (vuelta) y una de tres opciones:
 
 - **“Pause reminders” (pausar recordatorios):** “Nothing is marked as done. You review on return.” (No se marca nada como hecho. Lo revisas al volver.)
 
@@ -3216,7 +3216,7 @@ Language: es
 
 Sí. MULA gira en torno a una pregunta breve, “How does Momo's soil feel?” (¿Cómo está la tierra de Momo?), y puedes responderla en varios sitios: en la notificación, en un widget, en el Apple Watch o hablando con Siri. La regla es la misma en todos. Un riego solo se registra cuando dices que la tierra estaba seca; con “A little moist” (un poco húmeda) MULA vuelve a preguntar en dos días, y con “Wet” (mojada) se salta esta vuelta. Usar uno u otro depende de lo que tengas a mano: el teléfono, el reloj o solo tu voz.
 
-La interfaz de MULA y las frases de Siri están en inglés; citamos los textos tal cual, con su traducción la primera vez.
+Las frases de Siri están en inglés. La app sigue el idioma de tu iPhone; como las capturas son de la versión en inglés, citamos los textos en inglés con su traducción la primera vez.
 
 | Dónde | Qué puedes hacer | Gratis o Premium |
 
@@ -3329,13 +3329,13 @@ Los recordatorios que agrupan tres o más plantas no tienen botones. Tócalo par
 URL: https://guledaaydemir.github.io/MULA/es/guias/app-cuidado-plantas-iphone-sin-anuncios/
 Language: es
 
-**Respuesta corta:** Busca una app para cuidar plantas que te pida revisar la tierra antes de registrar un riego, que siga las estaciones, que no muestre anuncios, que no exija cuenta, que guarde tus datos en el iPhone y que te deje responder a los recordatorios desde un widget o el reloj. MULA se creó en torno a esas ideas y es gratis hasta 10 plantas. Solo funciona en dispositivos Apple (iPhone, iPad, Mac con chip de Apple y Apple Watch), su interfaz está en inglés, reconoce tipos de planta y no especies exactas, y no puede diagnosticar plagas ni enfermedades.
+**Respuesta corta:** Busca una app para cuidar plantas que te pida revisar la tierra antes de registrar un riego, que siga las estaciones, que no muestre anuncios, que no exija cuenta, que guarde tus datos en el iPhone y que te deje responder a los recordatorios desde un widget o el reloj. MULA se creó en torno a esas ideas y es gratis hasta 10 plantas. Solo funciona en dispositivos Apple (iPhone, iPad, Mac con chip de Apple y Apple Watch), sus frases de Siri son solo en inglés, reconoce tipos de planta y no especies exactas, y no puede diagnosticar plagas ni enfermedades.
 
 - Un buen recordatorio de riego pregunta por la tierra en lugar de imponer un día fijo.
 - Los planes por estación importan: muchas plantas de interior necesitan menos abono, y a menudo menos agua, en invierno.
 - Revisa la sección de privacidad del App Store por si hay rastreo, y si hace falta una cuenta.
 - MULA no tiene anuncios, cuenta ni rastreo, y guarda tu jardín en el iPhone.
-- Conoce los límites: solo dispositivos Apple, interfaz en inglés, sin diagnóstico de plagas ni enfermedades.
+- Conoce los límites: solo dispositivos Apple, frases de Siri solo en inglés, sin diagnóstico de plagas ni enfermedades.
 
 ## ¿Qué debo buscar en una app para cuidar plantas?
 
@@ -3388,7 +3388,7 @@ Ninguna app sirve para todo el mundo, y es mejor conocer los límites antes de e
 
 - **Solo dispositivos Apple.** MULA necesita iOS 17 o posterior en iPhone o iPadOS 17 o posterior en iPad, también funciona en Mac con chip de Apple y tiene app para Apple Watch (watchOS 10 o posterior). No hay versión para Android.
 
-- **Interfaz en inglés.** La app está por ahora en inglés; esta web está en inglés, turco y español.
+- **Siri solo en inglés.** La app está en 11 idiomas (español, inglés, turco, portugués, francés, alemán, italiano, japonés, coreano, árabe y ruso) y sigue el idioma de tu iPhone, pero las frases de Siri son en inglés.
 
 - **Tipos, no especies.** “Not sure what it is?” (¿No sabes qué es?) usa el clasificador de imágenes de Apple en el dispositivo y reconoce unos 20 tipos de planta, como orquídea, rosa, cactus, helecho o palmera, no especies exactas. Si duda, lo dice y eliges tú.
 

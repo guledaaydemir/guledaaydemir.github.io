@@ -11,13 +11,13 @@ GUIDE = {
         "description": "How to choose a plant care app for iPhone: soil checks over fixed schedules, seasonal plans, no ads or account, data on your device, and honest limits.",
         "h1": "How to choose a plant care app for iPhone: a calm checklist",
         "kicker": "Choosing an app",
-        "answer": "Look for a plant care app that asks you to check the soil before it logs a watering, follows the seasons, shows no ads, needs no account, keeps your data on your iPhone and lets you answer reminders from a widget or your watch. MULA was made around those ideas and is free for up to 10 plants. It runs only on Apple devices (iPhone, iPad, Apple silicon Mac and Apple Watch), its interface is in English, it recognises plant kinds rather than exact species, and it cannot diagnose pests or diseases.",
+        "answer": "Look for a plant care app that asks you to check the soil before it logs a watering, follows the seasons, shows no ads, needs no account, keeps your data on your iPhone and lets you answer reminders from a widget or your watch. MULA was made around those ideas and is free for up to 10 plants. It runs only on Apple devices (iPhone, iPad, Apple silicon Mac and Apple Watch), its Siri phrases are English only, it recognises plant kinds rather than exact species, and it cannot diagnose pests or diseases.",
         "takeaways": [
             "A good watering reminder asks about the soil instead of insisting on a fixed day.",
             "Seasonal plans matter: many houseplants need less food, and often less water, in winter.",
             "Check the App Store privacy section for tracking, and whether an account is required.",
             "MULA has no ads, no account and no tracking, and keeps your garden on your iPhone.",
-            "Know the limits: Apple devices only, English interface, no pest or disease diagnosis.",
+            "Know the limits: Apple devices only, Siri phrases in English only, no pest or disease diagnosis.",
         ],
         "body": """<h2>What should I look for in a plant care app?</h2>
 <p>A plant care app should make looking after plants calmer, not noisier. Before you download one, it helps to know what you want it to do and what you would rather it didn’t. Here is a short checklist that works for any app, followed by honest notes on how MULA, the app this site is about, fits it and where it does not.</p>
@@ -41,7 +41,7 @@ GUIDE = {
 <p>No app suits everyone, and it is better to know the limits before you start.</p>
 <ul>
 <li><strong>Apple devices only.</strong> MULA needs iOS 17 or later on iPhone or iPadOS 17 or later on iPad, also runs on Macs with Apple silicon, and has an Apple Watch app (watchOS 10 or later). There is no Android version.</li>
-<li><strong>English interface.</strong> The app is currently in English; this website is in English, Turkish and Spanish.</li>
+<li><strong>Siri in English only.</strong> The app itself speaks 11 languages (English, Turkish, Spanish, Portuguese, French, German, Italian, Japanese, Korean, Arabic and Russian) and follows your iPhone’s language, but the Siri phrases are English.</li>
 <li><strong>Kinds, not species.</strong> “Not sure what it is?” uses Apple’s on-device image classifier and recognises about 20 plant kinds, such as orchid, rose, cactus, fern or palm, not exact species. When it is not confident, it says so and you choose.</li>
 <li><strong>No diagnosis.</strong> MULA cannot diagnose pests or diseases, and its plans are not professional horticultural advice.</li>
 <li><strong>Estimates, not instruments.</strong> The light meter (Premium) gives a rough reading in lux from the camera’s exposure, not a lab measurement.</li>
@@ -80,13 +80,13 @@ GUIDE = {
         "description": "iPhone için bitki bakım uygulaması nasıl seçilir: sabit takvim yerine toprak kontrolü, mevsimsel planlar, reklamsız ve hesapsız kullanım, dürüst sınırlar.",
         "h1": "iPhone için bitki bakım uygulaması nasıl seçilir: sakin bir kontrol listesi",
         "kicker": "Uygulama seçmek",
-        "answer": "Sulamayı kaydetmeden önce toprağı yoklamanı isteyen, mevsimleri izleyen, reklam göstermeyen, hesap istemeyen, verilerini iPhone'unda tutan ve hatırlatmaları bir widget'tan ya da saatinden yanıtlamana izin veren bir bitki bakım uygulaması ara. MULA bu fikirler üzerine kuruldu ve 10 bitkiye kadar ücretsiz. Yalnızca Apple cihazlarında (iPhone, iPad, Apple çipli Mac ve Apple Watch) çalışıyor, arayüzü İngilizce, bitkilerin tam türünü değil cinsini tanıyor ve zararlıları ya da hastalıkları teşhis edemiyor.",
+        "answer": "Sulamayı kaydetmeden önce toprağı yoklamanı isteyen, mevsimleri izleyen, reklam göstermeyen, hesap istemeyen, verilerini iPhone'unda tutan ve hatırlatmaları bir widget'tan ya da saatinden yanıtlamana izin veren bir bitki bakım uygulaması ara. MULA bu fikirler üzerine kuruldu ve 10 bitkiye kadar ücretsiz. Yalnızca Apple cihazlarında (iPhone, iPad, Apple çipli Mac ve Apple Watch) çalışıyor, Siri ifadeleri yalnızca İngilizce, bitkilerin tam türünü değil cinsini tanıyor ve zararlıları ya da hastalıkları teşhis edemiyor.",
         "takeaways": [
             "İyi bir sulama hatırlatıcısı sabit bir günde ısrar etmez, toprağı sorar.",
             "Mevsimsel planlar önemli: pek çok saksı bitkisi kışın daha az besine, çoğu zaman daha az suya ihtiyaç duyar.",
             "App Store'daki gizlilik bölümünde izleme verilerine ve hesap gerekip gerekmediğine bak.",
             "MULA'da reklam, hesap ve izleme yok; bahçen iPhone'unda kalır.",
-            "Sınırları bil: yalnızca Apple cihazları, İngilizce arayüz, zararlı ya da hastalık teşhisi yok.",
+            "Sınırları bil: yalnızca Apple cihazları, Siri ifadeleri yalnızca İngilizce, zararlı ya da hastalık teşhisi yok.",
         ],
         "body": """<h2>Bir bitki bakım uygulamasında nelere bakmalıyım?</h2>
 <p>İyi bir bitki bakım uygulaması bitkilerle ilgilenmeyi sakinleştirmeli, hayatına gürültü eklememeli. İndirmeden önce ondan ne beklediğini ve neyi istemediğini bilmek işini kolaylaştırır. Aşağıda her uygulama için kullanabileceğin kısa bir kontrol listesi var; ardından bu sitenin konusu olan MULA'nın bu listeye nerede uyduğunu ve nerede uymadığını dürüstçe anlatıyoruz.</p>
@@ -110,7 +110,7 @@ GUIDE = {
 <p>Hiçbir uygulama herkese uymaz; sınırları baştan bilmek, sonradan hayal kırıklığı yaşamaktan iyidir.</p>
 <ul>
 <li><strong>Yalnızca Apple cihazları.</strong> MULA, iPhone'da iOS 17 ve sonrasını, iPad'de iPadOS 17 ve sonrasını gerektirir; Apple çipli Mac'lerde de çalışır ve bir Apple Watch uygulaması var (watchOS 10 ve sonrası). Android sürümü yok.</li>
-<li><strong>İngilizce arayüz.</strong> Uygulama şu an İngilizce; bu web sitesi ise İngilizce, Türkçe ve İspanyolca.</li>
+<li><strong>Siri yalnızca İngilizce.</strong> Uygulamanın kendisi Türkçe dahil 11 dilde (Türkçe, İngilizce, İspanyolca, Portekizce, Fransızca, Almanca, İtalyanca, Japonca, Korece, Arapça ve Rusça) ve iPhone’unun dilini izliyor; Siri ifadeleri ise İngilizce.</li>
 <li><strong>Tür değil, cins.</strong> “Not sure what it is?” (Ne olduğundan emin değil misin?) Apple'ın cihaz üzerindeki görüntü sınıflandırıcısını kullanır ve orkide, gül, kaktüs, eğrelti ya da palmiye gibi yaklaşık 20 bitki cinsini tanır; tam türü söylemez. Emin olmadığında bunu söyler ve seçimi sana bırakır.</li>
 <li><strong>Teşhis yok.</strong> MULA zararlıları ya da hastalıkları teşhis edemez; planları profesyonel bahçecilik tavsiyesi değildir.</li>
 <li><strong>Ölçüm değil, tahmin.</strong> Işık ölçer (Premium) kameranın pozlamasından lüks cinsinden kaba bir tahmin verir; laboratuvar ölçümü değildir.</li>
@@ -149,13 +149,13 @@ GUIDE = {
         "description": "Cómo elegir una app para cuidar plantas en iPhone: revisar la tierra en vez de días fijos, planes por estación, sin anuncios ni cuenta y límites claros.",
         "h1": "Cómo elegir una app para cuidar plantas en el iPhone: una lista tranquila",
         "kicker": "Elegir una app",
-        "answer": "Busca una app para cuidar plantas que te pida revisar la tierra antes de registrar un riego, que siga las estaciones, que no muestre anuncios, que no exija cuenta, que guarde tus datos en el iPhone y que te deje responder a los recordatorios desde un widget o el reloj. MULA se creó en torno a esas ideas y es gratis hasta 10 plantas. Solo funciona en dispositivos Apple (iPhone, iPad, Mac con chip de Apple y Apple Watch), su interfaz está en inglés, reconoce tipos de planta y no especies exactas, y no puede diagnosticar plagas ni enfermedades.",
+        "answer": "Busca una app para cuidar plantas que te pida revisar la tierra antes de registrar un riego, que siga las estaciones, que no muestre anuncios, que no exija cuenta, que guarde tus datos en el iPhone y que te deje responder a los recordatorios desde un widget o el reloj. MULA se creó en torno a esas ideas y es gratis hasta 10 plantas. Solo funciona en dispositivos Apple (iPhone, iPad, Mac con chip de Apple y Apple Watch), sus frases de Siri son solo en inglés, reconoce tipos de planta y no especies exactas, y no puede diagnosticar plagas ni enfermedades.",
         "takeaways": [
             "Un buen recordatorio de riego pregunta por la tierra en lugar de imponer un día fijo.",
             "Los planes por estación importan: muchas plantas de interior necesitan menos abono, y a menudo menos agua, en invierno.",
             "Revisa la sección de privacidad del App Store por si hay rastreo, y si hace falta una cuenta.",
             "MULA no tiene anuncios, cuenta ni rastreo, y guarda tu jardín en el iPhone.",
-            "Conoce los límites: solo dispositivos Apple, interfaz en inglés, sin diagnóstico de plagas ni enfermedades.",
+            "Conoce los límites: solo dispositivos Apple, frases de Siri solo en inglés, sin diagnóstico de plagas ni enfermedades.",
         ],
         "body": """<h2>¿Qué debo buscar en una app para cuidar plantas?</h2>
 <p>Una app de plantas debería hacer el cuidado más tranquilo, no más ruidoso. Antes de descargar una, ayuda saber qué esperas de ella. Aquí tienes una lista breve que sirve para cualquier app y, después, notas honestas sobre cómo encaja MULA, la app de esta web, y dónde no.</p>
@@ -179,7 +179,7 @@ GUIDE = {
 <p>Ninguna app sirve para todo el mundo, y es mejor conocer los límites antes de empezar.</p>
 <ul>
 <li><strong>Solo dispositivos Apple.</strong> MULA necesita iOS 17 o posterior en iPhone o iPadOS 17 o posterior en iPad, también funciona en Mac con chip de Apple y tiene app para Apple Watch (watchOS 10 o posterior). No hay versión para Android.</li>
-<li><strong>Interfaz en inglés.</strong> La app está por ahora en inglés; esta web está en inglés, turco y español.</li>
+<li><strong>Siri solo en inglés.</strong> La app está en 11 idiomas (español, inglés, turco, portugués, francés, alemán, italiano, japonés, coreano, árabe y ruso) y sigue el idioma de tu iPhone, pero las frases de Siri son en inglés.</li>
 <li><strong>Tipos, no especies.</strong> “Not sure what it is?” (¿No sabes qué es?) usa el clasificador de imágenes de Apple en el dispositivo y reconoce unos 20 tipos de planta, como orquídea, rosa, cactus, helecho o palmera, no especies exactas. Si duda, lo dice y eliges tú.</li>
 <li><strong>Sin diagnóstico.</strong> MULA no puede diagnosticar plagas ni enfermedades, y sus planes no son consejo profesional de horticultura.</li>
 <li><strong>Estimaciones, no instrumentos.</strong> El medidor de luz (Premium) da una lectura aproximada en lux a partir de la exposición de la cámara, no una medición de laboratorio.</li>

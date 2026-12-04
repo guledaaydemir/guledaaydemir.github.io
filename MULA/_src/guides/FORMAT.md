@@ -115,10 +115,14 @@ photo of the plant above and MULA's cut-paper geometric portrait of it below.
 - Each language is written natively for its readers, not translated word for word. Same facts, same
   structure (same h2 sections, same faq count) in all three. Spanish: neutral Spanish, "tú". Turkish:
   natural, warm, "sen" form, correct Turkish characters (ç ğ ı İ ö ş ü).
-- The app's interface is in **English** only. In EN, quote the English labels in bold or quotes (e.g.
-  **Today**, "A little moist"). In TR and ES, keep the English label exactly as it appears in the app, in
-  quotes, and add a short translation in parentheses the first time, e.g. TR: “Dry · I watered it” (Kuru ·
-  suladım), ES: “A little moist” (un poco húmeda). Never pretend the app shows Turkish or Spanish text.
+- The app is localized: it follows the iPhone's language and speaks 11 languages, including Turkish and
+  Spanish (see `../FACTS.md`, App languages). **Siri phrases are English only.** The screenshots in
+  `shots/en/` are from the English app. In EN, quote the English labels in bold or quotes (e.g. **Today**,
+  "A little moist"). In TR and ES, either quote the label as the app shows it in that language, copied
+  exactly from the app's string catalog (`~/MULA/MULA/Localizable.xcstrings`, e.g. TR “Biraz nemli”, ES “Un
+  poco húmeda”), or, next to an English screenshot, keep the English label in quotes with a short
+  translation in parentheses the first time, e.g. TR: “Dry · I watered it” (Kuru · suladım). Never say the
+  app is English-only; never invent a translated label that is not in the catalog.
 - Product facts must match `../FACTS.md`; never invent features, prices, trial lengths other than the
   1-week trial, numbers, reviews or awards. Be clear about Free vs Premium where it matters. Never call the
   app "the best"; let the facts speak.

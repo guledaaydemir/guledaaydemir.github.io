@@ -30,6 +30,8 @@ never from memory. Keep it valid JSON (UTF-8, no comments).
   "companions": [                                // 2-5 other apps of the developer that pair naturally
     {"app": "PETO", "angle": "one daily care routine for pets and plants; pet-safe houseplants"}
   ],
+  "extra_shot_dirs": ["/MULA/assets/img/widgets/"], // optional: other folders of real app renders (widgets,
+                                                 // Watch) that check.py accepts as the app's own screenshots
   "shots": {                                     // 5-12 REAL app screenshots already in the repo
     "today": {
       "src": "/MULA/assets/shots/en/today.webp", // served path (exact case), must exist

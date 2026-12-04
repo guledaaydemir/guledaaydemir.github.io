@@ -110,7 +110,7 @@ GUIDE = {
         ],
         "body": """<h2>Bitki hatırlatmalarını uygulamayı açmadan yanıtlayabilir miyim?</h2>
 <p>Evet. MULA tek bir kısa sorunun etrafında kurulu: “How does Momo's soil feel?” (Momo'nun toprağı nasıl?) Bu soruyu birkaç yerden yanıtlayabilirsin: bildirimin üzerinden, bir widget'tan, Apple Watch'tan ya da Siri'ye söyleyerek. Kural her yerde aynı. Sulama yalnızca toprağın kuru olduğunu söylediğinde kaydedilir; “A little moist” (biraz nemli) dersen MULA iki gün sonra yeniden sorar, “Wet” (ıslak) dersen bu tur atlanır. Hangisini kullanacağın, o an elinin altında ne olduğuna bağlı: telefonun, saatin ya da yalnızca sesin.</p>
-<p>MULA'nın arayüzü ve Siri ifadeleri İngilizce; ekrandaki yazıları olduğu gibi, ilk geçtikleri yerde Türkçe karşılıklarıyla veriyoruz.</p>
+<p>Siri ifadeleri İngilizce. Uygulama ise iPhone’unun dilini izler; ekran görüntüleri İngilizce arayüzden olduğu için yazıları İngilizce halleriyle, ilk geçtikleri yerde Türkçe karşılıklarıyla veriyoruz.</p>
 <table>
 <thead><tr><th>Nerede</th><th>Ne yapabilirsin</th><th>Ücretsiz mi, Premium mu</th></tr></thead>
 <tbody>
@@ -200,7 +200,7 @@ GUIDE = {
         ],
         "body": """<h2>¿Puedo responder a los recordatorios de mis plantas sin abrir la app?</h2>
 <p>Sí. MULA gira en torno a una pregunta breve, “How does Momo's soil feel?” (¿Cómo está la tierra de Momo?), y puedes responderla en varios sitios: en la notificación, en un widget, en el Apple Watch o hablando con Siri. La regla es la misma en todos. Un riego solo se registra cuando dices que la tierra estaba seca; con “A little moist” (un poco húmeda) MULA vuelve a preguntar en dos días, y con “Wet” (mojada) se salta esta vuelta. Usar uno u otro depende de lo que tengas a mano: el teléfono, el reloj o solo tu voz.</p>
-<p>La interfaz de MULA y las frases de Siri están en inglés; citamos los textos tal cual, con su traducción la primera vez.</p>
+<p>Las frases de Siri están en inglés. La app sigue el idioma de tu iPhone; como las capturas son de la versión en inglés, citamos los textos en inglés con su traducción la primera vez.</p>
 <table>
 <thead><tr><th>Dónde</th><th>Qué puedes hacer</th><th>Gratis o Premium</th></tr></thead>
 <tbody>

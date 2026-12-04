@@ -193,9 +193,9 @@ GUIDE = {
 <p>Zehirsiz bir bitki bile mideyi bozabilir: ASPCA, herhangi bir bitkiyi yemenin köpek ve kedilerde kusmaya yol açabileceğini hatırlatıyor. Hayvanın tanımadığın bir bitkiyi çiğnediyse, veterinerine göstermek için fotoğrafını çek.</p>
 
 <h2>Evde kedi ya da köpek varken kış bitkilerini nasıl yaşatırsın?</h2>
-<p>Hediye gelen bitkilere hayvanların ulaşamayacağı bir yer (yüksek bir raf ya da girmedikleri bir oda) ve kendi sakin rutinlerini ver. PETO ile aynı geliştiricinin iPhone uygulaması MULA: Plant Care asla sulama emri vermez: Zamanı gelen bitki için toprağın nasıl olduğunu sorar ve yalnızca “Dry” (kuru) cevabı sulamayı kaydeder; “A little moist” (biraz nemli) iki gün sonra yeniden sorar, “Wet” (ıslak) bu turu atlar. Atatürk çiçeği 20 türlük kataloğunda var, diğer bitkiler genel bir bakım planıyla eklenir, ücretsiz sürüm 10 bitkiye kadar tutar. Uygulamanın arayüzü İngilizce. MULA zehirlilik hakkında bilgi vermez; bunun için ASPCA listesine bak.</p>
+<p>Hediye gelen bitkilere hayvanların ulaşamayacağı bir yer (yüksek bir raf ya da girmedikleri bir oda) ve kendi sakin rutinlerini ver. PETO ile aynı geliştiricinin iPhone uygulaması MULA: Plant Care asla sulama emri vermez: Zamanı gelen bitki için toprağın nasıl olduğunu sorar ve yalnızca “Dry” (kuru) cevabı sulamayı kaydeder; “A little moist” (biraz nemli) iki gün sonra yeniden sorar, “Wet” (ıslak) bu turu atlar. Atatürk çiçeği 20 türlük kataloğunda var, diğer bitkiler genel bir bakım planıyla eklenir, ücretsiz sürüm 10 bitkiye kadar tutar. MULA zehirlilik hakkında bilgi vermez; bunun için ASPCA listesine bak.</p>
 
-[[app:MULA|soil|MULA’nın toprak kontrolü (uygulama İngilizce): “How does Momo’s soil feel?” sorusu ve Dry, A little moist, Wet, Not sure seçenekleri.]]
+[[app:MULA|soil|MULA’nın toprak kontrolü (İngilizce arayüz): “How does Momo’s soil feel?” sorusu ve Dry, A little moist, Wet, Not sure seçenekleri.]]
 
 <p>Yeni bitkiyi ekle, nerede durduğunu (Indoor, Balcony ya da Outdoor: iç mekân, balkon, dış mekân) ve ne kadar ışık aldığını seç; sonra takvime göre değil, toprak kontrolüne göre sula. Tatile mi gidiyorsun? MULA’nın <a href="/MULA/tr/rehber/tatildeyken-bitkiler-nasil-sulanir/">tatilde bitki sulama rehberine</a> bak.</p>
 
@@ -318,9 +318,9 @@ GUIDE = {
 <p>Hasta una planta no tóxica puede causar vómitos si la comen, recuerda la ASPCA. Si tu mascota mordisquea una que no conoces, hazle una foto para el veterinario.</p>
 
 <h2>¿Cómo cuidar las plantas navideñas si tienes mascotas?</h2>
-<p>Pon las plantas de regalo donde no lleguen tus mascotas (una balda alta, un cuarto cerrado) y dales una rutina tranquila. MULA: Plant Care, app para iPhone de la misma desarrolladora que PETO, nunca ordena regar: cuando le toca a una planta, pregunta cómo está la tierra y solo “Dry” (seca) registra un riego; “A little moist” (algo húmeda) vuelve a preguntar a los dos días y “Wet” (mojada) se salta esa vuelta. La flor de Pascua está entre sus 20 especies y la versión gratuita guarda hasta 10 plantas. La app está en inglés y no juzga la toxicidad: para eso, la lista de la ASPCA.</p>
+<p>Pon las plantas de regalo donde no lleguen tus mascotas (una balda alta, un cuarto cerrado) y dales una rutina tranquila. MULA: Plant Care, app para iPhone de la misma desarrolladora que PETO, nunca ordena regar: cuando le toca a una planta, pregunta cómo está la tierra y solo “Dry” (seca) registra un riego; “A little moist” (algo húmeda) vuelve a preguntar a los dos días y “Wet” (mojada) se salta esa vuelta. La flor de Pascua está entre sus 20 especies y la versión gratuita guarda hasta 10 plantas. La app no juzga la toxicidad: para eso, la lista de la ASPCA.</p>
 
-[[app:MULA|soil|Revisión de la tierra en MULA (app en inglés): «How does Momo’s soil feel?» con Dry, A little moist, Wet y Not sure.]]
+[[app:MULA|soil|Revisión de la tierra en MULA (interfaz en inglés): «How does Momo’s soil feel?» con Dry, A little moist, Wet y Not sure.]]
 
 <p>Añade la planta, indica dónde vive (Indoor, Balcony u Outdoor) y cuánta luz recibe, y riega según la tierra, no según el calendario. ¿Te vas en las fiestas? Mira la guía de MULA sobre <a href="/MULA/es/guias/como-cuidar-plantas-en-vacaciones/">plantas en vacaciones</a>.</p>
 

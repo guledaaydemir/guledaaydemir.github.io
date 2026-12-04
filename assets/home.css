@@ -21,9 +21,9 @@
 }
 .h-hero .lead { font-size: clamp(1.1rem, 2vw, 1.4rem); color: var(--muted); max-width: 40ch; margin: 0 auto; line-height: 1.45; text-wrap: balance; }
 
-/* App lineup: the six apps side by side */
-.lineup { list-style: none; padding: 0; margin: clamp(40px, 6vw, 64px) auto 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 14px; max-width: 1180px; }
-.lineup li { min-width: 0; }
+/* App lineup: every app side by side, five per row on desktop (rows stay centred) */
+.lineup { list-style: none; padding: 0; margin: clamp(40px, 6vw, 64px) auto 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; max-width: 1180px; }
+.lineup li { min-width: 0; flex: 0 1 calc((100% - 56px) / 5); }
 .lineup a.tile {
   display: flex; flex-direction: column; align-items: center; text-align: center; gap: 10px;
   padding: 22px 12px 20px; border-radius: 22px; text-decoration: none; color: var(--text);
@@ -40,9 +40,9 @@
 .count-line a:hover { text-decoration: underline; }
 
 @media (max-width: 860px) {
-  .lineup { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 42%; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 4px 12px; margin-inline: -4px; scrollbar-width: none; }
+  .lineup { display: grid; justify-content: start; grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 42%; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 4px 12px; margin-inline: -4px; scrollbar-width: none; }
   .lineup::-webkit-scrollbar { display: none; }
-  .lineup li { scroll-snap-align: start; }
+  .lineup li { scroll-snap-align: start; flex: none; }
 }
 @media (max-width: 480px) { .lineup { grid-auto-columns: 62%; } }
 
@@ -111,6 +111,8 @@
 .panel[data-app="solora"] { --glow: radial-gradient(closest-side, #7c3aed, #4f46e5 70%, transparent); }
 .panel[data-app="shoots"] { --glow: radial-gradient(closest-side, #fdfd03, #ff851a 70%, transparent); }
 .panel[data-app="diva"]   { --glow: radial-gradient(closest-side, #ff5fb8, #b4237a 70%, transparent); }
+.panel[data-app="mula"]   { --glow: radial-gradient(closest-side, #a8c98a, #4f7a3a 70%, transparent); }
+.panel[data-app="peto"]   { --glow: radial-gradient(closest-side, #ffb35c, #d9622b 70%, transparent); }
 
 /* Guides strip */
 .h-guides { padding: 56px 0 72px; }

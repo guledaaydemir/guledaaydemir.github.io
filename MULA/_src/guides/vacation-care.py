@@ -179,7 +179,7 @@ GUIDE = {
 <p>Üçüncü madde en önemlisi: Her seferinde bütün saksıları sulayan biri, aslında iyi durumda olan bitkileri fazla sulayabilir. Evde uyguladığın kuralı ona da aktar: önce toprak, sonra su. Nedenini <a href="{{link:when-to-water}}">bitkiler ne sıklıkla sulanır</a> rehberinde bulabilirsin.</p>
 
 <h2>MULA’da tatil modu</h2>
-<p>MULA kullanıyorsan “Settings” (Ayarlar) içindeki “Vacation Mode” (Tatil Modu) tam bunun için var; MULA Premium’un bir parçası. Uygulamanın arayüzü İngilizce. Ekran “Going away?” (Bir yere mi gidiyorsun?) diye sorar. “Leaving” (Gidiş) ve “Back home” (Dönüş) tarihlerini seçer, ardından üç seçenekten birini işaretlersin:</p>
+<p>MULA kullanıyorsan “Settings” (Ayarlar) içindeki “Vacation Mode” (Tatil Modu) tam bunun için var; MULA Premium’un bir parçası (etiketleri İngilizce arayüzdeki halleriyle ve Türkçe karşılıklarıyla veriyoruz). Ekran “Going away?” (Bir yere mi gidiyorsun?) diye sorar. “Leaving” (Gidiş) ve “Back home” (Dönüş) tarihlerini seçer, ardından üç seçenekten birini işaretlersin:</p>
 <ul>
 <li><strong>“Pause reminders” (hatırlatıcıları duraklat):</strong> “Nothing is marked as done. You review on return.” (Hiçbir şey yapıldı olarak işaretlenmez. Dönünce sen gözden geçirirsin.)</li>
 <li><strong>“Someone is helping” (biri yardım ediyor):</strong> “Share a care sheet with names and notes.” (İsimler ve notlarla bir bakım notu paylaş.) “Who is helping?” (Kim yardım ediyor?) alanına bir isim yaz, sonra “Share the care sheet” (Bakım notunu paylaş) ile yardım eden kişiye bitki bitki hazırlanmış, düz metin bir bakım notu gönder.</li>
@@ -288,7 +288,7 @@ GUIDE = {
 <p>El tercer punto es clave: quien riega todas las macetas cada vez puede encharcar las que estaban bien. Primero la tierra, después el agua, como explica la guía sobre <a href="{{link:when-to-water}}">cada cuánto regar las plantas</a>.</p>
 
 <h2>El modo vacaciones de MULA</h2>
-<p>En MULA, “Vacation Mode” (modo vacaciones), en “Settings” (Ajustes), está pensado para esto; es parte de MULA Premium y, como toda la app, está en inglés. La pantalla pregunta “Going away?” (¿te vas?). Eliges las fechas “Leaving” (salida) y “Back home” (vuelta) y una de tres opciones:</p>
+<p>En MULA, “Vacation Mode” (modo vacaciones), en “Settings” (Ajustes), está pensado para esto; es parte de MULA Premium (citamos los textos de la versión en inglés con su equivalente en español). La pantalla pregunta “Going away?” (¿te vas?). Eliges las fechas “Leaving” (salida) y “Back home” (vuelta) y una de tres opciones:</p>
 <ul>
 <li><strong>“Pause reminders” (pausar recordatorios):</strong> “Nothing is marked as done. You review on return.” (No se marca nada como hecho. Lo revisas al volver.)</li>
 <li><strong>“Someone is helping” (alguien me ayuda):</strong> “Share a care sheet with names and notes.” (Comparte una hoja de cuidados con nombres y notas.) Escribe un nombre en “Who is helping?” (¿quién te ayuda?) y toca “Share the care sheet” (compartir la hoja de cuidados) para enviarle una hoja en texto, planta por planta.</li>

@@ -46,7 +46,7 @@ inline styles or scripts. Tokens, each on its own line outside `<p>`:
 - `<a href="{{link:ID}}">…</a>` to 2-4 other guides (ids = file names in `ls MULA/_src/guides/*.py`, or `home about faq support privacy guides demo`)
 
 ## 3. Own screenshots
-Keys and what each shows: FORMAT.md "Screenshot keys". All are English (the app UI is English only), the
+Keys and what each shows: FORMAT.md "Screenshot keys". All are from the English app (the app itself is localized), the
 same file in every language. `widgets` and `watch` render as widget / Apple Watch composites, not a phone.
 Captions describe only what is on the screen.
 
@@ -59,9 +59,12 @@ PETO cards show the Turkish/Spanish screenshot on TR/ES pages where one exists. 
 the Article JSON-LD as `mentions` and stops on an unknown app or shot id.
 
 ## 5. App labels in TR/ES
-The app is English only. EN: quote the label (**Today**, "A little moist"). TR/ES: keep the English label
-exactly, in quotes, plus a short translation the first time: TR “Dry · I watered it” (Kuru · suladım),
-ES “A little moist” (un poco húmeda). Never imply the app shows Turkish or Spanish text.
+The app follows the iPhone's language and speaks 11 languages, Turkish and Spanish included; only the Siri
+phrases are English (FACTS.md, App languages). EN: quote the label (**Today**, "A little moist"). TR/ES:
+either quote the label as the app shows it in that language, copied exactly from
+`~/MULA/MULA/Localizable.xcstrings` (TR “Biraz nemli”, ES “Un poco húmeda”), or, next to an English
+screenshot, keep the English label in quotes plus a short translation the first time: TR “Dry · I watered it”
+(Kuru · suladım). Never say the app is English-only, and never invent a translated label.
 
 ## 6. Build and validate (build takes ~1 s)
 ```

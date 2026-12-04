@@ -235,6 +235,7 @@ def check(rel: str, full: bool, apps: list[dict]) -> tuple[list[str], list[str]]
         shot_dirs = {s_["src"].rsplit("/", 1)[0] + "/" for s_ in app.get("shots", {}).values()}
         shot_dirs |= {v.rsplit("/", 1)[0] + "/" for s_ in app.get("shots", {}).values()
                       for v in (s_.get("lang_src") or {}).values()}
+        shot_dirs |= set(app.get("extra_shot_dirs", []))   # e.g. real widget / Apple Watch renders
         imgs = [a.get("src", "") for tag, a in p.tags if tag == "img"]
         imgs += [part.strip().split()[0] for tag, a in p.tags if tag in ("img", "source")
                  for part in (a.get("srcset") or "").split(",") if part.strip()]

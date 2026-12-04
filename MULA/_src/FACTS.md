@@ -2,7 +2,9 @@
 
 Checked against the app's Swift code, README and in-app copy on 2026-11-18 (version 1.0).
 Privacy/analytics and iCloud facts updated 2026-11-19 (Firebase Analytics, iCloud backup, sync and sharing, iPad and Mac).
-App Store name "MULA: Plant Care", App Store id 6836519863. Do not state anything about MULA that is not here.
+App languages updated 2026-12-04 against the app's string catalogs (`Localizable.xcstrings` in the app, Watch app and
+Watch widgets) and the App Store listing of version 1.2.
+App Store name "MULA: Plant Watering Reminder" (US; "MULA: Plant Care & Watering" in Türkiye), App Store id 6836519863. Do not state anything about MULA that is not here.
 
 ## The app
 
@@ -30,8 +32,15 @@ App Store name "MULA: Plant Care", App Store id 6836519863. Do not state anythin
   garden › "Share anonymous usage"), and the optional Weather alerts ask Apple Weather (WeatherKit) for a
   forecast, see Privacy below.
   <!-- Never say MULA has "no analytics", "no analytics SDK" or that weather is its only network request. -->
-- The app's interface is currently in **English**. (This website is in English, Turkish and Spanish.)
-  <!-- Never claim the app itself is in Turkish or Spanish. -->
+- **App languages:** the app's own text (iPhone, iPad, Apple Watch and widgets, including plant names and
+  seasonal tips) is in **English** (US, plus UK spellings), **Turkish**, **Spanish** (Spain and Mexico),
+  **Brazilian Portuguese**, **French**, **German**, **Italian**, **Japanese**, **Korean**, **Arabic** and
+  **Russian**. MULA follows the device's language (to change it for MULA only: iPhone Settings › MULA › Language;
+  on iOS 18 and later under Settings › Apps › MULA); there is no language switch inside the app. **Siri phrases are English only.** Text a person
+  types (plant nicknames, notes, their own tips) stays as written. This website is in English, Turkish and
+  Spanish.
+  <!-- Translations were made with AI help; don't call them "native" or "professionally translated".
+       Don't claim Turkish or other-language Siri phrases. -->
 - **Free to download.** The free version keeps up to **10 plants** and **5 photos per plant**, with all
   reminders, soil checks, seasonal plans (viewing), the temperature check, small and Lock Screen widgets,
   the Apple Watch list and Siri.
@@ -192,7 +201,7 @@ App Store name "MULA: Plant Care", App Store id 6836519863. Do not state anythin
 - "What needs care in MULA" — reads today's soil checks and feedings.
 - "Soil check for Momo in MULA" — asks how the soil feels; only "dry" logs a watering.
 - "I fed Momo in MULA" — logs a feeding. Siri recognises the plant's nickname, species or common name.
-  Phrases are English.
+  Siri phrases are English only, whatever the app's language.
 
 ## Other
 

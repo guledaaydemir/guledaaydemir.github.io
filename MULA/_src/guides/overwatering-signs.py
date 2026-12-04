@@ -188,7 +188,7 @@ GUIDE = {
 
 <h2>Toprağa dayalı bir düzen fazla sulamayı nasıl önler?</h2>
 <p>Fazla sulama çoğu zaman tek büyük bir hata değildir; bitki suyu kullansa da kullanmasa da belli bir günde sulama alışkanlığıdır. Toprağa dayalı bir düzen bu alışkanlığı kırar: her sulamadan önce kontrol et, yalnızca toprak kuruyken bol sula ve temposunu mevsime bırak. Ayrıntılar <a href="{{link:when-to-water}}">bitki ne sıklıkla sulanır</a> rehberinde.</p>
-<p>Sakin bir iPhone uygulaması olan MULA bu fikir üzerine kurulu. Bir bitkinin aralığı dolduğunda “sula” demek yerine <strong>“How does Momo’s soil feel?”</strong> (Momo’nun toprağı nasıl?) diye sorar; uygulamanın arayüzü İngilizce. Sulamayı yalnızca <strong>“Dry”</strong> (Kuru) cevabı kaydeder. <strong>“A little moist”</strong> (Biraz nemli) iki gün sonra yeniden sorar, <strong>“Wet”</strong> (Islak) ise bu turu atlar; yani çamur gibi bir saksı, sırf takvimde günü geldi diye fazladan su almaz.</p>
+<p>Sakin bir iPhone uygulaması olan MULA bu fikir üzerine kurulu. Bir bitkinin aralığı dolduğunda “sula” demek yerine <strong>“How does Momo’s soil feel?”</strong> (Momo’nun toprağı nasıl?) diye sorar; iPhone’un Türkçeyse bu soruyu Türkçe görürsün. Sulamayı yalnızca <strong>“Dry”</strong> (Kuru) cevabı kaydeder. <strong>“A little moist”</strong> (Biraz nemli) iki gün sonra yeniden sorar, <strong>“Wet”</strong> (Islak) ise bu turu atlar; yani çamur gibi bir saksı, sırf takvimde günü geldi diye fazladan su almaz.</p>
 
 [[shot:plant|MULA’da Momo’nun bitki sayfası: nerede yaşadığı, ışığı ve bu mevsimin planı.]]
 
@@ -301,7 +301,7 @@ GUIDE = {
 
 <h2>Cómo evita el exceso de riego una rutina basada en la tierra</h2>
 <p>El exceso de riego rara vez es un gran error: suele ser la costumbre de regar un día fijo, la planta haya usado el agua o no. Para romperla, comprueba antes de cada riego, riega a fondo solo con el sustrato seco y deja que la estación marque el ritmo. Más en la guía sobre <a href="{{link:when-to-water}}">cada cuánto regar las plantas de interior</a>.</p>
-<p>MULA, una app tranquila para iPhone, nace de esa idea. Cuando se cumple el intervalo de una planta, en lugar de decirte que riegues pregunta <strong>“How does Momo’s soil feel?”</strong> (¿cómo está la tierra de Momo?); la app está en inglés. Solo <strong>“Dry”</strong> (seca) registra un riego. <strong>“A little moist”</strong> (un poco húmeda) vuelve a preguntar en dos días y <strong>“Wet”</strong> (mojada) salta la ronda, así que una maceta empapada nunca recibe agua extra solo porque llegó una fecha.</p>
+<p>MULA, una app tranquila para iPhone, nace de esa idea. Cuando se cumple el intervalo de una planta, en lugar de decirte que riegues pregunta <strong>“How does Momo’s soil feel?”</strong> (¿cómo está la tierra de Momo?), en español si tu iPhone está en español. Solo <strong>“Dry”</strong> (seca) registra un riego. <strong>“A little moist”</strong> (un poco húmeda) vuelve a preguntar en dos días y <strong>“Wet”</strong> (mojada) salta la ronda, así que una maceta empapada nunca recibe agua extra solo porque llegó una fecha.</p>
 
 [[shot:plant|La ficha de Momo en MULA: dónde vive, su luz y su plan.]]
 

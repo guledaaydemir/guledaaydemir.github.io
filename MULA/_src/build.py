@@ -391,7 +391,7 @@ def app_ld(lang):
             "alternateName": t["store_name"], "description": h["description"], "url": url("home", lang, True),
             "image": ORIGIN + A + "icon-512.png", "applicationCategory": "LifestyleApplication",
             "applicationSubCategory": "Plant care", "operatingSystem": "iOS 17 or later, iPadOS 17 or later, macOS (Apple silicon), watchOS 10 or later",
-            "availableOnDevice": ["iPhone", "Apple Watch"], "inLanguage": "en", "isAccessibleForFree": True,
+            "availableOnDevice": ["iPhone", "iPad", "Mac", "Apple Watch"], "inLanguage": ["en", "en-GB", "tr", "es", "es-MX", "pt-BR", "fr", "de", "it", "ja", "ko", "ar", "ru"], "isAccessibleForFree": True,
             "author": {"@id": PERSON["@id"]}, "publisher": {"@id": PERSON["@id"]},
             "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "category": "Free to download, optional in-app purchases"},
             "featureList": h["ld_features"], "keywords": h["ld_keywords"],
@@ -1030,8 +1030,8 @@ def llms():
         "alerts from Apple Weather for balcony plants, and answer buttons on larger widgets and Apple Watch. No ads, "
         "no account, no tracking; the garden stays on the iPhone and in the user's own iCloud (backup, sync across "
         "devices, optional shared garden), with only anonymous usage statistics sent (Google "
-        "Analytics for Firebase, can be turned off). App interface in English; website in English, "
-        "Turkish and Spanish.", "",
+        "Analytics for Firebase, can be turned off). App in English, Turkish, Spanish, Portuguese, French, German, Italian, Japanese, Korean, "
+        "Arabic and Russian (Siri phrases English only); website in English, Turkish and Spanish.", "",
         f"- App Store: {STORE_CANON}",
         f"- Website (EN): {url('home', 'en', True)}",
         f"- Türkçe: {url('home', 'tr', True)}",

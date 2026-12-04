@@ -182,7 +182,7 @@ GUIDE = {
 </ul>
 
 <h2>MULA’nın ışık ölçeri: lüks cinsinden bir tahmin</h2>
-<p>MULA’nın arayüzü İngilizce; ışık ölçer de MULA Premium’un bir parçası. Onu “Garden” (Bahçe) sekmesindeki güneş simgesinden ya da yeni bir bitki eklerken ışık seçiminin yanındaki “Measure” (Ölç) düğmesinden açabilirsin. iPhone’unu bitkinin duracağı yerde tut, arka kamera pencereye baksın. MULA kameranın pozlamasını okur ve bunu yaklaşık bir değere çevirir, örneğin “About 2,400 lux · an estimate” (yaklaşık 2.400 lüks · bir tahmin).</p>
+<p>Işık ölçer MULA Premium’un bir parçası. Etiketleri İngilizce arayüzdeki halleriyle ve Türkçe karşılıklarıyla veriyoruz; iPhone’un Türkçeyse MULA bunları Türkçe gösterir. Onu “Garden” (Bahçe) sekmesindeki güneş simgesinden ya da yeni bir bitki eklerken ışık seçiminin yanındaki “Measure” (Ölç) düğmesinden açabilirsin. iPhone’unu bitkinin duracağı yerde tut, arka kamera pencereye baksın. MULA kameranın pozlamasını okur ve bunu yaklaşık bir değere çevirir, örneğin “About 2,400 lux · an estimate” (yaklaşık 2.400 lüks · bir tahmin).</p>
 
 [[shot:lightmeter|Işık ölçer: “About 2,400 lux · an estimate” (yaklaşık 2.400 lüks · bir tahmin), “Bright, indirect” olarak okunuyor; altında bu köşeyi sevecek bitkiler.]]
 
@@ -293,7 +293,7 @@ GUIDE = {
 </ul>
 
 <h2>El medidor de luz de MULA: una estimación en lux</h2>
-<p>La interfaz de MULA está en inglés, y el medidor de luz es parte de MULA Premium. Ábrelo desde el icono del sol en “Garden” (Jardín) o con “Measure” (Medir), junto a la opción de luz, al añadir una planta. Sostén el iPhone donde vivirá la planta, con la cámara trasera hacia la ventana. MULA lee la exposición de la cámara y da un valor aproximado, como “About 2,400 lux · an estimate” (unos 2400 lux · una estimación).</p>
+<p>El medidor de luz es parte de MULA Premium. Citamos los textos de la versión en inglés con su equivalente en español; si tu iPhone está en español, MULA los muestra en español. Ábrelo desde el icono del sol en “Garden” (Jardín) o con “Measure” (Medir), junto a la opción de luz, al añadir una planta. Sostén el iPhone donde vivirá la planta, con la cámara trasera hacia la ventana. MULA lee la exposición de la cámara y da un valor aproximado, como “About 2,400 lux · an estimate” (unos 2400 lux · una estimación).</p>
 
 [[shot:lightmeter|El medidor de luz: “About 2,400 lux · an estimate”, clasificado como “Bright, indirect”, con plantas que estarían a gusto ahí.]]
 

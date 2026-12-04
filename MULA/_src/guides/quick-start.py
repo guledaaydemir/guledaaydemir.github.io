@@ -21,7 +21,7 @@ GUIDE = {
         ],
         "body": """<h2>How do I start using MULA?</h2>
 <p>MULA is a calm plant and flower care app for iPhone (iOS 17 or later) and iPad, which also runs on Macs with Apple silicon, with an Apple Watch app, widgets and Siri. Getting started takes a few minutes: add a plant, tell MULA where it lives and how much light it gets, and allow a gentle reminder. There is no account to create, and your garden is stored on your iPhone, not on a server.</p>
-<p>On first launch, after a short welcome (“Every plant has its rhythm.”), MULA asks “Would you like a gentle reminder?”. That is the iPhone’s notification permission. Then you tap “Begin my garden”. The app’s interface is in English.</p>
+<p>On first launch, after a short welcome (“Every plant has its rhythm.”), MULA asks “Would you like a gentle reminder?”. That is the iPhone’s notification permission. Then you tap “Begin my garden”. MULA speaks 11 languages and follows your iPhone’s language.</p>
 [[checklist|Add your first plant;;Choose where it lives and how much light it gets;;Allow notifications;;Set your reminder time and quiet hours;;Answer your first soil check]]
 <h2>How do I add a plant in MULA?</h2>
 <p>MULA asks for four things, and only the species is optional.</p>
@@ -113,7 +113,7 @@ GUIDE = {
         ],
         "body": """<h2>MULA'yı kullanmaya nasıl başlarım?</h2>
 <p>MULA, iPhone (iOS 17 ve sonrası) ve iPad için yapılmış, Apple çipli Mac'lerde de çalışan sakin bir bitki ve çiçek bakım uygulaması; yanında Apple Watch uygulaması, widget'lar ve Siri desteği de var. Başlamak birkaç dakikanı alır: bir bitki eklersin, nerede yaşadığını ve ne kadar ışık aldığını söylersin, sonra nazik bir hatırlatmaya izin verirsin. Hesap açman gerekmez; bahçen bir sunucuda değil, kendi iPhone'unda saklanır.</p>
-<p>Uygulamanın arayüzü İngilizce. Bu rehberde ekrandaki yazıları olduğu gibi, tırnak içinde veriyor ve ilk geçtikleri yerde yanlarına kısa bir Türkçe karşılık ekliyoruz. İlk açılışta kısa bir karşılamanın ardından MULA “Would you like a gentle reminder?” (Nazik bir hatırlatma ister misin?) diye sorar; bu, iPhone'un bildirim izni. Sonra “Begin my garden” (Bahçeme başla) düğmesine dokunursun.</p>
+<p>MULA iPhone’unun dilini izler; telefonun Türkçeyse uygulama Türkçe açılır. Bu rehberdeki ekran görüntüleri İngilizce arayüzden, bu yüzden ekrandaki yazıları İngilizce halleriyle tırnak içinde veriyor ve ilk geçtikleri yerde yanlarına Türkçe karşılıklarını ekliyoruz. İlk açılışta kısa bir karşılamanın ardından MULA “Would you like a gentle reminder?” (Nazik bir hatırlatma ister misin?) diye sorar; bu, iPhone'un bildirim izni. Sonra “Begin my garden” (Bahçeme başla) düğmesine dokunursun.</p>
 [[checklist|İlk bitkini ekle;;Nerede yaşadığını ve ne kadar ışık aldığını seç;;Bildirimlere izin ver;;Hatırlatma saatini ve sessiz saatleri ayarla;;İlk toprak kontrolünü yanıtla]]
 <h2>MULA'ya bitki nasıl eklenir?</h2>
 <p>MULA dört şey sorar; bunlardan yalnızca tür isteğe bağlıdır.</p>
@@ -133,7 +133,7 @@ GUIDE = {
 <li><strong>“Dry”</strong> (Kuru): “I watered Momo” (Momo'yu suladım) düğmesine dokunursun. Sulama kaydedilir, bir sonraki kontrol bugünden itibaren planlanır.</li>
 <li><strong>“A little moist”</strong> (Biraz nemli): hiçbir şey kaydedilmez, MULA iki gün sonra yeniden sorar.</li>
 <li><strong>“Wet”</strong> (Islak): hiçbir şey kaydedilmez, bu tur atlanır.</li>
-<li><strong>“Not sure”</strong> (Emin değilim): MULA kısa bir İngilizce notla nasıl bakacağını gösterir. Özetle: parmağını toprağa 3 cm kadar bastır; temiz ve kuru çıkarsa sulama zamanıdır, parmağına toprak yapışıyorsa bekle.</li>
+<li><strong>“Not sure”</strong> (Emin değilim): MULA kısa bir notla nasıl bakacağını gösterir. Özetle: parmağını toprağa 3 cm kadar bastır; temiz ve kuru çıkarsa sulama zamanıdır, parmağına toprak yapışıyorsa bekle.</li>
 </ul>
 <p>O an uygun değilse “Remind me later” (Daha sonra hatırlat) soruyu erteler.</p>
 [[shot:soil|Toprak kontrolü: “How does Momo's soil feel?” Sulama yalnızca cevap “kuru” olduğunda kaydedilir.]]
@@ -205,7 +205,7 @@ GUIDE = {
         ],
         "body": """<h2>¿Cómo empiezo a usar MULA?</h2>
 <p>MULA es una app tranquila para cuidar plantas y flores en el iPhone (iOS 17 o posterior) y el iPad, que también funciona en Mac con chip de Apple, con app para Apple Watch, widgets y Siri. Empezar lleva unos minutos: añades una planta, dices dónde vive y cuánta luz recibe, y aceptas un recordatorio amable. No hace falta cuenta y tu jardín se guarda en tu iPhone, no en un servidor.</p>
-<p>La interfaz de la app está en inglés; aquí citamos sus textos tal cual, con una traducción breve la primera vez. Tras una bienvenida corta, MULA pregunta “Would you like a gentle reminder?” (¿Quieres un recordatorio amable?), que es el permiso de notificaciones del iPhone, y tocas “Begin my garden” (Empezar mi jardín).</p>
+<p>MULA sigue el idioma de tu iPhone, así que con el iPhone en español la verás en español. Las capturas de esta guía son de la versión en inglés, por eso citamos los textos en inglés con su equivalente en español la primera vez. Tras una bienvenida corta, MULA pregunta “Would you like a gentle reminder?” (¿Quieres un recordatorio amable?), que es el permiso de notificaciones del iPhone, y tocas “Begin my garden” (Empezar mi jardín).</p>
 [[checklist|Añade tu primera planta;;Indica dónde vive y cuánta luz recibe;;Permite las notificaciones;;Elige la hora de aviso y las horas de silencio;;Responde tu primera revisión de la tierra]]
 <h2>¿Cómo añado una planta en MULA?</h2>
 <p>MULA te pide cuatro cosas, y solo la especie es opcional.</p>
@@ -224,7 +224,7 @@ GUIDE = {
 <li><strong>“Dry”</strong> (seca): tocas “I watered Momo” (He regado a Momo). El riego se registra y la siguiente revisión se planifica desde hoy.</li>
 <li><strong>“A little moist”</strong> (un poco húmeda): no se registra nada y MULA vuelve a preguntar en dos días.</li>
 <li><strong>“Wet”</strong> (mojada): no se registra nada y se salta esta vuelta.</li>
-<li><strong>“Not sure”</strong> (no lo sé): MULA te enseña a comprobarlo con una nota en inglés. En resumen: hunde un dedo unos 3 cm; si sale limpio y seco, toca regar, y si se le pega tierra, espera.</li>
+<li><strong>“Not sure”</strong> (no lo sé): MULA te enseña a comprobarlo con una nota breve. En resumen: hunde un dedo unos 3 cm; si sale limpio y seco, toca regar, y si se le pega tierra, espera.</li>
 </ul>
 <p>Si no es buen momento, “Remind me later” (Recuérdamelo más tarde) aplaza la pregunta.</p>
 [[shot:soil|“How does Momo's soil feel?”: solo se registra un riego si la respuesta es seca.]]

@@ -233,8 +233,7 @@ T = {
             ("Which devices does MULA work on?", "iPhone with iOS 17 or later, iPad with iPadOS 17 or later, Macs "
                                                  "with Apple silicon (as the iPad app), and Apple Watch with watchOS "
                                                  "10 or later. With Sync with iCloud, they all show the same garden."),
-            ("Is the app in Turkish or Spanish?", "The app’s interface is in English for now. This website is in "
-                                                  "English, Turkish and Spanish."),
+            ("Which languages is the app in?", "English, Turkish, Spanish (Spain and Mexico), Brazilian Portuguese, French, German, Italian, Japanese, Korean, Arabic and Russian. MULA follows your iPhone’s language; to change it for MULA only, open iPhone Settings, then MULA › Language. Siri phrases are in English. This website is in English, Turkish and Spanish."),
         ],
         "faq_more": "More questions",
 
@@ -379,8 +378,7 @@ T = {
                                                               "garden; Premium comes along with Restore purchases. "
                                                               "The light meter needs a back camera, so it isn’t "
                                                               "available on a Mac."),
-                ("Is the app available in other languages?", "The app’s interface is in English for now. This "
-                                                             "website is available in English, Turkish and Spanish."),
+                ("Is the app available in other languages?", "Yes. English, Turkish, Spanish (Spain and Mexico), Brazilian Portuguese, French, German, Italian, Japanese, Korean, Arabic and Russian. MULA follows your iPhone’s language; to change it for MULA only, open iPhone Settings, then MULA › Language. Siri phrases are in English. This website is in English, Turkish and Spanish."),
             ]),
             ("Free & Premium", [
                 ("What is free?", "Up to 10 plants with 5 photos each, all soil-check and feeding reminders, viewing "

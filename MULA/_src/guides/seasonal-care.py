@@ -161,7 +161,7 @@ GUIDE = {
 </ul>
 
 <h2>MULA’nın dört mevsimlik planları nasıl çalışır?</h2>
-<p>MULA’nın arayüzü İngilizce; bu yüzden etiketleri aynen, yanlarında Türkçe karşılıklarıyla yazıyoruz. MULA’da her bitkinin dört mevsimlik bir planı var: ilkbahar, yaz, sonbahar ve kış için ne sıklıkla sulanacağını ve gübreleneceğini, mevsime özel kısa bir ipucuyla birlikte belirler. Bir mevsim “Resting” (dinleniyor) olarak işaretlenebilir: “Less water and no feeding while it rests.” (Dinlenirken daha az su, gübre yok.) Gübre hatırlatıcıları o mevsimde durur ve gübrenin olduğu bir sonraki mevsimin ilk günü yeniden başlar. Her plan ayrıca “Happy between 15 and 30°C” (15 ile 30°C arasında mutlu) gibi bir sıcaklık aralığı içerir.</p>
+<p>Ekran görüntüleri MULA’nın İngilizce arayüzünden; iPhone’un Türkçeyse MULA aynı ekranları Türkçe gösterir. Bu yüzden etiketleri İngilizce halleriyle ve yanlarında Türkçe karşılıklarıyla yazıyoruz. MULA’da her bitkinin dört mevsimlik bir planı var: ilkbahar, yaz, sonbahar ve kış için ne sıklıkla sulanacağını ve gübreleneceğini, mevsime özel kısa bir ipucuyla birlikte belirler. Bir mevsim “Resting” (dinleniyor) olarak işaretlenebilir: “Less water and no feeding while it rests.” (Dinlenirken daha az su, gübre yok.) Gübre hatırlatıcıları o mevsimde durur ve gübrenin olduğu bir sonraki mevsimin ilk günü yeniden başlar. Her plan ayrıca “Happy between 15 and 30°C” (15 ile 30°C arasında mutlu) gibi bir sıcaklık aralığı içerir.</p>
 
 [[shot:seasons|Mevsimsel bakım ekranı: her mevsim için sulama ve gübre aralığı, sıcaklık aralığı ve “Follow the seasons automatically” (mevsimleri otomatik takip et).]]
 
@@ -261,7 +261,7 @@ GUIDE = {
 </ul>
 
 <h2>Cómo funcionan los planes de cuatro estaciones de MULA</h2>
-<p>La app está en inglés; citamos sus textos con una traducción breve. En MULA, cada planta tiene un plan de cuatro estaciones que fija cada cuánto regar y abonar, con un consejo breve por estación. Una estación puede marcarse como “Resting” (en reposo): “Less water and no feeding while it rests.” (Menos agua y nada de abono mientras descansa). El abono se pausa entonces y vuelve el primer día de la siguiente estación con abono. Cada plan incluye también un rango de temperatura, como “Happy between 15 and 30°C” (a gusto entre 15 y 30 °C).</p>
+<p>Las capturas son de MULA en inglés; si tu iPhone está en español, la app muestra las mismas pantallas en español. Por eso citamos cada texto en inglés con su equivalente en español. En MULA, cada planta tiene un plan de cuatro estaciones que fija cada cuánto regar y abonar, con un consejo breve por estación. Una estación puede marcarse como “Resting” (en reposo): “Less water and no feeding while it rests.” (Menos agua y nada de abono mientras descansa). El abono se pausa entonces y vuelve el primer día de la siguiente estación con abono. Cada plan incluye también un rango de temperatura, como “Happy between 15 and 30°C” (a gusto entre 15 y 30 °C).</p>
 
 [[shot:seasons|Cuidado estacional: riego y abono por estación, rango de temperatura y “Follow the seasons automatically” (seguir las estaciones automáticamente).]]
 
